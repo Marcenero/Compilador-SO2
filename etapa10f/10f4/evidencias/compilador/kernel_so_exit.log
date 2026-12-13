@@ -1,0 +1,2 @@
+C:\Users\ohnom\AppData\Local\Temp\FPGA_10F4C__flpkl8z\cminus.exe --profile kernel-so --kernel-link C:\Users\ohnom\OneDrive\Desktop\ProjetoCompiladoresAtualizado\etapa10f\10f4\fontes\vetores.asm --so-exit C:\Users\ohnom\AppData\Local\Temp\FPGA_10F4C__flpkl8z\kernel_so_exit\teste.cm
+Erro: --so-exit exige perfil user ou user-so.

@@ -1,0 +1,25 @@
+*** CODIGO INTERMEDIARIO QUADRUPLAS ***
+
+(FUNC, int, id, _)
+(PARAM, int, n, _)
+(ADD, t0, n, 1)
+(RETURN, t0, _, _)
+(END_FUNC, _, _, _)
+(FUNC, int, par, _)
+(PARAM, int, a, _)
+(PARAM, int, b, _)
+(MULT, t1, a, 10)
+(ADD, t2, t1, b)
+(RETURN, t2, _, _)
+(END_FUNC, _, _, _)
+(FUNC, void, main, _)
+(ARG, 4, _, _)
+(ARG, 9, _, _)
+(CALL, t3, id, 1)
+(ARG, t3, _, _)
+(CALL, t4, par, 2)
+(ARG, t4, _, _)
+(CALL, _, output, 1)
+(END_FUNC, _, _, _)
+
+******************************************

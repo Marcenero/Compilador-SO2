@@ -1,0 +1,39 @@
+COMANDO ['C:\\intelFPGA_lite\\19.1\\modelsim_ase\\win32aloem\\vlib.exe', 'work']
+
+
+SAIDA 0
+COMANDO ['C:\\intelFPGA_lite\\19.1\\modelsim_ase\\win32aloem\\vlog.exe', '-sv', '-work', 'work', 'C:\\Users\\ohnom\\OneDrive\\Desktop\\ProjetoCompiladoresAtualizado\\etapa9b\\experimental\\controle_slots.v', 'C:\\Users\\ohnom\\OneDrive\\Desktop\\ProjetoCompiladoresAtualizado\\etapa9b\\experimental\\quantum_condicional.v', 'C:\\Users\\ohnom\\OneDrive\\Desktop\\ProjetoCompiladoresAtualizado\\etapa9b\\experimental\\tb_controle_slots.v']
+Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+Start time: 17:41:47 on Nov 16,2026
+vlog -sv -work work C:\Users\ohnom\OneDrive\Desktop\ProjetoCompiladoresAtualizado\etapa9b\experimental\controle_slots.v C:\Users\ohnom\OneDrive\Desktop\ProjetoCompiladoresAtualizado\etapa9b\experimental\quantum_condicional.v C:\Users\ohnom\OneDrive\Desktop\ProjetoCompiladoresAtualizado\etapa9b\experimental\tb_controle_slots.v 
+-- Compiling module controle_slots
+-- Compiling module quantum_condicional
+-- Compiling module tb_controle_slots
+
+Top level modules:
+	tb_controle_slots
+End time: 17:41:47 on Nov 16,2026, Elapsed time: 0:00:00
+Errors: 0, Warnings: 0
+
+
+SAIDA 0
+COMANDO ['C:\\intelFPGA_lite\\19.1\\modelsim_ase\\win32aloem\\vsim.exe', '-c', '-lib', 'work', 'tb_controle_slots', '-do', 'run -all; quit -f']
+Reading C:/intelFPGA_lite/19.1/modelsim_ase/tcl/vsim/pref.tcl
+
+# 10.5b
+
+# vsim -c -lib work tb_controle_slots -do "run -all; quit -f" 
+# Start time: 17:41:47 on Nov 16,2026
+# Loading sv_std.std
+# Loading work.tb_controle_slots
+# Loading work.controle_slots
+# Loading work.quantum_condicional
+# run -all
+# PASSOU unidade slots/quantum; NAO E TESTE INTEGRADO DA CPU
+# ** Note: $finish    : C:/Users/ohnom/OneDrive/Desktop/ProjetoCompiladoresAtualizado/etapa9b/experimental/tb_controle_slots.v(61)
+#    Time: 790 ns  Iteration: 1  Instance: /tb_controle_slots
+# End time: 17:41:48 on Nov 16,2026, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+
+
+SAIDA 0

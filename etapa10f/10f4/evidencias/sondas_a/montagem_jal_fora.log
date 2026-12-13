@@ -1,0 +1,2 @@
+C:\Users\ohnom\AppData\Local\Temp\FPGA_10F3A_ten96qvu\montar.exe C:\Users\ohnom\OneDrive\Desktop\ProjetoCompiladoresAtualizado\etapa10f\10f4\evidencias\sondas_a\montagem_jal_fora.asm C:\Users\ohnom\AppData\Local\Temp\FPGA_10F3A_ten96qvu\jal_fora.bin
+ERRO MONTAGEM: C:\Users\ohnom\OneDrive\Desktop\ProjetoCompiladoresAtualizado\etapa10f\10f4\evidencias\sondas_a\montagem_jal_fora.asm:1: alvo de salto fora do codigo '900'.

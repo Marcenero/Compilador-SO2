@@ -1,0 +1,41 @@
+int ehPrimo(int n) {
+    int d;
+
+    if (n < 2) {
+        return 0;
+    }
+
+    d = 2;
+
+    while (d < n) {
+        if (n % d == 0) {
+            return 0;
+        }
+
+        d = d + 1;
+    }
+
+    return 1;
+}
+
+void main(void) {
+    int n;
+    int i;
+    int quantidade;
+
+    n = input();
+
+    if (n <= 128) {
+        i = 2;
+        quantidade = 0;
+        while (i <= n) {
+            if (ehPrimo(i) == 1) {
+                quantidade = quantidade + 1;
+            }
+            i = i + 1;
+        }
+        output(quantidade);
+    } else {
+        output(8192 * 8 + 1);
+    }
+}

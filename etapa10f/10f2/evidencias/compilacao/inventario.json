@@ -1,0 +1,1008 @@
+{
+  "entradas_build": {
+    "lex.yy.c": "f1da95689140c8f41859a17a98537948c9555a153e79f00b86867c11ff16d306",
+    "cminus.tab.c": "2056629183170b9f2db9ebe3cc85eb8a915bd2412423418248b5a82eab9ff003",
+    "parser_context.c": "a680ad0b32d55ca6343f130a64867f1aa024c2700cca5f1a9865c4d64c911fdf",
+    "code_generator.c": "29f104a9a2b40dcc138a90827e428848ae2d09116b74291b3130966d00cbecd9",
+    "geradorAssembly.c": "7cf36f09012d2275264ca2f1e4205393574c02499d2236960ecaa054c909896c",
+    "geradorBinario.c": "8ec830ae17761cdbaec66a309dda6861caef502e64d591c267cc13074a9147b2",
+    "cminusLex.l": "9d941fdddc0a39408e10d58c3b1c2813deb2b24d044a2ba0ba384f5808138a1e",
+    "cminusSintSem.y": "2bfd7f0aadf32cdc9a3291176dbc57c630c9a9daf743f80ac67c5ba46858f506",
+    "cminus.tab.h": "5cc032392e459d7e764717c00e58caba04ce1f22d536a08837a4b857e8689ade",
+    "parser_context.h": "1659ecb4d3e6e023d0287d0b71890dcf0d399cf873aa730783ab22114612b9d5",
+    "code_generator.h": "7555c4f213e0d4a1d7c6f1a2b9625c09616474c11fe88e9f0687a4ef88bb1f19",
+    "geradorAssembly.h": "92275f104d9b980b54a4d24d0a3d67fc2dc4e705b5936902c1fdaa52a6474c20",
+    "geradorBinario.h": "9b8fea213029c25d712679dd23d31d34e1c029ee6d6adf1f4b712f323acfbae0"
+  },
+  "programas": {
+    "busca": {
+      "fonte": "etapa10f\\10f2\\fontes\\busca.cm",
+      "sha256_fonte": "8e5ac94ca461396f09e6a9473ce68444cdfc7240ad1675cd8175a344e457e50a",
+      "sha256_fonte_10f1": "8e5ac94ca461396f09e6a9473ce68444cdfc7240ad1675cd8175a344e457e50a",
+      "sha256_binario_historico": "d0aa8af4c007bbcc5a03827ae5eedc285d9c51fa43fa9e224a535919f09233f8",
+      "sha256_binario_10f1": "df2c10ae8383a2197f2495df8b9a2feeaa80aea769229bf2337efb4d0653b738",
+      "opcoes": [],
+      "perfil": "user",
+      "compilou": true,
+      "retorno": 0,
+      "maquina": {
+        "instrucoes": 89,
+        "sp_inicial": 155,
+        "diretos": [
+          0,
+          1,
+          2,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32
+        ],
+        "saltos": [
+          {
+            "pc": 1,
+            "alvo": 37,
+            "opcode": 31
+          },
+          {
+            "pc": 14,
+            "alvo": 16,
+            "opcode": 29
+          },
+          {
+            "pc": 15,
+            "alvo": 33,
+            "opcode": 31
+          },
+          {
+            "pc": 22,
+            "alvo": 27,
+            "opcode": 26
+          },
+          {
+            "pc": 32,
+            "alvo": 12,
+            "opcode": 31
+          },
+          {
+            "pc": 41,
+            "alvo": 43,
+            "opcode": 29
+          },
+          {
+            "pc": 42,
+            "alvo": 55,
+            "opcode": 31
+          },
+          {
+            "pc": 54,
+            "alvo": 39,
+            "opcode": 31
+          },
+          {
+            "pc": 73,
+            "alvo": 2,
+            "opcode": 33
+          }
+        ],
+        "jal": [
+          {
+            "pc": 73,
+            "alvo": 2
+          }
+        ],
+        "rem": [],
+        "syscall4": [],
+        "halt": [
+          88
+        ]
+      },
+      "truncamentos": [],
+      "sha256_binario": "df2c10ae8383a2197f2495df8b9a2feeaa80aea769229bf2337efb4d0653b738",
+      "sha256_assembly": "de1266766a7258487b1d05976bab2b8aa9c3a3095773808dc8f48566e59ca36f",
+      "sha256_intermediario": "7f0b58bdcac81ea47f52daafbe05e1948c653aee26b3f82bb479734e878f1ee1",
+      "igual_10f1": true
+    },
+    "fat": {
+      "fonte": "etapa10f\\10f2\\fontes\\fat.cm",
+      "sha256_fonte": "9d7e1df1f2d7cae88f5bcd95b595808c8382edce3b04fee698f6a19a9fa15dcf",
+      "sha256_fonte_10f1": "2d648fe3f4816d6642c2632b22df468aa9c214031e0256c904c496a84b5d618d",
+      "sha256_binario_historico": "090286c28515e75284a98fd45deeef9ded3532ecaba0b6321d76428c4d0042b9",
+      "sha256_binario_10f1": "63e3a9af92de5db90a9f383aaeafe2be1cb8941aa5f561b96b652eb47fbc1369",
+      "opcoes": [],
+      "perfil": "user",
+      "compilou": true,
+      "retorno": 0,
+      "maquina": {
+        "instrucoes": 71,
+        "sp_inicial": 155,
+        "diretos": [
+          0,
+          16,
+          17,
+          18
+        ],
+        "saltos": [
+          {
+            "pc": 1,
+            "alvo": 34,
+            "opcode": 31
+          },
+          {
+            "pc": 8,
+            "alvo": 10,
+            "opcode": 30
+          },
+          {
+            "pc": 9,
+            "alvo": 14,
+            "opcode": 31
+          },
+          {
+            "pc": 22,
+            "alvo": 2,
+            "opcode": 33
+          },
+          {
+            "pc": 39,
+            "alvo": 41,
+            "opcode": 30
+          },
+          {
+            "pc": 40,
+            "alvo": 62,
+            "opcode": 31
+          },
+          {
+            "pc": 49,
+            "alvo": 2,
+            "opcode": 33
+          },
+          {
+            "pc": 61,
+            "alvo": 70,
+            "opcode": 31
+          }
+        ],
+        "jal": [
+          {
+            "pc": 22,
+            "alvo": 2
+          },
+          {
+            "pc": 49,
+            "alvo": 2
+          }
+        ],
+        "rem": [],
+        "syscall4": [],
+        "halt": [
+          70
+        ]
+      },
+      "truncamentos": [],
+      "sha256_binario": "f0b7fe03e153d7f1f2fd37e22fc81173191655913e27e8090e04c592dbf71bb9",
+      "sha256_assembly": "8d2f2f2fa0b6a1fa30f88ccb7b53398fe5da0824fcafc5ed55d24948578fd712",
+      "sha256_intermediario": "e76aa3d820e5aa4b64e14eb7eaaaa6241802abd33542eab7ab9940dd52622ce3",
+      "igual_10f1": false
+    },
+    "fib": {
+      "fonte": "etapa10f\\10f2\\fontes\\fib.cm",
+      "sha256_fonte": "3c04e95457a3b9267983fbb6cfedf2d3ae3cde642501dfb12d843df96a35d96c",
+      "sha256_fonte_10f1": "c83130de152d460b7605ae814aa823c9d701f92af88f7279ddd28d57c87d482e",
+      "sha256_binario_historico": "47f305a06e5e18adecbeb3ebe7becadf87e886d0d1ad4c9400494f3b10d89869",
+      "sha256_binario_10f1": "3324c8026075c70b83dcbd045321a0d3d1e0b1fab982f8f0e8f9164cfffbb431",
+      "opcoes": [],
+      "perfil": "user",
+      "compilou": true,
+      "retorno": 0,
+      "maquina": {
+        "instrucoes": 111,
+        "sp_inicial": 155,
+        "diretos": [
+          0,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "saltos": [
+          {
+            "pc": 1,
+            "alvo": 74,
+            "opcode": 31
+          },
+          {
+            "pc": 8,
+            "alvo": 13,
+            "opcode": 27
+          },
+          {
+            "pc": 27,
+            "alvo": 2,
+            "opcode": 33
+          },
+          {
+            "pc": 54,
+            "alvo": 2,
+            "opcode": 33
+          },
+          {
+            "pc": 79,
+            "alvo": 81,
+            "opcode": 30
+          },
+          {
+            "pc": 80,
+            "alvo": 102,
+            "opcode": 31
+          },
+          {
+            "pc": 89,
+            "alvo": 2,
+            "opcode": 33
+          },
+          {
+            "pc": 101,
+            "alvo": 110,
+            "opcode": 31
+          }
+        ],
+        "jal": [
+          {
+            "pc": 27,
+            "alvo": 2
+          },
+          {
+            "pc": 54,
+            "alvo": 2
+          },
+          {
+            "pc": 89,
+            "alvo": 2
+          }
+        ],
+        "rem": [],
+        "syscall4": [],
+        "halt": [
+          110
+        ]
+      },
+      "truncamentos": [],
+      "sha256_binario": "409ca0ac885c7b35e2f305ac51102ce4a984dd3a8ec3c4c7eaa7d977c8e6b147",
+      "sha256_assembly": "533b664fb8ca0b64cfab11f982f0cce523aa8e9462e87eded1d03ce4eab94f54",
+      "sha256_intermediario": "5058e1e2c9f3114c28459b6bc8626834e585a4e72f71ce3c7fd3a3599a25f139",
+      "igual_10f1": false
+    },
+    "gcd": {
+      "fonte": "etapa10f\\10f2\\fontes\\gcd.cm",
+      "sha256_fonte": "7160b5d974fa665161f1da921ee1b4bf00fd1fe19a15d19184d4f539fbd80c79",
+      "sha256_fonte_10f1": "7160b5d974fa665161f1da921ee1b4bf00fd1fe19a15d19184d4f539fbd80c79",
+      "sha256_binario_historico": "9a956273238081b0f527a11dcde0fcb06f9689c2691754b5e07dfe04b2b1548d",
+      "sha256_binario_10f1": "294145d4d3d849f23ecb8264afb9cf292b0cac6944f1bb690dfa622ae84286db",
+      "opcoes": [],
+      "perfil": "user",
+      "compilou": true,
+      "retorno": 0,
+      "maquina": {
+        "instrucoes": 74,
+        "sp_inicial": 155,
+        "diretos": [
+          0,
+          1,
+          16,
+          17,
+          18,
+          19
+        ],
+        "saltos": [
+          {
+            "pc": 1,
+            "alvo": 47,
+            "opcode": 31
+          },
+          {
+            "pc": 10,
+            "alvo": 12,
+            "opcode": 25
+          },
+          {
+            "pc": 11,
+            "alvo": 16,
+            "opcode": 31
+          },
+          {
+            "pc": 35,
+            "alvo": 2,
+            "opcode": 33
+          },
+          {
+            "pc": 63,
+            "alvo": 2,
+            "opcode": 33
+          }
+        ],
+        "jal": [
+          {
+            "pc": 35,
+            "alvo": 2
+          },
+          {
+            "pc": 63,
+            "alvo": 2
+          }
+        ],
+        "rem": [],
+        "syscall4": [],
+        "halt": [
+          73
+        ]
+      },
+      "truncamentos": [],
+      "sha256_binario": "294145d4d3d849f23ecb8264afb9cf292b0cac6944f1bb690dfa622ae84286db",
+      "sha256_assembly": "0e3cea73ce134244c4c3451b9a5a34264b06309f62d0a9d5059b1e3bbe25c55b",
+      "sha256_intermediario": "2454c41f3ba3a2257a32d9cbbb4f20b94658f09460c70d8c23af7e1cc08529c1",
+      "igual_10f1": true
+    },
+    "minmax": {
+      "fonte": "etapa10f\\10f2\\fontes\\minmax.cm",
+      "sha256_fonte": "b0727a5303ff3bab249152d91a85ce2c901cb031c428a3df1e39786e1cc696c7",
+      "sha256_fonte_10f1": "b0727a5303ff3bab249152d91a85ce2c901cb031c428a3df1e39786e1cc696c7",
+      "sha256_binario_historico": "7416a03fb44b67c3f8008022abf8f878b80a4784f2eea2eb5f113244f7779e3f",
+      "sha256_binario_10f1": "9c51808b598b410d0c3cf2f0090980c3186c9766a73ee0d1401a838afa222800",
+      "opcoes": [],
+      "perfil": "user",
+      "compilou": true,
+      "retorno": 0,
+      "maquina": {
+        "instrucoes": 91,
+        "sp_inicial": 155,
+        "diretos": [
+          0,
+          1,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31
+        ],
+        "saltos": [
+          {
+            "pc": 1,
+            "alvo": 61,
+            "opcode": 31
+          },
+          {
+            "pc": 20,
+            "alvo": 22,
+            "opcode": 29
+          },
+          {
+            "pc": 21,
+            "alvo": 54,
+            "opcode": 31
+          },
+          {
+            "pc": 28,
+            "alvo": 35,
+            "opcode": 28
+          },
+          {
+            "pc": 41,
+            "alvo": 48,
+            "opcode": 30
+          },
+          {
+            "pc": 53,
+            "alvo": 18,
+            "opcode": 31
+          },
+          {
+            "pc": 65,
+            "alvo": 67,
+            "opcode": 29
+          },
+          {
+            "pc": 66,
+            "alvo": 79,
+            "opcode": 31
+          },
+          {
+            "pc": 78,
+            "alvo": 63,
+            "opcode": 31
+          },
+          {
+            "pc": 86,
+            "alvo": 2,
+            "opcode": 33
+          }
+        ],
+        "jal": [
+          {
+            "pc": 86,
+            "alvo": 2
+          }
+        ],
+        "rem": [],
+        "syscall4": [],
+        "halt": [
+          90
+        ]
+      },
+      "truncamentos": [],
+      "sha256_binario": "9c51808b598b410d0c3cf2f0090980c3186c9766a73ee0d1401a838afa222800",
+      "sha256_assembly": "579e3084cd5cb8066c46c5128d174d3bc5c5e488176f46cca54ab50ef9e9d532",
+      "sha256_intermediario": "2d2107c04d928db7e97618f71a44bb98bb984f9134fa404f19bb21de52f58699",
+      "igual_10f1": true
+    },
+    "pascal": {
+      "fonte": "etapa10f\\10f2\\fontes\\pascal.cm",
+      "sha256_fonte": "efb4a7fa288ec557cb99e44706eead2d8d398bf96504a0f98b709f6e5d81e44a",
+      "sha256_fonte_10f1": "3e8b9d78f6190ffd2449bd985e4652ab378e6dc4f02fe92f62af27d2d8d4fa29",
+      "sha256_binario_historico": "1bb726f835849267fdb8608b09978ec9e4e0017dceb733310dc140609f3ba28b",
+      "sha256_binario_10f1": "8dd212ce806a4920a50616e0dc12463d218b5e5090871ffd0404adc893e193b9",
+      "opcoes": [],
+      "perfil": "user",
+      "compilou": true,
+      "retorno": 0,
+      "maquina": {
+        "instrucoes": 129,
+        "sp_inicial": 155,
+        "diretos": [
+          0,
+          26,
+          27,
+          28,
+          29
+        ],
+        "saltos": [
+          {
+            "pc": 1,
+            "alvo": 90,
+            "opcode": 31
+          },
+          {
+            "pc": 10,
+            "alvo": 12,
+            "opcode": 29
+          },
+          {
+            "pc": 11,
+            "alvo": 23,
+            "opcode": 31
+          },
+          {
+            "pc": 22,
+            "alvo": 8,
+            "opcode": 31
+          },
+          {
+            "pc": 30,
+            "alvo": 32,
+            "opcode": 29
+          },
+          {
+            "pc": 31,
+            "alvo": 87,
+            "opcode": 31
+          },
+          {
+            "pc": 36,
+            "alvo": 38,
+            "opcode": 27
+          },
+          {
+            "pc": 37,
+            "alvo": 63,
+            "opcode": 31
+          },
+          {
+            "pc": 62,
+            "alvo": 34,
+            "opcode": 31
+          },
+          {
+            "pc": 67,
+            "alvo": 69,
+            "opcode": 30
+          },
+          {
+            "pc": 68,
+            "alvo": 81,
+            "opcode": 31
+          },
+          {
+            "pc": 80,
+            "alvo": 65,
+            "opcode": 31
+          },
+          {
+            "pc": 86,
+            "alvo": 28,
+            "opcode": 31
+          },
+          {
+            "pc": 95,
+            "alvo": 97,
+            "opcode": 25
+          },
+          {
+            "pc": 96,
+            "alvo": 106,
+            "opcode": 31
+          },
+          {
+            "pc": 105,
+            "alvo": 128,
+            "opcode": 31
+          },
+          {
+            "pc": 108,
+            "alvo": 110,
+            "opcode": 30
+          },
+          {
+            "pc": 109,
+            "alvo": 120,
+            "opcode": 31
+          },
+          {
+            "pc": 115,
+            "alvo": 2,
+            "opcode": 33
+          },
+          {
+            "pc": 119,
+            "alvo": 128,
+            "opcode": 31
+          }
+        ],
+        "jal": [
+          {
+            "pc": 115,
+            "alvo": 2
+          }
+        ],
+        "rem": [],
+        "syscall4": [],
+        "halt": [
+          128
+        ]
+      },
+      "truncamentos": [],
+      "sha256_binario": "90dd58bbffe70eff9d2a61083b82d7b08ebd7f92d2c9b7f14c61b1d0766bff81",
+      "sha256_assembly": "055e44efb6bd702bdb0b8bfa1d9b8d974653d9b1b20c12767920ee1e1e36658d",
+      "sha256_intermediario": "7cf5509dac413e48189f2561f1eef1c1c78899c13d250c627f73f12fb717c874",
+      "igual_10f1": false
+    },
+    "potencia": {
+      "fonte": "etapa10f\\10f2\\fontes\\potencia.cm",
+      "sha256_fonte": "1e2df34073dc7a59911596f710d07dae769900dd373662e6516548450ed005ff",
+      "sha256_fonte_10f1": "faad43563412932a713985de24849ed869215b8d19dc107ea72e58791a1dd42d",
+      "sha256_binario_historico": "a19e9b153f626a7edf960192136ecf567512d518aeeec99483b93f1b899c4556",
+      "sha256_binario_10f1": "de7bda27b7fdb2a4cc9c50eee1c56e75978256e85b40528a69f1f39568a847d3",
+      "opcoes": [],
+      "perfil": "user",
+      "compilou": true,
+      "retorno": 0,
+      "maquina": {
+        "instrucoes": 115,
+        "sp_inicial": 155,
+        "diretos": [
+          0,
+          1,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23
+        ],
+        "saltos": [
+          {
+            "pc": 1,
+            "alvo": 80,
+            "opcode": 31
+          },
+          {
+            "pc": 12,
+            "alvo": 76,
+            "opcode": 30
+          },
+          {
+            "pc": 15,
+            "alvo": 17,
+            "opcode": 25
+          },
+          {
+            "pc": 16,
+            "alvo": 20,
+            "opcode": 31
+          },
+          {
+            "pc": 19,
+            "alvo": 76,
+            "opcode": 31
+          },
+          {
+            "pc": 22,
+            "alvo": 76,
+            "opcode": 30
+          },
+          {
+            "pc": 48,
+            "alvo": 50,
+            "opcode": 29
+          },
+          {
+            "pc": 49,
+            "alvo": 76,
+            "opcode": 31
+          },
+          {
+            "pc": 52,
+            "alvo": 54,
+            "opcode": 27
+          },
+          {
+            "pc": 53,
+            "alvo": 65,
+            "opcode": 31
+          },
+          {
+            "pc": 64,
+            "alvo": 75,
+            "opcode": 31
+          },
+          {
+            "pc": 75,
+            "alvo": 46,
+            "opcode": 31
+          },
+          {
+            "pc": 99,
+            "alvo": 2,
+            "opcode": 33
+          }
+        ],
+        "jal": [
+          {
+            "pc": 99,
+            "alvo": 2
+          }
+        ],
+        "rem": [],
+        "syscall4": [],
+        "halt": [
+          114
+        ]
+      },
+      "truncamentos": [],
+      "sha256_binario": "9ab510dc03afb27e91901c88254f794253d6da25609d2e5d2e656f8f2256e4d0",
+      "sha256_assembly": "9eed8f376788629dda007b8fa7bb92261baccc93ecc31d19e66698ee15fba819",
+      "sha256_intermediario": "5c7e3c60610c666710804cb4a40f7420caa9be0c49bfbc4e479f939154a50e4b",
+      "igual_10f1": false
+    },
+    "primos": {
+      "fonte": "etapa10f\\10f2\\fontes\\primos.cm",
+      "sha256_fonte": "d705f092da7070f8fc1a02c005b5b6ebe1dbc8e886006a0908cbc9d6a6f14036",
+      "sha256_fonte_10f1": "8db689c360998c4230d3423ff9649a85a42f737f207a5088bd11dd6c52308a8d",
+      "sha256_binario_historico": "d3697b89007d6d327ab3b5f5dfa1c5bd309b21cbd6033d69b531901e6c5518e1",
+      "sha256_binario_10f1": "54736b8fb7275ccbea19c9afcd3e1ef23c232a4021895420d80ee197ddd59f2b",
+      "opcoes": [],
+      "perfil": "user",
+      "compilou": true,
+      "retorno": 0,
+      "maquina": {
+        "instrucoes": 102,
+        "sp_inicial": 155,
+        "diretos": [
+          0,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "saltos": [
+          {
+            "pc": 1,
+            "alvo": 39,
+            "opcode": 31
+          },
+          {
+            "pc": 8,
+            "alvo": 13,
+            "opcode": 28
+          },
+          {
+            "pc": 17,
+            "alvo": 19,
+            "opcode": 29
+          },
+          {
+            "pc": 18,
+            "alvo": 35,
+            "opcode": 31
+          },
+          {
+            "pc": 24,
+            "alvo": 29,
+            "opcode": 26
+          },
+          {
+            "pc": 34,
+            "alvo": 15,
+            "opcode": 31
+          },
+          {
+            "pc": 44,
+            "alvo": 46,
+            "opcode": 30
+          },
+          {
+            "pc": 45,
+            "alvo": 93,
+            "opcode": 31
+          },
+          {
+            "pc": 52,
+            "alvo": 54,
+            "opcode": 30
+          },
+          {
+            "pc": 53,
+            "alvo": 90,
+            "opcode": 31
+          },
+          {
+            "pc": 65,
+            "alvo": 2,
+            "opcode": 33
+          },
+          {
+            "pc": 78,
+            "alvo": 84,
+            "opcode": 26
+          },
+          {
+            "pc": 89,
+            "alvo": 50,
+            "opcode": 31
+          },
+          {
+            "pc": 92,
+            "alvo": 101,
+            "opcode": 31
+          }
+        ],
+        "jal": [
+          {
+            "pc": 65,
+            "alvo": 2
+          }
+        ],
+        "rem": [
+          21
+        ],
+        "syscall4": [],
+        "halt": [
+          101
+        ]
+      },
+      "truncamentos": [],
+      "sha256_binario": "c4e45c43b127fb98128d0afb2bdd2297600ac1aa3e99cc8f5795b19f0f0bc914",
+      "sha256_assembly": "0e6bd6525bb4a83e84c62a707625cfeef956cc60d63852b6efe6b3945f51dcf9",
+      "sha256_intermediario": "484b7817eb8f93b99f05d264aee107302d7d5c4869c51d973b227a6b4c83242b",
+      "igual_10f1": false
+    },
+    "somaAte": {
+      "fonte": "etapa10f\\10f2\\fontes\\somaAte.cm",
+      "sha256_fonte": "a1d46bee0ad989fc075fe9bea945a0351addc685832717a61ce0a2237db0be47",
+      "sha256_fonte_10f1": "a1d46bee0ad989fc075fe9bea945a0351addc685832717a61ce0a2237db0be47",
+      "sha256_binario_historico": "946240ec3fb947fe22477b278b7b3ecad86851afebbe046997b3e83e7767b1c4",
+      "sha256_binario_10f1": "59af46ec8aaefb90abd3c95fbc96ddd7c791c02a2b3395e516d2c1d12a3379dd",
+      "opcoes": [],
+      "perfil": "user",
+      "compilou": true,
+      "retorno": 0,
+      "maquina": {
+        "instrucoes": 53,
+        "sp_inicial": 155,
+        "diretos": [
+          0,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "saltos": [
+          {
+            "pc": 1,
+            "alvo": 29,
+            "opcode": 31
+          },
+          {
+            "pc": 12,
+            "alvo": 14,
+            "opcode": 30
+          },
+          {
+            "pc": 13,
+            "alvo": 25,
+            "opcode": 31
+          },
+          {
+            "pc": 24,
+            "alvo": 10,
+            "opcode": 31
+          },
+          {
+            "pc": 40,
+            "alvo": 2,
+            "opcode": 33
+          }
+        ],
+        "jal": [
+          {
+            "pc": 40,
+            "alvo": 2
+          }
+        ],
+        "rem": [],
+        "syscall4": [],
+        "halt": [
+          52
+        ]
+      },
+      "truncamentos": [],
+      "sha256_binario": "59af46ec8aaefb90abd3c95fbc96ddd7c791c02a2b3395e516d2c1d12a3379dd",
+      "sha256_assembly": "be598988f7b796b5c30587ccc7605442414e1529ebcaeb7bb15b0d17191688a9",
+      "sha256_intermediario": "4ff89655b78e0f3575a163bfe6a407c62538f73b486316036dfdab04a0e14a25",
+      "igual_10f1": true
+    },
+    "sort": {
+      "fonte": "etapa10f\\10f2\\fontes\\sort.cm",
+      "sha256_fonte": "2b0ac158e3d3994597dd523f90fd96c590c68c9c8670f2ea4825252fee94e182",
+      "sha256_fonte_10f1": "2b0ac158e3d3994597dd523f90fd96c590c68c9c8670f2ea4825252fee94e182",
+      "sha256_binario_historico": "f4aa5341f737b93bd12f75a4a64daebd7ffdfa24c0844b6c58bcbcc62812d7e0",
+      "sha256_binario_10f1": "1300f623434d822c708217912339efa6a5ae4a4d5045e2496811a06adf1b2468",
+      "opcoes": [],
+      "perfil": "user",
+      "compilou": true,
+      "retorno": 0,
+      "maquina": {
+        "instrucoes": 194,
+        "sp_inicial": 155,
+        "diretos": [
+          0,
+          1,
+          2,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38
+        ],
+        "saltos": [
+          {
+            "pc": 1,
+            "alvo": 144,
+            "opcode": 31
+          },
+          {
+            "pc": 25,
+            "alvo": 27,
+            "opcode": 29
+          },
+          {
+            "pc": 26,
+            "alvo": 48,
+            "opcode": 31
+          },
+          {
+            "pc": 33,
+            "alvo": 42,
+            "opcode": 28
+          },
+          {
+            "pc": 47,
+            "alvo": 23,
+            "opcode": 31
+          },
+          {
+            "pc": 67,
+            "alvo": 69,
+            "opcode": 29
+          },
+          {
+            "pc": 68,
+            "alvo": 141,
+            "opcode": 31
+          },
+          {
+            "pc": 93,
+            "alvo": 2,
+            "opcode": 33
+          },
+          {
+            "pc": 140,
+            "alvo": 62,
+            "opcode": 31
+          },
+          {
+            "pc": 148,
+            "alvo": 150,
+            "opcode": 29
+          },
+          {
+            "pc": 149,
+            "alvo": 162,
+            "opcode": 31
+          },
+          {
+            "pc": 161,
+            "alvo": 146,
+            "opcode": 31
+          },
+          {
+            "pc": 171,
+            "alvo": 52,
+            "opcode": 33
+          },
+          {
+            "pc": 179,
+            "alvo": 181,
+            "opcode": 29
+          },
+          {
+            "pc": 180,
+            "alvo": 193,
+            "opcode": 31
+          },
+          {
+            "pc": 192,
+            "alvo": 177,
+            "opcode": 31
+          }
+        ],
+        "jal": [
+          {
+            "pc": 93,
+            "alvo": 2
+          },
+          {
+            "pc": 171,
+            "alvo": 52
+          }
+        ],
+        "rem": [],
+        "syscall4": [],
+        "halt": [
+          193
+        ]
+      },
+      "truncamentos": [],
+      "sha256_binario": "1300f623434d822c708217912339efa6a5ae4a4d5045e2496811a06adf1b2468",
+      "sha256_assembly": "0ec9e9697717326db7c84467f354246edbbaadbc40ec07a5c609b62c4b56ae95",
+      "sha256_intermediario": "f7a3f59f7331e45babe26bc132707e26e2caf2e003e32b99769460ebd5799b62",
+      "igual_10f1": true
+    }
+  }
+}

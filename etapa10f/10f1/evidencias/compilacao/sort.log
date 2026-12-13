@@ -1,0 +1,191 @@
+C:\Users\ohnom\AppData\Local\Temp\comp_10f1_8d22jwm2\cminus.exe C:\Users\ohnom\OneDrive\Desktop\ProjetoCompiladoresAtualizado\algoritmos\sort.cm
+Analise sintatica concluida com sucesso!
+Analise semantica: Nenhum erro encontrado.
+
+--------------------------------------------------------------------------------------------------------------------------
+|                                      TABELA DE SIMBOLOS DO COMPILADOR C-MINUS                                          |
+--------------------------------------------------------------------------------------------------------------------------
+NOME                 | TIPO       | CATEGORIA      | ESCOPO       | END      | TAM_MEM  | ARRAY   | PARAM   | LINHA 
+--------------------------------------------------------------------------------------------------------------------------
+main                 | void       | FUNC           | global       | -        | 0        | nao     | nao     | 31    
+sort                 | void       | FUNC           | global       | -        | 0        | nao     | nao     | 18    
+minloc               | int        | FUNC           | global       | -        | 0        | nao     | nao     | 3     
+vet                  | int[]      | ARRAY_GLOBAL   | global       | 16       | 10       | sim     | nao     | 1     
+output               | void       | FUNC           | global       | -        | 0        | nao     | nao     | 0     
+input                | int        | FUNC           | global       | -        | 0        | nao     | nao     | 0     
+k                    | int        | VAR_LOCAL      | minloc       | 31       | 1        | nao     | nao     | 4     
+x                    | int        | VAR_LOCAL      | minloc       | 30       | 1        | nao     | nao     | 4     
+i                    | int        | VAR_LOCAL      | minloc       | 29       | 1        | nao     | nao     | 4     
+high                 | int        | PARAM          | minloc       | 28       | 1        | nao     | sim     | 3     
+low                  | int        | PARAM          | minloc       | 27       | 1        | nao     | sim     | 3     
+a                    | int[]      | PARAM_ARRAY    | minloc       | 26       | 1        | sim     | sim     | 3     
+k                    | int        | VAR_LOCAL      | sort         | 36       | 1        | nao     | nao     | 19    
+i                    | int        | VAR_LOCAL      | sort         | 35       | 1        | nao     | nao     | 19    
+high                 | int        | PARAM          | sort         | 34       | 1        | nao     | sim     | 18    
+low                  | int        | PARAM          | sort         | 33       | 1        | nao     | sim     | 18    
+a                    | int[]      | PARAM_ARRAY    | sort         | 32       | 1        | sim     | sim     | 18    
+t                    | int        | VAR_LOCAL      | sort         | 37       | 1        | nao     | nao     | 22    
+i                    | int        | VAR_LOCAL      | main         | 38       | 1        | nao     | nao     | 33    
+--------------------------------------------------------------------------------------------------------------------------
+Proxima posicao livre para variaveis: mem[39]
+--------------------------------------------------------------------------------------------------------------------------
+
+
+================================================================================
+                      ARVORE SINTATICA ABSTRATA (AST)
+================================================================================
+[int] Array
+  [vet] (array)
+    Const: 10
+[int] Function
+  [minloc] (function)
+    [int] Array
+      [a] (array)
+    [int] Var
+      [low] (declaration)
+    [int] Var
+      [high] (declaration)
+    Compound Statement
+      [int] Var
+        [i] (declaration)
+      [int] Var
+        [x] (declaration)
+      [int] Var
+        [k] (declaration)
+      Assign (=)
+        [k] (access)
+        [low] (access)
+      Assign (=)
+        [x] (access)
+        [a] (array)
+          [low] (access)
+      Assign (=)
+        [i] (access)
+        Op: +
+          [low] (access)
+          Const: 1
+      While
+        Op: <
+          [i] (access)
+          [high] (access)
+        Compound Statement
+          If
+            Op: <
+              [a] (array)
+                [i] (access)
+              [x] (access)
+            Compound Statement
+              Assign (=)
+                [x] (access)
+                [a] (array)
+                  [i] (access)
+              Assign (=)
+                [k] (access)
+                [i] (access)
+          Assign (=)
+            [i] (access)
+            Op: +
+              [i] (access)
+              Const: 1
+      Return
+        [k] (access)
+[void] Function
+  [sort] (function)
+    [int] Array
+      [a] (array)
+    [int] Var
+      [low] (declaration)
+    [int] Var
+      [high] (declaration)
+    Compound Statement
+      [int] Var
+        [i] (declaration)
+      [int] Var
+        [k] (declaration)
+      Assign (=)
+        [i] (access)
+        [low] (access)
+      While
+        Op: <
+          [i] (access)
+          Op: -
+            [high] (access)
+            Const: 1
+        Compound Statement
+          [int] Var
+            [t] (declaration)
+          Assign (=)
+            [k] (access)
+            Call: minloc()
+              [a] (array)
+              [i] (access)
+              [high] (access)
+          Assign (=)
+            [t] (access)
+            [a] (array)
+              [k] (access)
+          Assign (=)
+            [a] (array)
+              [k] (access)
+            [a] (array)
+              [i] (access)
+          Assign (=)
+            [a] (array)
+              [i] (access)
+            [t] (access)
+          Assign (=)
+            [i] (access)
+            Op: +
+              [i] (access)
+              Const: 1
+[void] Function
+  [main] (function)
+    Compound Statement
+      [int] Var
+        [i] (declaration)
+      Assign (=)
+        [i] (access)
+        Const: 0
+      While
+        Op: <
+          [i] (access)
+          Const: 10
+        Compound Statement
+          Assign (=)
+            [vet] (array)
+              [i] (access)
+            Call: input()
+          Assign (=)
+            [i] (access)
+            Op: +
+              [i] (access)
+              Const: 1
+      Call: sort()
+        [vet] (array)
+        Const: 0
+        Const: 10
+      Assign (=)
+        [i] (access)
+        Const: 0
+      While
+        Op: <
+          [i] (access)
+          Const: 10
+        Compound Statement
+          Call: output()
+            [vet] (array)
+              [i] (access)
+          Assign (=)
+            [i] (access)
+            Op: +
+              [i] (access)
+              Const: 1
+================================================================================
+
+Arquivo GraphViz gerado: ast.dot
+Para gerar a imagem, execute:
+   dot -Tpng ast.dot -o ast.png
+   dot -Tsvg ast.dot -o ast.svg (recomendado)
+
+Código Assembly gerado com sucesso: assembly_customizado.txt
+Binário gerado com sucesso: codigo_binario.txt

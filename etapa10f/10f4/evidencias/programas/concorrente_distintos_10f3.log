@@ -1,0 +1,69 @@
+C:\intelFPGA_lite\19.1\modelsim_ase\win32aloem\vsim.exe -c -voptargs=+acc -gQUANTUM=512 tb_programa10f3 +n=2 +menu=1 +sp=255 +max_commits=450000 +max_ciclos=900000 +ultimo_estatico=39 +kernel_main=307 +kernel_retomar=251 -do "run -all; quit -f"
+Reading C:/intelFPGA_lite/19.1/modelsim_ase/tcl/vsim/pref.tcl
+
+# 10.5b
+
+# vsim -c -voptargs="+acc" tb_programa10f3 "+n=2" "+menu=1" "+sp=255" "+max_commits=450000" "+max_ciclos=900000" "+ultimo_estatico=39" "+kernel_main=307" "+kernel_retomar=251" -do "run -all; quit -f" -gQUANTUM=512 
+# Start time: 22:52:13 on Dec 01,2026
+# Loading sv_std.std
+# Loading work.tb_programa10f3
+# Loading work.ProcessadorVerilog_Etapa10E
+# Loading work.ProcessadorVerilog
+# Loading work.recarga_catalogo10e
+# Loading work.divisorDeFrequencia
+# Loading work.TemporizadorQuantum
+# Loading work.moduloPC_janela_recarga
+# Loading work.somador1
+# Loading work.memoriaInstrucoes
+# Loading work.ControladorBoot
+# Loading work.HDSimulado
+# Loading work.carregadorProgramas
+# Loading work.BiosROM
+# Loading work.SeletorInstrucoes
+# Loading work.moduloDebounce
+# Loading work.unidadeDeControle
+# Loading work.controleEncerramento
+# Loading work.moduloEntrada
+# Loading work.extensorDeSinal
+# Loading work.MUXReg
+# Loading work.bancoDeRegistradores
+# Loading work.DecodificadorBCD
+# Loading work.MUX
+# Loading work.MUX0
+# Loading work.ula
+# Loading work.somadorBranch
+# Loading work.MemoriaDados10D
+# Loading work.controladorLCD9D
+# Loading work.escalonadorRR10
+# Loading work.gerenciadorContextos10
+# Loading work.memoriaContextos
+# Loading work.contexto_sync
+# run -all
+# JAL PID 0 PC 108 ALVO 2 A0 10 A1 0 A2 0
+# JAL PID 0 PC 35 ALVO 2 A0 9 A1 0 A2 0
+# JAL PID 0 PC 35 ALVO 2 A0 8 A1 0 A2 0
+# JAL PID 0 PC 35 ALVO 2 A0 7 A1 0 A2 0
+# JAL PID 1 PC 78 ALVO 2 A0 48 A1 18 A2 0
+# JAL PID 1 PC 43 ALVO 2 A0 18 A1 12 A2 0
+# JAL PID 1 PC 43 ALVO 2 A0 12 A1 6 A2 0
+# JAL PID 1 PC 43 ALVO 2 A0 6 A1 0 A2 0
+# ENCERROU PID 1 PC 89 OP 38 SP 255 RET 0
+# ENCERROU PID 0 PC 130 OP 38 SP 255 RET 0
+# APRESENTA 0 0 55 0
+# APRESENTA 1 0 6 0
+# KERNEL PILHA 4 META 2 RESULTADOS 2
+# MENU PC 61 APRESENTADOS 2 FORA_FAIXA 0
+# PID 0 IN 1 DEPTH 10 CALLS 177 SP_LOW 217 OVER 0 UNDER 0 REM 0 COUNT 1 OUT_OVER 0
+# DADOS 0 00000000000000000000000000000000000000000000000000000000001f0001 0000000000000000000000000000000000000000000000000000000000000000 fffffffffe000000000000000000000000000000000000000000000000000000
+# DIVISOES 0 0
+# BUFFER 0 0 00000037
+# PID 1 IN 2 DEPTH 4 CALLS 4 SP_LOW 244 OVER 0 UNDER 0 REM 0 COUNT 1 OUT_OVER 0
+# DADOS 1 00000000000000000000000000000000000000000000000000000000000f0003 0000000000000000000000000000000000000000000000000000000000000000 fff0000000000000000000000000000000000000000000000000000000000000
+# DIVISOES 1 3
+# BUFFER 1 0 00000006
+# CONTEXTOS 2 RETOMADAS 1
+# FIM ENCERROU PC 32 COMMITS 8606 CICLOS 11769 IRQ 1 CARGAS 3 HALTS 2
+# ** Note: $finish    : C:/Users/ohnom/AppData/Local/Temp/FPGA_10F4_ncd3sebf/tb_programas_10f4.v(64)
+#    Time: 18470752 ns  Iteration: 0  Instance: /tb_programa10f3
+# End time: 22:52:18 on Dec 01,2026, Elapsed time: 0:00:05
+# Errors: 0, Warnings: 0

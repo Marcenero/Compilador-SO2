@@ -1,0 +1,26 @@
+*** CODIGO INTERMEDIARIO QUADRUPLAS ***
+
+(GLOBAL_ARRAY, int, %0, 228)
+(FUNC, int, contagem, _)
+(PARAM, int, %1, _)
+(BNE, %1, 0, _L0)
+(LOAD_ARRAY, @0, %0, 227)
+(RETURN, @0, _, _)
+(LABEL, _L0, _, _)
+(SUB, @1, %1, 1)
+(ARG, @1, _, _)
+(CALL, @2, contagem, 1)
+(ADD, @3, @2, 1)
+(RETURN, @3, _, _)
+(END_FUNC, _, _, _)
+(FUNC, int, main, _)
+(STORE_ARRAY, %0, 227, 77)
+(CALL, @4, input, 0)
+(ARG, @4, _, _)
+(CALL, @5, contagem, 1)
+(ARG, @5, _, _)
+(CALL, _, output, 1)
+(RETURN, 9, _, _)
+(END_FUNC, _, _, _)
+
+******************************************

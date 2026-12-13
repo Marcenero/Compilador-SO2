@@ -1,0 +1,74 @@
+COMMAND ['C:\\intelFPGA_lite\\19.1\\modelsim_ase\\win32aloem\\vsim.exe', '-c', '-lib', 'work', 'tb_9b', '+l0=27', '+l1=27', '+mask=2', '+rounds=1', '+first=1', '+invalid=0', '+user=0', '+irqhalt=0', '+unsafe=0', '+r0=-1', '+r1=18', '-do', 'run -all; quit -f']
+Reading C:/intelFPGA_lite/19.1/modelsim_ase/tcl/vsim/pref.tcl
+
+# 10.5b
+
+# vsim -c -lib work tb_9b "+l0=27" "+l1=27" "+mask=2" "+rounds=1" "+first=1" "+invalid=0" "+user=0" "+irqhalt=0" "+unsafe=0" "+r0=-1" "+r1=18" -do "run -all; quit -f" 
+# Start time: 17:57:00 on Nov 16,2026
+# Loading sv_std.std
+# Loading work.tb_9b
+# Loading work.ProcessadorVerilog
+# Loading work.divisorDeFrequencia
+# Loading work.TemporizadorQuantum
+# Loading work.moduloPC
+# Loading work.somador1
+# Loading work.memoriaInstrucoes
+# Loading work.ControladorBoot
+# Loading work.HDSimulado
+# Loading work.carregadorProgramas
+# Loading work.BiosROM
+# Loading work.SeletorInstrucoes
+# Loading work.moduloDebounce
+# Loading work.unidadeDeControle
+# Loading work.controleEncerramento
+# Loading work.moduloEntrada
+# Loading work.extensorDeSinal
+# Loading work.MUXReg
+# Loading work.bancoDeRegistradores
+# Loading work.moduloSaida
+# Loading work.DecodificadorBCD
+# Loading work.MUX
+# Loading work.MUX0
+# Loading work.ula
+# Loading work.somadorBranch
+# Loading work.MemoriaDados
+# Loading work.escalonadorRoundRobin
+# Loading work.gerenciadorContextos
+# Loading work.memoriaContextos
+# run -all
+# CONFIG ACEITA PC=0 mascara=2 rodada=1
+# INICIO rodada=1 p=1 registradores zerados e contextos invalidados
+# EXEC p=1 PC=128 op=47d000bf estado=0/1
+# EXEC p=1 PC=129 op=7c00008d estado=0/1
+# EXEC p=1 PC=141 op=44000009 estado=0/1
+# EXEC p=1 PC=142 op=4c000060 estado=0/1
+# EXEC p=1 PC=143 op=48000069 estado=0/1
+# EXEC p=1 PC=144 op=540f4000 estado=0/1
+# EXEC p=1 PC=145 op=2fdf4001 estado=0/1
+# EXEC p=1 PC=146 op=84000082 estado=0/1
+# EXEC p=1 PC=130 op=57ff4000 estado=0/1
+# EXEC p=1 PC=131 op=2fdf4001 estado=0/1
+# EXEC p=1 PC=132 op=48000060 estado=0/1
+# EXEC p=1 PC=133 op=4c000068 estado=0/1
+# EXEC p=1 PC=134 op=48000068 estado=0/1
+# EXEC p=1 PC=135 op=48100068 estado=0/1
+# EXEC p=1 PC=136 op=00300100 estado=0/1
+# EXEC p=1 PC=137 op=63e0c000 estado=0/1
+# EXEC p=1 PC=138 op=2bdf4001 estado=0/1
+# EXEC p=1 PC=139 op=53ff4000 estado=0/1
+# EXEC p=1 PC=140 op=83f00000 estado=0/1
+# EXEC p=1 PC=147 op=2bdf4001 estado=0/1
+# EXEC p=1 PC=148 op=500f4000 estado=0/1
+# EXEC p=1 PC=149 op=4c000069 estado=0/1
+# EXEC p=1 PC=150 op=604f8000 estado=0/1
+# EXEC p=1 PC=151 op=60010000 estado=0/1
+# EXEC p=1 PC=152 op=4c000069 estado=0/1
+# TERMINO p=1 PC=153 continuar=0
+# PASSOU 9B mask=2 rounds=1 irq=0 eret=0 end=0/1 invalid=0 user=0 irqhalt=0
+# ** Note: $finish    : C:/Users/ohnom/OneDrive/Desktop/ProjetoCompiladoresAtualizado/etapa9b_integrado/tb_9b.v(98)
+#    Time: 589191 ns  Iteration: 0  Instance: /tb_9b
+# End time: 17:57:01 on Nov 16,2026, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+
+
+EXIT 0

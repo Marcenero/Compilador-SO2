@@ -1,0 +1,51 @@
+C:\Users\ohnom\AppData\Local\Temp\FPGA_10F3C_wbx0ajcx\cminus.exe --profile user-so C:\Users\ohnom\OneDrive\Desktop\ProjetoCompiladoresAtualizado\etapa10f\10f3\testes\sondas\fronteira_pilha.cm
+Analise sintatica concluida com sucesso!
+Analise semantica: Nenhum erro encontrado.
+
+--------------------------------------------------------------------------------------------------------------------------
+|                                      TABELA DE SIMBOLOS DO COMPILADOR C-MINUS                                          |
+--------------------------------------------------------------------------------------------------------------------------
+NOME                 | TIPO       | CATEGORIA      | ESCOPO       | END      | TAM_MEM  | ARRAY   | PARAM   | LINHA 
+--------------------------------------------------------------------------------------------------------------------------
+main                 | int        | FUNC           | global       | -        | 0        | nao     | nao     | 7     
+ler                  | int        | FUNC           | global       | -        | 0        | nao     | nao     | 3     
+canario              | int[]      | ARRAY_GLOBAL   | global       | 16       | 239      | sim     | nao     | 1     
+output               | void       | FUNC           | global       | -        | 0        | nao     | nao     | 0     
+input                | int        | FUNC           | global       | -        | 0        | nao     | nao     | 0     
+--------------------------------------------------------------------------------------------------------------------------
+Proxima posicao livre para variaveis: mem[255]
+--------------------------------------------------------------------------------------------------------------------------
+
+
+================================================================================
+                      ARVORE SINTATICA ABSTRATA (AST)
+================================================================================
+[int] Array
+  [canario] (array)
+    Const: 239
+[int] Function
+  [ler] (function)
+    Compound Statement
+      Return
+        [canario] (array)
+          Const: 238
+[int] Function
+  [main] (function)
+    Compound Statement
+      Assign (=)
+        [canario] (array)
+          Const: 238
+        Const: 77
+      Call: output()
+        Call: ler()
+      Return
+        Const: 5
+================================================================================
+
+Arquivo GraphViz gerado: ast.dot
+Para gerar a imagem, execute:
+   dot -Tpng ast.dot -o ast.png
+   dot -Tsvg ast.dot -o ast.svg (recomendado)
+
+Código Assembly gerado com sucesso: assembly_customizado.txt
+Binario gerado com sucesso: codigo_binario.txt

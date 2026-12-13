@@ -1,0 +1,72 @@
+{
+  "regressoes": {
+    "busca.cm": {
+      "base": 0,
+      "atual": 0,
+      "binarios_iguais": true,
+      "erro_base": ""
+    },
+    "fat.cm": {
+      "base": 0,
+      "atual": 0,
+      "binarios_iguais": true,
+      "erro_base": ""
+    },
+    "fib.cm": {
+      "base": 0,
+      "atual": 0,
+      "binarios_iguais": true,
+      "erro_base": ""
+    },
+    "gcd.cm": {
+      "base": 0,
+      "atual": 0,
+      "binarios_iguais": true,
+      "erro_base": ""
+    },
+    "minmax.cm": {
+      "base": 0,
+      "atual": 0,
+      "binarios_iguais": true,
+      "erro_base": ""
+    },
+    "pascal.cm": {
+      "base": 0,
+      "atual": 0,
+      "binarios_iguais": true,
+      "erro_base": ""
+    },
+    "potencia.cm": {
+      "base": 0,
+      "atual": 0,
+      "binarios_iguais": true,
+      "erro_base": ""
+    },
+    "primos.cm": {
+      "base": 0,
+      "atual": 0,
+      "binarios_iguais": true,
+      "erro_base": ""
+    },
+    "somaAte.cm": {
+      "base": 0,
+      "atual": 0,
+      "binarios_iguais": true,
+      "erro_base": ""
+    },
+    "sort.cm": {
+      "base": 0,
+      "atual": 0,
+      "binarios_iguais": true,
+      "erro_base": ""
+    }
+  },
+  "casos_instrucoes_e_invalidos": 35,
+  "bios": [
+    "10001000000000000000000000000000",
+    "01000100010100000000000000000111",
+    "10110000000000000000000000000000",
+    "01000100010100000000000000000000",
+    "10101000000000000000000000000000"
+  ]
+}

@@ -1,0 +1,59 @@
+C:\Users\ohnom\AppData\Local\Temp\FPGA_10F3B_55htd4lr\cminus.exe C:\Users\ohnom\OneDrive\Desktop\ProjetoCompiladoresAtualizado\etapa10f\10f1\testes\sondas\fib_expressao.cm
+Analise sintatica concluida com sucesso!
+Analise semantica: Nenhum erro encontrado.
+
+--------------------------------------------------------------------------------------------------------------------------
+|                                      TABELA DE SIMBOLOS DO COMPILADOR C-MINUS                                          |
+--------------------------------------------------------------------------------------------------------------------------
+NOME                 | TIPO       | CATEGORIA      | ESCOPO       | END      | TAM_MEM  | ARRAY   | PARAM   | LINHA 
+--------------------------------------------------------------------------------------------------------------------------
+main                 | void       | FUNC           | global       | -        | 0        | nao     | nao     | 8     
+fib                  | int        | FUNC           | global       | -        | 0        | nao     | nao     | 1     
+output               | void       | FUNC           | global       | -        | 0        | nao     | nao     | 0     
+input                | int        | FUNC           | global       | -        | 0        | nao     | nao     | 0     
+n                    | int        | PARAM          | fib          | 16       | 1        | nao     | sim     | 1     
+--------------------------------------------------------------------------------------------------------------------------
+Proxima posicao livre para variaveis: mem[17]
+--------------------------------------------------------------------------------------------------------------------------
+
+
+================================================================================
+                      ARVORE SINTATICA ABSTRATA (AST)
+================================================================================
+[int] Function
+  [fib] (function)
+    [int] Var
+      [n] (declaration)
+    Compound Statement
+      If
+        Op: <=
+          [n] (access)
+          Const: 1
+        Compound Statement
+          Return
+            [n] (access)
+      Return
+        Op: +
+          Call: fib()
+            Op: -
+              [n] (access)
+              Const: 1
+          Call: fib()
+            Op: -
+              [n] (access)
+              Const: 2
+[void] Function
+  [main] (function)
+    Compound Statement
+      Call: output()
+        Call: fib()
+          Call: input()
+================================================================================
+
+Arquivo GraphViz gerado: ast.dot
+Para gerar a imagem, execute:
+   dot -Tpng ast.dot -o ast.png
+   dot -Tsvg ast.dot -o ast.svg (recomendado)
+
+Código Assembly gerado com sucesso: assembly_customizado.txt
+Binario gerado com sucesso: codigo_binario.txt

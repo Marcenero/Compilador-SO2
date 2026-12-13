@@ -1,0 +1,38 @@
+C:\Users\ohnom\AppData\Local\Temp\FPGA_10F3A_ten96qvu\cminus.exe C:\Users\ohnom\AppData\Local\Temp\FPGA_10F3A_ten96qvu\neg_ir_atribuicao\ir_atribuicao.cm
+Analise sintatica concluida com sucesso!
+Analise semantica: Nenhum erro encontrado.
+
+--------------------------------------------------------------------------------------------------------------------------
+|                                      TABELA DE SIMBOLOS DO COMPILADOR C-MINUS                                          |
+--------------------------------------------------------------------------------------------------------------------------
+NOME                 | TIPO       | CATEGORIA      | ESCOPO       | END      | TAM_MEM  | ARRAY   | PARAM   | LINHA 
+--------------------------------------------------------------------------------------------------------------------------
+main                 | void       | FUNC           | global       | -        | 0        | nao     | nao     | 1     
+output               | void       | FUNC           | global       | -        | 0        | nao     | nao     | 0     
+input                | int        | FUNC           | global       | -        | 0        | nao     | nao     | 0     
+x                    | int        | VAR_LOCAL      | main         | 16       | 1        | nao     | nao     | 1     
+--------------------------------------------------------------------------------------------------------------------------
+Proxima posicao livre para variaveis: mem[17]
+--------------------------------------------------------------------------------------------------------------------------
+
+
+================================================================================
+                      ARVORE SINTATICA ABSTRATA (AST)
+================================================================================
+[void] Function
+  [main] (function)
+    Compound Statement
+      [int] Var
+        [x] (declaration)
+      Call: output()
+        Assign (=)
+          [x] (access)
+          Const: 1
+================================================================================
+
+Arquivo GraphViz gerado: ast.dot
+Para gerar a imagem, execute:
+   dot -Tpng ast.dot -o ast.png
+   dot -Tsvg ast.dot -o ast.svg (recomendado)
+
+ERRO IR: atribuicao usada como valor na linha 1.

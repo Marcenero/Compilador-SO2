@@ -1,0 +1,12 @@
+# dados estaticos: ultimo=15 argumentos=0..15
+loadIM t61 155
+jump main
+main:
+# reserva entrada main palavras=0
+loadIM t0 21
+out t0
+loadIM t62 7
+jump _so_exit_main
+_so_exit_main:
+halt
+# fim de função

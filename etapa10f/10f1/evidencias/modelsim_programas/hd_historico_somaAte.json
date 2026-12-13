@@ -1,0 +1,31 @@
+{
+  "capacidade_hd": 8192,
+  "catalogo_reservado": [
+    0,
+    63
+  ],
+  "palavras_por_registro": 5,
+  "kernel": {
+    "id": 0,
+    "nome": "kernel",
+    "origem_hd": 128,
+    "fim_exclusivo": 362,
+    "tamanho": 234,
+    "entrada_logica": 0,
+    "sha256_binario": null,
+    "sha256_palavras": "ee2c1047c12cf6ab7829718900c73331507eb03c6dcfe63e0ac7b84457cf6817"
+  },
+  "programas": [
+    {
+      "id": 9,
+      "nome": "somaAte",
+      "origem_hd": 362,
+      "fim_exclusivo": 415,
+      "tamanho": 53,
+      "entrada_logica": 0,
+      "sha256_binario": "946240ec3fb947fe22477b278b7b3ecad86851afebbe046997b3e83e7767b1c4",
+      "sha256_palavras": "946240ec3fb947fe22477b278b7b3ecad86851afebbe046997b3e83e7767b1c4"
+    }
+  ],
+  "sha256_imagem": "0e8b0560985e08529073743788dbfa3c5b9897983b90379cdd9752a9ce00e679"
+}

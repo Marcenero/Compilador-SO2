@@ -1,0 +1,96 @@
+COMMAND ['C:\\intelFPGA_lite\\19.1\\modelsim_ase\\win32aloem\\vlib.exe', 'work']
+
+
+EXIT 0
+COMMAND ['C:\\intelFPGA_lite\\19.1\\modelsim_ase\\win32aloem\\vlog.exe', '-sv', '-work', 'work', 'C:\\Users\\ohnom\\OneDrive\\Desktop\\Unifesp\\Lab. CD\\FPGA\\EscalonadorVerilog\\escalonadorRoundRobin.v', 'C:\\Users\\ohnom\\OneDrive\\Desktop\\Unifesp\\Lab. CD\\FPGA\\MemoriaContextosVerilog\\memoriaContextos.v', 'C:\\Users\\ohnom\\OneDrive\\Desktop\\Unifesp\\Lab. CD\\FPGA\\GerenciadorContextosVerilog\\gerenciadorContextos.v', 'C:\\Users\\ohnom\\OneDrive\\Desktop\\Unifesp\\Lab. CD\\FPGA\\TemporizadorQuantumVerilog\\TemporizadorQuantum.v', 'C:\\Users\\ohnom\\OneDrive\\Desktop\\Unifesp\\Lab. CD\\FPGA\\SeletorInstrucoesVerilog\\SeletorInstrucoes.v', 'C:\\Users\\ohnom\\OneDrive\\Desktop\\Unifesp\\Lab. CD\\FPGA\\BIOSVerilog\\BiosROM.v', 'C:\\Users\\ohnom\\OneDrive\\Desktop\\Unifesp\\Lab. CD\\FPGA\\HDSimuladoVerilog\\HDSimulado.v', 'C:\\Users\\ohnom\\OneDrive\\Desktop\\Unifesp\\Lab. CD\\FPGA\\CarregadorProgramasVerilog\\carregadorProgramas.v', 'C:\\Users\\ohnom\\OneDrive\\Desktop\\Unifesp\\Lab. CD\\FPGA\\ControladorBootVerilog\\ControladorBoot.v', 'C:\\Users\\ohnom\\OneDrive\\Desktop\\Unifesp\\Lab. CD\\FPGA\\ControleEncerramentoVerilog\\controleEncerramento.v', 'C:\\Users\\ohnom\\OneDrive\\Desktop\\Unifesp\\Lab. CD\\FPGA\\ModuloDebounce\\moduloDebounce.v', 'C:\\Users\\ohnom\\OneDrive\\Desktop\\Unifesp\\Lab. CD\\FPGA\\DivisorDeFrequenciaVerilog\\divisorDeFrequencia.v', 'C:\\Users\\ohnom\\OneDrive\\Desktop\\Unifesp\\Lab. CD\\FPGA\\ModuloEntrada\\moduloEntrada.v', 'C:\\Users\\ohnom\\OneDrive\\Desktop\\Unifesp\\Lab. CD\\FPGA\\ModuloSaida\\moduloSaida.v', 'C:\\Users\\ohnom\\OneDrive\\Desktop\\Unifesp\\Lab. CD\\FPGA\\DecodificadorBCDVerilog\\DecodificadorBCD.v', 'C:\\Users\\ohnom\\OneDrive\\Desktop\\Unifesp\\Lab. CD\\FPGA\\MUXReg\\MUXReg.v', 'C:\\Users\\ohnom\\OneDrive\\Desktop\\Unifesp\\Lab. CD\\FPGA\\MUX0Processador\\MUX0.v', 'C:\\Users\\ohnom\\OneDrive\\Desktop\\Unifesp\\Lab. CD\\FPGA\\UnidadeDeControle\\unidadeDeControle.v', 'C:\\Users\\ohnom\\OneDrive\\Desktop\\Unifesp\\Lab. CD\\FPGA\\ExtensorDeSinal\\extensorDeSinal.v', 'C:\\Users\\ohnom\\OneDrive\\Desktop\\Unifesp\\Lab. CD\\FPGA\\SomadorBranchVerilog\\somadorBranch.v', 'C:\\Users\\ohnom\\OneDrive\\Desktop\\Unifesp\\Lab. CD\\FPGA\\Somador1Verilog\\somador1.v', 'C:\\Users\\ohnom\\OneDrive\\Desktop\\Unifesp\\Lab. CD\\FPGA\\PCVerilog\\moduloPC.v', 'C:\\Users\\ohnom\\OneDrive\\Desktop\\Unifesp\\Lab. CD\\FPGA\\MUXProcessador\\MUX.v', 'C:\\Users\\ohnom\\OneDrive\\Desktop\\Unifesp\\Lab. CD\\FPGA\\MemoriaInstrucoes\\memoriaInstrucoes.v', 'C:\\Users\\ohnom\\OneDrive\\Desktop\\Unifesp\\Lab. CD\\FPGA\\MemoriaDados\\MemoriaDados.v', 'C:\\Users\\ohnom\\OneDrive\\Desktop\\Unifesp\\Lab. CD\\FPGA\\BancoDeRegistradores\\bancoDeRegistradores.v', 'C:\\Users\\ohnom\\OneDrive\\Desktop\\Unifesp\\Lab. CD\\FPGA\\ULAVerilog\\ula.v', 'C:\\Users\\ohnom\\OneDrive\\Desktop\\Unifesp\\Lab. CD\\FPGA\\ProcessadorMIPS\\ProcessadorVerilog.v', 'C:\\Users\\ohnom\\OneDrive\\Desktop\\Unifesp\\Lab. CD\\FPGA\\ProcessadorMIPS_SOCompletoEtapa7\\ProcessadorVerilog_SOCompletoEtapa7.v', 'C:\\Users\\ohnom\\OneDrive\\Desktop\\ProjetoCompiladoresAtualizado\\etapa8b\\etapa8b7\\tb_8b7.v']
+Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+Start time: 17:01:51 on Nov 16,2026
+vlog -sv -work work C:\Users\ohnom\OneDrive\Desktop\Unifesp\Lab. CD\FPGA\EscalonadorVerilog\escalonadorRoundRobin.v C:\Users\ohnom\OneDrive\Desktop\Unifesp\Lab. CD\FPGA\MemoriaContextosVerilog\memoriaContextos.v C:\Users\ohnom\OneDrive\Desktop\Unifesp\Lab. CD\FPGA\GerenciadorContextosVerilog\gerenciadorContextos.v C:\Users\ohnom\OneDrive\Desktop\Unifesp\Lab. CD\FPGA\TemporizadorQuantumVerilog\TemporizadorQuantum.v C:\Users\ohnom\OneDrive\Desktop\Unifesp\Lab. CD\FPGA\SeletorInstrucoesVerilog\SeletorInstrucoes.v C:\Users\ohnom\OneDrive\Desktop\Unifesp\Lab. CD\FPGA\BIOSVerilog\BiosROM.v C:\Users\ohnom\OneDrive\Desktop\Unifesp\Lab. CD\FPGA\HDSimuladoVerilog\HDSimulado.v C:\Users\ohnom\OneDrive\Desktop\Unifesp\Lab. CD\FPGA\CarregadorProgramasVerilog\carregadorProgramas.v C:\Users\ohnom\OneDrive\Desktop\Unifesp\Lab. CD\FPGA\ControladorBootVerilog\ControladorBoot.v C:\Users\ohnom\OneDrive\Desktop\Unifesp\Lab. CD\FPGA\ControleEncerramentoVerilog\controleEncerramento.v C:\Users\ohnom\OneDrive\Desktop\Unifesp\Lab. CD\FPGA\ModuloDebounce\moduloDebounce.v C:\Users\ohnom\OneDrive\Desktop\Unifesp\Lab. CD\FPGA\DivisorDeFrequenciaVerilog\divisorDeFrequencia.v C:\Users\ohnom\OneDrive\Desktop\Unifesp\Lab. CD\FPGA\ModuloEntrada\moduloEntrada.v C:\Users\ohnom\OneDrive\Desktop\Unifesp\Lab. CD\FPGA\ModuloSaida\moduloSaida.v C:\Users\ohnom\OneDrive\Desktop\Unifesp\Lab. CD\FPGA\DecodificadorBCDVerilog\DecodificadorBCD.v C:\Users\ohnom\OneDrive\Desktop\Unifesp\Lab. CD\FPGA\MUXReg\MUXReg.v C:\Users\ohnom\OneDrive\Desktop\Unifesp\Lab. CD\FPGA\MUX0Processador\MUX0.v C:\Users\ohnom\OneDrive\Desktop\Unifesp\Lab. CD\FPGA\UnidadeDeControle\unidadeDeControle.v C:\Users\ohnom\OneDrive\Desktop\Unifesp\Lab. CD\FPGA\ExtensorDeSinal\extensorDeSinal.v C:\Users\ohnom\OneDrive\Desktop\Unifesp\Lab. CD\FPGA\SomadorBranchVerilog\somadorBranch.v C:\Users\ohnom\OneDrive\Desktop\Unifesp\Lab. CD\FPGA\Somador1Verilog\somador1.v C:\Users\ohnom\OneDrive\Desktop\Unifesp\Lab. CD\FPGA\PCVerilog\moduloPC.v C:\Users\ohnom\OneDrive\Desktop\Unifesp\Lab. CD\FPGA\MUXProcessador\MUX.v C:\Users\ohnom\OneDrive\Desktop\Unifesp\Lab. CD\FPGA\MemoriaInstrucoes\memoriaInstrucoes.v C:\Users\ohnom\OneDrive\Desktop\Unifesp\Lab. CD\FPGA\MemoriaDados\MemoriaDados.v C:\Users\ohnom\OneDrive\Desktop\Unifesp\Lab. CD\FPGA\BancoDeRegistradores\bancoDeRegistradores.v C:\Users\ohnom\OneDrive\Desktop\Unifesp\Lab. CD\FPGA\ULAVerilog\ula.v C:\Users\ohnom\OneDrive\Desktop\Unifesp\Lab. CD\FPGA\ProcessadorMIPS\ProcessadorVerilog.v C:\Users\ohnom\OneDrive\Desktop\Unifesp\Lab. CD\FPGA\ProcessadorMIPS_SOCompletoEtapa7\ProcessadorVerilog_SOCompletoEtapa7.v C:\Users\ohnom\OneDrive\Desktop\ProjetoCompiladoresAtualizado\etapa8b\etapa8b7\tb_8b7.v 
+-- Compiling module escalonadorRoundRobin
+-- Compiling module memoriaContextos
+-- Compiling module gerenciadorContextos
+-- Compiling module TemporizadorQuantum
+-- Compiling module SeletorInstrucoes
+-- Compiling module BiosROM
+-- Compiling module HDSimulado
+-- Compiling module carregadorProgramas
+-- Compiling module ControladorBoot
+-- Compiling module controleEncerramento
+-- Compiling module moduloDebounce
+-- Compiling module divisorDeFrequencia
+-- Compiling module moduloEntrada
+-- Compiling module moduloSaida
+-- Compiling module DecodificadorBCD
+-- Compiling module MUXReg
+-- Compiling module MUX0
+-- Compiling module unidadeDeControle
+-- Compiling module extensorDeSinal
+-- Compiling module somadorBranch
+-- Compiling module somador1
+-- Compiling module moduloPC
+-- Compiling module MUX
+-- Compiling module memoriaInstrucoes
+-- Compiling module MemoriaDados
+-- Compiling module bancoDeRegistradores
+-- Compiling module ula
+-- Compiling module ProcessadorVerilog
+-- Compiling module ProcessadorVerilog_SOCompletoEtapa7
+-- Compiling module tb_8b7
+
+Top level modules:
+	ProcessadorVerilog_SOCompletoEtapa7
+	tb_8b7
+End time: 17:01:51 on Nov 16,2026, Elapsed time: 0:00:00
+Errors: 0, Warnings: 0
+
+
+EXIT 0
+COMMAND ['C:\\intelFPGA_lite\\19.1\\modelsim_ase\\win32aloem\\vsim.exe', '-c', '-lib', 'work', 'tb_8b7', '+len=3', '+addr=16', '+val=12', '+ret=0', '+op=38', '-do', 'run -all; quit -f']
+Reading C:/intelFPGA_lite/19.1/modelsim_ase/tcl/vsim/pref.tcl
+
+# 10.5b
+
+# vsim -c -lib work tb_8b7 "+len=3" "+addr=16" "+val=12" "+ret=0" "+op=38" -do "run -all; quit -f" 
+# Start time: 17:01:51 on Nov 16,2026
+# Loading sv_std.std
+# Loading work.tb_8b7
+# Loading work.ProcessadorVerilog
+# Loading work.divisorDeFrequencia
+# Loading work.TemporizadorQuantum
+# Loading work.moduloPC
+# Loading work.somador1
+# Loading work.memoriaInstrucoes
+# Loading work.ControladorBoot
+# Loading work.HDSimulado
+# Loading work.carregadorProgramas
+# Loading work.BiosROM
+# Loading work.SeletorInstrucoes
+# Loading work.moduloDebounce
+# Loading work.unidadeDeControle
+# Loading work.controleEncerramento
+# Loading work.moduloEntrada
+# Loading work.extensorDeSinal
+# Loading work.MUXReg
+# Loading work.bancoDeRegistradores
+# Loading work.moduloSaida
+# Loading work.DecodificadorBCD
+# Loading work.MUX
+# Loading work.MUX0
+# Loading work.ula
+# Loading work.somadorBranch
+# Loading work.MemoriaDados
+# Loading work.escalonadorRoundRobin
+# Loading work.gerenciadorContextos
+# Loading work.memoriaContextos
+# run -all
+# EXEC pc=64 instrucao=4400000c t61=0 t63=0
+# EXEC pc=65 instrucao=4c000010 t61=0 t63=0
+# TRAP P0 pc=66 opcode=38 RAM[16]=12 IRQ=0 ERET=0
+# TESTE 8B7 PASSOU: P0 finalizado; instrucoes=2
+# ** Note: $finish    : C:/Users/ohnom/OneDrive/Desktop/ProjetoCompiladoresAtualizado/etapa8b/etapa8b7/tb_8b7.v(60)
+#    Time: 444691 ns  Iteration: 0  Instance: /tb_8b7
+# End time: 17:01:52 on Nov 16,2026, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+
+
+EXIT 0

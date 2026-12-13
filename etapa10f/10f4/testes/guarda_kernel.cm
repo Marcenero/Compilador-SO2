@@ -1,0 +1,16 @@
+int assinatura;
+
+void crescer(int nivel) {
+    int vetor[40];
+    vetor[0] = nivel;
+    crescer(nivel + 1);
+    output(vetor[0]);
+}
+
+void retomar(void) {
+}
+
+void main(void) {
+    assinatura = 77;
+    crescer(1);
+}

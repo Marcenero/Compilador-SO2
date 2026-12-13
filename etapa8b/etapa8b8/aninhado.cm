@@ -1,0 +1,3 @@
+int inc(int n) { return n + 1; }
+int chama(int n) { return inc(n); }
+int main(void) { return chama(6); }

@@ -1,0 +1,44 @@
+int potencia(int base, int expoente) {
+    int resultado;
+    int i;
+    int limite;
+
+    resultado = 1;
+    if (expoente > 0) {
+        if (base == 0) {
+            resultado = 0;
+        } else {
+            if (base > 1) {
+                /* (2^16 - 1) * (2^16 + 1) = 2^32 - 1. */
+                limite = 8192 * 8;
+                limite = (limite - 1) * (limite + 1);
+                limite = limite / base;
+                i = 0;
+                while (i < expoente) {
+                    if (resultado > limite) {
+                        resultado = 8192 * 8 + 1;
+                        i = expoente;
+                    } else {
+                        resultado = resultado * base;
+                        i = i + 1;
+                    }
+                }
+            }
+        }
+    }
+
+    return resultado;
+}
+
+void main(void) {
+    int base;
+    int expoente;
+    int resultado;
+
+    base = input();
+    expoente = input();
+
+    resultado = potencia(base, expoente);
+
+    output(resultado);
+}

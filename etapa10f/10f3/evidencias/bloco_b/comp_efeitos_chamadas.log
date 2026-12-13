@@ -1,0 +1,95 @@
+C:\Users\ohnom\AppData\Local\Temp\FPGA_10F3B_55htd4lr\cminus.exe C:\Users\ohnom\OneDrive\Desktop\ProjetoCompiladoresAtualizado\etapa10f\10f3\testes\sondas\efeitos_chamadas.cm
+Analise sintatica concluida com sucesso!
+Analise semantica: Nenhum erro encontrado.
+
+--------------------------------------------------------------------------------------------------------------------------
+|                                      TABELA DE SIMBOLOS DO COMPILADOR C-MINUS                                          |
+--------------------------------------------------------------------------------------------------------------------------
+NOME                 | TIPO       | CATEGORIA      | ESCOPO       | END      | TAM_MEM  | ARRAY   | PARAM   | LINHA 
+--------------------------------------------------------------------------------------------------------------------------
+main                 | void       | FUNC           | global       | -        | 0        | nao     | nao     | 12    
+tripla               | int        | FUNC           | global       | -        | 0        | nao     | nao     | 8     
+muda                 | int        | FUNC           | global       | -        | 0        | nao     | nao     | 3     
+g                    | int        | VAR_GLOBAL     | global       | 16       | 1        | nao     | nao     | 1     
+output               | void       | FUNC           | global       | -        | 0        | nao     | nao     | 0     
+input                | int        | FUNC           | global       | -        | 0        | nao     | nao     | 0     
+c                    | int        | PARAM          | tripla       | 19       | 1        | nao     | sim     | 8     
+b                    | int        | PARAM          | tripla       | 18       | 1        | nao     | sim     | 8     
+a                    | int        | PARAM          | tripla       | 17       | 1        | nao     | sim     | 8     
+t3                   | int        | VAR_LOCAL      | main         | 20       | 1        | nao     | nao     | 13    
+--------------------------------------------------------------------------------------------------------------------------
+Proxima posicao livre para variaveis: mem[21]
+--------------------------------------------------------------------------------------------------------------------------
+
+
+================================================================================
+                      ARVORE SINTATICA ABSTRATA (AST)
+================================================================================
+[int] Var
+  [g] (declaration)
+[int] Function
+  [muda] (function)
+    Compound Statement
+      Assign (=)
+        [g] (access)
+        Const: 9
+      Return
+        Const: 2
+[int] Function
+  [tripla] (function)
+    [int] Var
+      [a] (declaration)
+    [int] Var
+      [b] (declaration)
+    [int] Var
+      [c] (declaration)
+    Compound Statement
+      Return
+        Op: +
+          Op: +
+            Op: *
+              [a] (access)
+              Const: 100
+            Op: *
+              [b] (access)
+              Const: 10
+          [c] (access)
+[void] Function
+  [main] (function)
+    Compound Statement
+      [int] Var
+        [t3] (declaration)
+      Assign (=)
+        [g] (access)
+        Const: 5
+      Call: output()
+        Call: tripla()
+          [g] (access)
+          Call: muda()
+          Call: tripla()
+            Const: 0
+            Const: 0
+            [g] (access)
+      Call: output()
+        [g] (access)
+      Assign (=)
+        [g] (access)
+        Const: 4
+      Assign (=)
+        [t3] (access)
+        Op: +
+          [g] (access)
+          Call: muda()
+      Call: output()
+        [t3] (access)
+      Call: output()
+        [g] (access)
+================================================================================
+
+Arquivo GraphViz gerado: ast.dot
+Para gerar a imagem, execute:
+   dot -Tpng ast.dot -o ast.png
+   dot -Tsvg ast.dot -o ast.svg (recomendado)
+
+Código Assembly gerado com sucesso: assembly_customizado.txt
+Binario gerado com sucesso: codigo_binario.txt

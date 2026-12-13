@@ -1,0 +1,1 @@
+gcc -std=gnu11 -I C:\Users\ohnom\OneDrive\Desktop\ProjetoCompiladoresAtualizado C:\Users\ohnom\OneDrive\Desktop\ProjetoCompiladoresAtualizado\etapa10f\10f4\testes\montar_perfil.c C:\Users\ohnom\OneDrive\Desktop\ProjetoCompiladoresAtualizado\geradorBinario.c -o C:\Users\ohnom\AppData\Local\Temp\FPGA_10F4C__flpkl8z\montar_perfil.exe

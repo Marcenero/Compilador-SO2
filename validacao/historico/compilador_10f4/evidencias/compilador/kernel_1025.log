@@ -1,0 +1,2 @@
+C:\Users\ohnom\AppData\Local\Temp\FPGA_10F4C_6gyq3uah\montar_perfil.exe kernel-so C:\Users\ohnom\AppData\Local\Temp\FPGA_10F4C_6gyq3uah\kernel_1025.asm C:\Users\ohnom\AppData\Local\Temp\FPGA_10F4C_6gyq3uah\kernel_1025.bin
+ERRO MONTAGEM: C:\Users\ohnom\AppData\Local\Temp\FPGA_10F4C_6gyq3uah\kernel_1025.asm:1104: imagem excede o limite de instrucoes ''.

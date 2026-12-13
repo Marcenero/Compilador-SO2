@@ -1,0 +1,25 @@
+*** CODIGO INTERMEDIARIO QUADRUPLAS ***
+
+(FUNC, void, main, _)
+(LOCAL, int, %0, _)
+(SUB, @0, 0, 1)
+(MOVE, %0, @0, _)
+(DIV, @1, %0, 2)
+(ARG, @1, _, _)
+(CALL, _, output, 1)
+(MOD, @2, %0, 2)
+(ARG, @2, _, _)
+(CALL, _, output, 1)
+(BGT, %0, 0, _L0)
+(GOTO, _L1, _, _)
+(LABEL, _L0, _, _)
+(ARG, 1, _, _)
+(CALL, _, output, 1)
+(GOTO, _L2, _, _)
+(LABEL, _L1, _, _)
+(ARG, 0, _, _)
+(CALL, _, output, 1)
+(LABEL, _L2, _, _)
+(END_FUNC, _, _, _)
+
+******************************************

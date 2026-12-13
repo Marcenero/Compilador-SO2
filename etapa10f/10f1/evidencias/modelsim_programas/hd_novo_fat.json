@@ -1,0 +1,31 @@
+{
+  "capacidade_hd": 8192,
+  "catalogo_reservado": [
+    0,
+    63
+  ],
+  "palavras_por_registro": 5,
+  "kernel": {
+    "id": 0,
+    "nome": "kernel",
+    "origem_hd": 128,
+    "fim_exclusivo": 362,
+    "tamanho": 234,
+    "entrada_logica": 0,
+    "sha256_binario": null,
+    "sha256_palavras": "ee2c1047c12cf6ab7829718900c73331507eb03c6dcfe63e0ac7b84457cf6817"
+  },
+  "programas": [
+    {
+      "id": 2,
+      "nome": "fat",
+      "origem_hd": 362,
+      "fim_exclusivo": 420,
+      "tamanho": 58,
+      "entrada_logica": 0,
+      "sha256_binario": "63e3a9af92de5db90a9f383aaeafe2be1cb8941aa5f561b96b652eb47fbc1369",
+      "sha256_palavras": "090286c28515e75284a98fd45deeef9ded3532ecaba0b6321d76428c4d0042b9"
+    }
+  ],
+  "sha256_imagem": "caa89ba80405cb3d6dfbb7f7c569bd9dd1b20296aa69c9054cfd06cb0f966ad4"
+}

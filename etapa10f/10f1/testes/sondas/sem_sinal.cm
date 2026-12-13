@@ -1,0 +1,11 @@
+void main(void) {
+    int x;
+    x = 0 - 1;
+    output(x / 2);
+    output(x % 2);
+    if (x > 0) {
+        output(1);
+    } else {
+        output(0);
+    }
+}

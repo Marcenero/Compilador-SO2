@@ -1,0 +1,11 @@
+int canario[239];
+
+int ler(void) {
+    return canario[238];
+}
+
+int main(void) {
+    canario[238] = 77;
+    output(ler());
+    return 5;
+}

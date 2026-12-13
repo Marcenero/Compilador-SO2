@@ -1,0 +1,2726 @@
+{
+  "sha256_referencia": "70da10a6d28d85badcdf9052d3cc045e6f73951718815d1c6ec5b430a40ad4eb",
+  "comparacoes": [
+    {
+      "caso": "busca_primeiro",
+      "programas": [
+        "busca"
+      ],
+      "antes": "busca_primeiro_10f2",
+      "depois": "busca_primeiro_10f3",
+      "instrucoes": [
+        215,
+        224
+      ],
+      "ciclos": [
+        545,
+        554
+      ],
+      "processos": [
+        {
+          "piso_pilha": [
+            152,
+            252
+          ],
+          "palavras_pilha": [
+            4,
+            4
+          ],
+          "profundidade": [
+            1,
+            1
+          ],
+          "contagem": [
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "caso": "busca_outro",
+      "programas": [
+        "busca"
+      ],
+      "antes": "busca_outro_10f2",
+      "depois": "busca_outro_10f3",
+      "instrucoes": [
+        279,
+        288
+      ],
+      "ciclos": [
+        637,
+        646
+      ],
+      "processos": [
+        {
+          "piso_pilha": [
+            152,
+            252
+          ],
+          "palavras_pilha": [
+            4,
+            4
+          ],
+          "profundidade": [
+            1,
+            1
+          ],
+          "contagem": [
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "caso": "busca_ausente",
+      "programas": [
+        "busca"
+      ],
+      "antes": "busca_ausente_10f2",
+      "depois": "busca_ausente_10f3",
+      "instrucoes": [
+        369,
+        378
+      ],
+      "ciclos": [
+        764,
+        773
+      ],
+      "processos": [
+        {
+          "piso_pilha": [
+            152,
+            252
+          ],
+          "palavras_pilha": [
+            4,
+            4
+          ],
+          "profundidade": [
+            1,
+            1
+          ],
+          "contagem": [
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "caso": "fat_zero",
+      "programas": [
+        "fat"
+      ],
+      "antes": "fat_zero_10f2",
+      "depois": "fat_zero_10f3",
+      "instrucoes": [
+        40,
+        49
+      ],
+      "ciclos": [
+        71,
+        80
+      ],
+      "processos": [
+        {
+          "piso_pilha": [
+            153,
+            253
+          ],
+          "palavras_pilha": [
+            3,
+            3
+          ],
+          "profundidade": [
+            1,
+            1
+          ],
+          "contagem": [
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "caso": "fat_um",
+      "programas": [
+        "fat"
+      ],
+      "antes": "fat_um_10f2",
+      "depois": "fat_um_10f3",
+      "instrucoes": [
+        40,
+        49
+      ],
+      "ciclos": [
+        71,
+        80
+      ],
+      "processos": [
+        {
+          "piso_pilha": [
+            153,
+            253
+          ],
+          "palavras_pilha": [
+            3,
+            3
+          ],
+          "profundidade": [
+            1,
+            1
+          ],
+          "contagem": [
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "caso": "fat_cinco",
+      "programas": [
+        "fat"
+      ],
+      "antes": "fat_cinco_10f2",
+      "depois": "fat_cinco_10f3",
+      "instrucoes": [
+        152,
+        193
+      ],
+      "ciclos": [
+        211,
+        252
+      ],
+      "processos": [
+        {
+          "piso_pilha": [
+            145,
+            245
+          ],
+          "palavras_pilha": [
+            11,
+            11
+          ],
+          "profundidade": [
+            5,
+            5
+          ],
+          "contagem": [
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "caso": "fat_doze",
+      "programas": [
+        "fat"
+      ],
+      "antes": "fat_doze_10f2",
+      "depois": "fat_doze_10f3",
+      "instrucoes": [
+        348,
+        445
+      ],
+      "ciclos": [
+        456,
+        553
+      ],
+      "processos": [
+        {
+          "piso_pilha": [
+            131,
+            231
+          ],
+          "palavras_pilha": [
+            25,
+            25
+          ],
+          "profundidade": [
+            12,
+            12
+          ],
+          "contagem": [
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "caso": "fat_treze",
+      "programas": [
+        "fat"
+      ],
+      "antes": "fat_treze_10f2",
+      "depois": "fat_treze_10f3",
+      "instrucoes": [
+        17,
+        18
+      ],
+      "ciclos": [
+        39,
+        40
+      ],
+      "processos": [
+        {
+          "piso_pilha": [
+            256,
+            256
+          ],
+          "palavras_pilha": [
+            0,
+            0
+          ],
+          "profundidade": [
+            0,
+            0
+          ],
+          "contagem": [
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "caso": "fib_zero",
+      "programas": [
+        "fib"
+      ],
+      "antes": "fib_zero_10f2",
+      "depois": "fib_zero_10f3",
+      "instrucoes": [
+        40,
+        49
+      ],
+      "ciclos": [
+        72,
+        81
+      ],
+      "processos": [
+        {
+          "piso_pilha": [
+            153,
+            253
+          ],
+          "palavras_pilha": [
+            3,
+            3
+          ],
+          "profundidade": [
+            1,
+            1
+          ],
+          "contagem": [
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "caso": "fib_um",
+      "programas": [
+        "fib"
+      ],
+      "antes": "fib_um_10f2",
+      "depois": "fib_um_10f3",
+      "instrucoes": [
+        40,
+        49
+      ],
+      "ciclos": [
+        72,
+        81
+      ],
+      "processos": [
+        {
+          "piso_pilha": [
+            153,
+            253
+          ],
+          "palavras_pilha": [
+            3,
+            3
+          ],
+          "profundidade": [
+            1,
+            1
+          ],
+          "contagem": [
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "caso": "fib_seis",
+      "programas": [
+        "fib"
+      ],
+      "antes": "fib_seis_10f2",
+      "depois": "fib_seis_10f3",
+      "instrucoes": [
+        988,
+        1189
+      ],
+      "ciclos": [
+        1296,
+        1497
+      ],
+      "processos": [
+        {
+          "piso_pilha": [
+            133,
+            233
+          ],
+          "palavras_pilha": [
+            23,
+            23
+          ],
+          "profundidade": [
+            6,
+            6
+          ],
+          "contagem": [
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "caso": "fib_dez",
+      "programas": [
+        "fib"
+      ],
+      "antes": "fib_dez_10f2",
+      "depois": "fib_dez_10f3",
+      "instrucoes": [
+        6992,
+        8409
+      ],
+      "ciclos": [
+        9048,
+        10465
+      ],
+      "processos": [
+        {
+          "piso_pilha": [
+            117,
+            217
+          ],
+          "palavras_pilha": [
+            39,
+            39
+          ],
+          "profundidade": [
+            10,
+            10
+          ],
+          "contagem": [
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "caso": "gcd_nominal",
+      "programas": [
+        "gcd"
+      ],
+      "antes": "gcd_nominal_10f2",
+      "depois": "gcd_nominal_10f3",
+      "instrucoes": [
+        164,
+        197
+      ],
+      "ciclos": [
+        276,
+        309
+      ],
+      "processos": [
+        {
+          "piso_pilha": [
+            144,
+            244
+          ],
+          "palavras_pilha": [
+            12,
+            12
+          ],
+          "profundidade": [
+            4,
+            4
+          ],
+          "contagem": [
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "caso": "gcd_zero",
+      "programas": [
+        "gcd"
+      ],
+      "antes": "gcd_zero_10f2",
+      "depois": "gcd_zero_10f3",
+      "instrucoes": [
+        41,
+        50
+      ],
+      "ciclos": [
+        114,
+        123
+      ],
+      "processos": [
+        {
+          "piso_pilha": [
+            153,
+            253
+          ],
+          "palavras_pilha": [
+            3,
+            3
+          ],
+          "profundidade": [
+            1,
+            1
+          ],
+          "contagem": [
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "caso": "gcd_fibonacci",
+      "programas": [
+        "gcd"
+      ],
+      "antes": "gcd_fibonacci_10f2",
+      "depois": "gcd_fibonacci_10f3",
+      "instrucoes": [
+        943,
+        1128
+      ],
+      "ciclos": [
+        1302,
+        1487
+      ],
+      "processos": [
+        {
+          "piso_pilha": [
+            87,
+            187
+          ],
+          "palavras_pilha": [
+            69,
+            69
+          ],
+          "profundidade": [
+            23,
+            23
+          ],
+          "contagem": [
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "caso": "minmax_misto",
+      "programas": [
+        "minmax"
+      ],
+      "antes": "minmax_misto_10f2",
+      "depois": "minmax_misto_10f3",
+      "instrucoes": [
+        421,
+        430
+      ],
+      "ciclos": [
+        829,
+        838
+      ],
+      "processos": [
+        {
+          "piso_pilha": [
+            154,
+            254
+          ],
+          "palavras_pilha": [
+            2,
+            2
+          ],
+          "profundidade": [
+            1,
+            1
+          ],
+          "contagem": [
+            2,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "caso": "pascal_cinco",
+      "programas": [
+        "pascal"
+      ],
+      "antes": "pascal_cinco_10f2",
+      "depois": "pascal_cinco_10f3",
+      "instrucoes": [
+        794,
+        803
+      ],
+      "ciclos": [
+        1049,
+        1058
+      ],
+      "processos": [
+        {
+          "piso_pilha": [
+            154,
+            254
+          ],
+          "palavras_pilha": [
+            2,
+            2
+          ],
+          "profundidade": [
+            1,
+            1
+          ],
+          "contagem": [
+            15,
+            15
+          ]
+        }
+      ]
+    },
+    {
+      "caso": "pascal_dez",
+      "programas": [
+        "pascal"
+      ],
+      "antes": "pascal_dez_10f2",
+      "depois": "pascal_dez_10f3",
+      "instrucoes": [
+        2479,
+        2488
+      ],
+      "ciclos": [
+        3254,
+        3263
+      ],
+      "processos": [
+        {
+          "piso_pilha": [
+            154,
+            254
+          ],
+          "palavras_pilha": [
+            2,
+            2
+          ],
+          "profundidade": [
+            1,
+            1
+          ],
+          "contagem": [
+            55,
+            55
+          ]
+        }
+      ]
+    },
+    {
+      "caso": "pascal_onze",
+      "programas": [
+        "pascal"
+      ],
+      "antes": "pascal_onze_10f2",
+      "depois": "pascal_onze_10f3",
+      "instrucoes": [
+        21,
+        22
+      ],
+      "ciclos": [
+        44,
+        45
+      ],
+      "processos": [
+        {
+          "piso_pilha": [
+            256,
+            256
+          ],
+          "palavras_pilha": [
+            0,
+            0
+          ],
+          "profundidade": [
+            0,
+            0
+          ],
+          "contagem": [
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "caso": "potencia_nominal",
+      "programas": [
+        "potencia"
+      ],
+      "antes": "potencia_nominal_10f2",
+      "depois": "potencia_nominal_10f3",
+      "instrucoes": [
+        175,
+        184
+      ],
+      "ciclos": [
+        294,
+        303
+      ],
+      "processos": [
+        {
+          "piso_pilha": [
+            152,
+            252
+          ],
+          "palavras_pilha": [
+            4,
+            4
+          ],
+          "profundidade": [
+            1,
+            1
+          ],
+          "contagem": [
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "caso": "potencia_zero",
+      "programas": [
+        "potencia"
+      ],
+      "antes": "potencia_zero_10f2",
+      "depois": "potencia_zero_10f3",
+      "instrucoes": [
+        51,
+        60
+      ],
+      "ciclos": [
+        127,
+        136
+      ],
+      "processos": [
+        {
+          "piso_pilha": [
+            152,
+            252
+          ],
+          "palavras_pilha": [
+            4,
+            4
+          ],
+          "profundidade": [
+            1,
+            1
+          ],
+          "contagem": [
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "caso": "potencia_overflow",
+      "programas": [
+        "potencia"
+      ],
+      "antes": "potencia_overflow_10f2",
+      "depois": "potencia_overflow_10f3",
+      "instrucoes": [
+        139,
+        148
+      ],
+      "ciclos": [
+        242,
+        251
+      ],
+      "processos": [
+        {
+          "piso_pilha": [
+            152,
+            252
+          ],
+          "palavras_pilha": [
+            4,
+            4
+          ],
+          "profundidade": [
+            1,
+            1
+          ],
+          "contagem": [
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "caso": "primos_dois",
+      "programas": [
+        "primos"
+      ],
+      "antes": "primos_dois_10f2",
+      "depois": "primos_dois_10f3",
+      "instrucoes": [
+        75,
+        84
+      ],
+      "ciclos": [
+        116,
+        125
+      ],
+      "processos": [
+        {
+          "piso_pilha": [
+            152,
+            252
+          ],
+          "palavras_pilha": [
+            4,
+            4
+          ],
+          "profundidade": [
+            1,
+            1
+          ],
+          "contagem": [
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "caso": "primos_dez",
+      "programas": [
+        "primos"
+      ],
+      "antes": "primos_dez_10f2",
+      "depois": "primos_dez_10f3",
+      "instrucoes": [
+        673,
+        746
+      ],
+      "ciclos": [
+        897,
+        970
+      ],
+      "processos": [
+        {
+          "piso_pilha": [
+            152,
+            252
+          ],
+          "palavras_pilha": [
+            4,
+            4
+          ],
+          "profundidade": [
+            1,
+            1
+          ],
+          "contagem": [
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "caso": "primos_noventa_sete",
+      "programas": [
+        "primos"
+      ],
+      "antes": "primos_noventa_sete_10f2",
+      "depois": "primos_noventa_sete_10f3",
+      "instrucoes": [
+        21265,
+        22034
+      ],
+      "ciclos": [
+        28187,
+        28956
+      ],
+      "processos": [
+        {
+          "piso_pilha": [
+            152,
+            252
+          ],
+          "palavras_pilha": [
+            4,
+            4
+          ],
+          "profundidade": [
+            1,
+            1
+          ],
+          "contagem": [
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "caso": "somaAte_dez",
+      "programas": [
+        "somaAte"
+      ],
+      "antes": "somaAte_dez_10f2",
+      "depois": "somaAte_dez_10f3",
+      "instrucoes": [
+        181,
+        190
+      ],
+      "ciclos": [
+        263,
+        272
+      ],
+      "processos": [
+        {
+          "piso_pilha": [
+            153,
+            253
+          ],
+          "palavras_pilha": [
+            3,
+            3
+          ],
+          "profundidade": [
+            1,
+            1
+          ],
+          "contagem": [
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "caso": "somaAte_quinhentos",
+      "programas": [
+        "somaAte"
+      ],
+      "antes": "somaAte_quinhentos_10f2",
+      "depois": "somaAte_quinhentos_10f3",
+      "instrucoes": [
+        7041,
+        7050
+      ],
+      "ciclos": [
+        9573,
+        9582
+      ],
+      "processos": [
+        {
+          "piso_pilha": [
+            153,
+            253
+          ],
+          "palavras_pilha": [
+            3,
+            3
+          ],
+          "profundidade": [
+            1,
+            1
+          ],
+          "contagem": [
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "caso": "sort_misto",
+      "programas": [
+        "sort"
+      ],
+      "antes": "sort_misto_10f2",
+      "depois": "sort_misto_10f3",
+      "instrucoes": [
+        2126,
+        2207
+      ],
+      "ciclos": [
+        3203,
+        3284
+      ],
+      "processos": [
+        {
+          "piso_pilha": [
+            147,
+            247
+          ],
+          "palavras_pilha": [
+            9,
+            9
+          ],
+          "profundidade": [
+            2,
+            2
+          ],
+          "contagem": [
+            10,
+            10
+          ]
+        }
+      ]
+    },
+    {
+      "caso": "sort_duplicatas",
+      "programas": [
+        "sort"
+      ],
+      "antes": "sort_duplicatas_10f2",
+      "depois": "sort_duplicatas_10f3",
+      "instrucoes": [
+        2094,
+        2175
+      ],
+      "ciclos": [
+        3155,
+        3236
+      ],
+      "processos": [
+        {
+          "piso_pilha": [
+            147,
+            247
+          ],
+          "palavras_pilha": [
+            9,
+            9
+          ],
+          "profundidade": [
+            2,
+            2
+          ],
+          "contagem": [
+            10,
+            10
+          ]
+        }
+      ]
+    },
+    {
+      "caso": "busca_ultimo",
+      "programas": [
+        "busca"
+      ],
+      "antes": "busca_ultimo_10f2",
+      "depois": "busca_ultimo_10f3",
+      "instrucoes": [
+        359,
+        368
+      ],
+      "ciclos": [
+        752,
+        761
+      ],
+      "processos": [
+        {
+          "piso_pilha": [
+            152,
+            252
+          ],
+          "palavras_pilha": [
+            4,
+            4
+          ],
+          "profundidade": [
+            1,
+            1
+          ],
+          "contagem": [
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "caso": "busca_duplicatas",
+      "programas": [
+        "busca"
+      ],
+      "antes": "busca_duplicatas_10f2",
+      "depois": "busca_duplicatas_10f3",
+      "instrucoes": [
+        231,
+        240
+      ],
+      "ciclos": [
+        568,
+        577
+      ],
+      "processos": [
+        {
+          "piso_pilha": [
+            152,
+            252
+          ],
+          "palavras_pilha": [
+            4,
+            4
+          ],
+          "profundidade": [
+            1,
+            1
+          ],
+          "contagem": [
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "caso": "fat_onze",
+      "programas": [
+        "fat"
+      ],
+      "antes": "fat_onze_10f2",
+      "depois": "fat_onze_10f3",
+      "instrucoes": [
+        320,
+        409
+      ],
+      "ciclos": [
+        421,
+        510
+      ],
+      "processos": [
+        {
+          "piso_pilha": [
+            133,
+            233
+          ],
+          "palavras_pilha": [
+            23,
+            23
+          ],
+          "profundidade": [
+            11,
+            11
+          ],
+          "contagem": [
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "caso": "fat_switch_max",
+      "programas": [
+        "fat"
+      ],
+      "antes": "fat_switch_max_10f2",
+      "depois": "fat_switch_max_10f3",
+      "instrucoes": [
+        17,
+        18
+      ],
+      "ciclos": [
+        39,
+        40
+      ],
+      "processos": [
+        {
+          "piso_pilha": [
+            256,
+            256
+          ],
+          "palavras_pilha": [
+            0,
+            0
+          ],
+          "profundidade": [
+            0,
+            0
+          ],
+          "contagem": [
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "caso": "fib_doze",
+      "programas": [
+        "fib"
+      ],
+      "antes": "fib_doze_10f2",
+      "depois": "fib_doze_10f3",
+      "instrucoes": [
+        18368,
+        22089
+      ],
+      "ciclos": [
+        23736,
+        27457
+      ],
+      "processos": [
+        {
+          "piso_pilha": [
+            109,
+            209
+          ],
+          "palavras_pilha": [
+            47,
+            47
+          ],
+          "profundidade": [
+            12,
+            12
+          ],
+          "contagem": [
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "caso": "fib_dezesseis",
+      "programas": [
+        "fib"
+      ],
+      "antes": "fib_dezesseis_10f2",
+      "depois": "fib_dezesseis_10f3",
+      "instrucoes": [
+        126124,
+        151669
+      ],
+      "ciclos": [
+        162864,
+        188409
+      ],
+      "processos": [
+        {
+          "piso_pilha": [
+            93,
+            193
+          ],
+          "palavras_pilha": [
+            63,
+            63
+          ],
+          "profundidade": [
+            16,
+            16
+          ],
+          "contagem": [
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "caso": "fib_dezessete",
+      "programas": [
+        "fib"
+      ],
+      "antes": "fib_dezessete_10f2",
+      "depois": "fib_dezessete_10f3",
+      "instrucoes": [
+        17,
+        18
+      ],
+      "ciclos": [
+        39,
+        40
+      ],
+      "processos": [
+        {
+          "piso_pilha": [
+            256,
+            256
+          ],
+          "palavras_pilha": [
+            0,
+            0
+          ],
+          "profundidade": [
+            0,
+            0
+          ],
+          "contagem": [
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "caso": "fib_switch_max",
+      "programas": [
+        "fib"
+      ],
+      "antes": "fib_switch_max_10f2",
+      "depois": "fib_switch_max_10f3",
+      "instrucoes": [
+        17,
+        18
+      ],
+      "ciclos": [
+        39,
+        40
+      ],
+      "processos": [
+        {
+          "piso_pilha": [
+            256,
+            256
+          ],
+          "palavras_pilha": [
+            0,
+            0
+          ],
+          "profundidade": [
+            0,
+            0
+          ],
+          "contagem": [
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "caso": "gcd_primeiro_zero",
+      "programas": [
+        "gcd"
+      ],
+      "antes": "gcd_primeiro_zero_10f2",
+      "depois": "gcd_primeiro_zero_10f3",
+      "instrucoes": [
+        82,
+        99
+      ],
+      "ciclos": [
+        168,
+        185
+      ],
+      "processos": [
+        {
+          "piso_pilha": [
+            150,
+            250
+          ],
+          "palavras_pilha": [
+            6,
+            6
+          ],
+          "profundidade": [
+            2,
+            2
+          ],
+          "contagem": [
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "caso": "gcd_iguais",
+      "programas": [
+        "gcd"
+      ],
+      "antes": "gcd_iguais_10f2",
+      "depois": "gcd_iguais_10f3",
+      "instrucoes": [
+        82,
+        99
+      ],
+      "ciclos": [
+        168,
+        185
+      ],
+      "processos": [
+        {
+          "piso_pilha": [
+            150,
+            250
+          ],
+          "palavras_pilha": [
+            6,
+            6
+          ],
+          "profundidade": [
+            2,
+            2
+          ],
+          "contagem": [
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "caso": "gcd_dois_zeros",
+      "programas": [
+        "gcd"
+      ],
+      "antes": "gcd_dois_zeros_10f2",
+      "depois": "gcd_dois_zeros_10f3",
+      "instrucoes": [
+        41,
+        50
+      ],
+      "ciclos": [
+        114,
+        123
+      ],
+      "processos": [
+        {
+          "piso_pilha": [
+            153,
+            253
+          ],
+          "palavras_pilha": [
+            3,
+            3
+          ],
+          "profundidade": [
+            1,
+            1
+          ],
+          "contagem": [
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "caso": "gcd_switch_max",
+      "programas": [
+        "gcd"
+      ],
+      "antes": "gcd_switch_max_10f2",
+      "depois": "gcd_switch_max_10f3",
+      "instrucoes": [
+        123,
+        148
+      ],
+      "ciclos": [
+        222,
+        247
+      ],
+      "processos": [
+        {
+          "piso_pilha": [
+            147,
+            247
+          ],
+          "palavras_pilha": [
+            9,
+            9
+          ],
+          "profundidade": [
+            3,
+            3
+          ],
+          "contagem": [
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "caso": "minmax_repetidos_altos",
+      "programas": [
+        "minmax"
+      ],
+      "antes": "minmax_repetidos_altos_10f2",
+      "depois": "minmax_repetidos_altos_10f3",
+      "instrucoes": [
+        421,
+        430
+      ],
+      "ciclos": [
+        829,
+        838
+      ],
+      "processos": [
+        {
+          "piso_pilha": [
+            154,
+            254
+          ],
+          "palavras_pilha": [
+            2,
+            2
+          ],
+          "profundidade": [
+            1,
+            1
+          ],
+          "contagem": [
+            2,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "caso": "minmax_iguais",
+      "programas": [
+        "minmax"
+      ],
+      "antes": "minmax_iguais_10f2",
+      "depois": "minmax_iguais_10f3",
+      "instrucoes": [
+        403,
+        412
+      ],
+      "ciclos": [
+        802,
+        811
+      ],
+      "processos": [
+        {
+          "piso_pilha": [
+            154,
+            254
+          ],
+          "palavras_pilha": [
+            2,
+            2
+          ],
+          "profundidade": [
+            1,
+            1
+          ],
+          "contagem": [
+            2,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "caso": "minmax_zeros",
+      "programas": [
+        "minmax"
+      ],
+      "antes": "minmax_zeros_10f2",
+      "depois": "minmax_zeros_10f3",
+      "instrucoes": [
+        403,
+        412
+      ],
+      "ciclos": [
+        802,
+        811
+      ],
+      "processos": [
+        {
+          "piso_pilha": [
+            154,
+            254
+          ],
+          "palavras_pilha": [
+            2,
+            2
+          ],
+          "profundidade": [
+            1,
+            1
+          ],
+          "contagem": [
+            2,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "caso": "pascal_um",
+      "programas": [
+        "pascal"
+      ],
+      "antes": "pascal_um_10f2",
+      "depois": "pascal_um_10f3",
+      "instrucoes": [
+        220,
+        229
+      ],
+      "ciclos": [
+        293,
+        302
+      ],
+      "processos": [
+        {
+          "piso_pilha": [
+            154,
+            254
+          ],
+          "palavras_pilha": [
+            2,
+            2
+          ],
+          "profundidade": [
+            1,
+            1
+          ],
+          "contagem": [
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "caso": "pascal_zero",
+      "programas": [
+        "pascal"
+      ],
+      "antes": "pascal_zero_10f2",
+      "depois": "pascal_zero_10f3",
+      "instrucoes": [
+        17,
+        18
+      ],
+      "ciclos": [
+        39,
+        40
+      ],
+      "processos": [
+        {
+          "piso_pilha": [
+            256,
+            256
+          ],
+          "palavras_pilha": [
+            0,
+            0
+          ],
+          "profundidade": [
+            0,
+            0
+          ],
+          "contagem": [
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "caso": "pascal_doze",
+      "programas": [
+        "pascal"
+      ],
+      "antes": "pascal_doze_10f2",
+      "depois": "pascal_doze_10f3",
+      "instrucoes": [
+        21,
+        22
+      ],
+      "ciclos": [
+        44,
+        45
+      ],
+      "processos": [
+        {
+          "piso_pilha": [
+            256,
+            256
+          ],
+          "palavras_pilha": [
+            0,
+            0
+          ],
+          "profundidade": [
+            0,
+            0
+          ],
+          "contagem": [
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "caso": "pascal_switch_max",
+      "programas": [
+        "pascal"
+      ],
+      "antes": "pascal_switch_max_10f2",
+      "depois": "pascal_switch_max_10f3",
+      "instrucoes": [
+        21,
+        22
+      ],
+      "ciclos": [
+        44,
+        45
+      ],
+      "processos": [
+        {
+          "piso_pilha": [
+            256,
+            256
+          ],
+          "palavras_pilha": [
+            0,
+            0
+          ],
+          "profundidade": [
+            0,
+            0
+          ],
+          "contagem": [
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "caso": "potencia_zero_zero",
+      "programas": [
+        "potencia"
+      ],
+      "antes": "potencia_zero_zero_10f2",
+      "depois": "potencia_zero_zero_10f3",
+      "instrucoes": [
+        51,
+        60
+      ],
+      "ciclos": [
+        127,
+        136
+      ],
+      "processos": [
+        {
+          "piso_pilha": [
+            152,
+            252
+          ],
+          "palavras_pilha": [
+            4,
+            4
+          ],
+          "profundidade": [
+            1,
+            1
+          ],
+          "contagem": [
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "caso": "potencia_zero_base",
+      "programas": [
+        "potencia"
+      ],
+      "antes": "potencia_zero_base_10f2",
+      "depois": "potencia_zero_base_10f3",
+      "instrucoes": [
+        57,
+        66
+      ],
+      "ciclos": [
+        134,
+        143
+      ],
+      "processos": [
+        {
+          "piso_pilha": [
+            152,
+            252
+          ],
+          "palavras_pilha": [
+            4,
+            4
+          ],
+          "profundidade": [
+            1,
+            1
+          ],
+          "contagem": [
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "caso": "potencia_um_base",
+      "programas": [
+        "potencia"
+      ],
+      "antes": "potencia_um_base_10f2",
+      "depois": "potencia_um_base_10f3",
+      "instrucoes": [
+        58,
+        67
+      ],
+      "ciclos": [
+        136,
+        145
+      ],
+      "processos": [
+        {
+          "piso_pilha": [
+            152,
+            252
+          ],
+          "palavras_pilha": [
+            4,
+            4
+          ],
+          "profundidade": [
+            1,
+            1
+          ],
+          "contagem": [
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "caso": "potencia_base_max",
+      "programas": [
+        "potencia"
+      ],
+      "antes": "potencia_base_max_10f2",
+      "depois": "potencia_base_max_10f3",
+      "instrucoes": [
+        103,
+        112
+      ],
+      "ciclos": [
+        194,
+        203
+      ],
+      "processos": [
+        {
+          "piso_pilha": [
+            152,
+            252
+          ],
+          "palavras_pilha": [
+            4,
+            4
+          ],
+          "profundidade": [
+            1,
+            1
+          ],
+          "contagem": [
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "caso": "potencia_quadrado_max",
+      "programas": [
+        "potencia"
+      ],
+      "antes": "potencia_quadrado_max_10f2",
+      "depois": "potencia_quadrado_max_10f3",
+      "instrucoes": [
+        121,
+        130
+      ],
+      "ciclos": [
+        219,
+        228
+      ],
+      "processos": [
+        {
+          "piso_pilha": [
+            152,
+            252
+          ],
+          "palavras_pilha": [
+            4,
+            4
+          ],
+          "profundidade": [
+            1,
+            1
+          ],
+          "contagem": [
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "caso": "potencia_dois_elevado_31",
+      "programas": [
+        "potencia"
+      ],
+      "antes": "potencia_dois_elevado_31_10f2",
+      "depois": "potencia_dois_elevado_31_10f3",
+      "instrucoes": [
+        643,
+        652
+      ],
+      "ciclos": [
+        944,
+        953
+      ],
+      "processos": [
+        {
+          "piso_pilha": [
+            152,
+            252
+          ],
+          "palavras_pilha": [
+            4,
+            4
+          ],
+          "profundidade": [
+            1,
+            1
+          ],
+          "contagem": [
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "caso": "potencia_dois_elevado_32",
+      "programas": [
+        "potencia"
+      ],
+      "antes": "potencia_dois_elevado_32_10f2",
+      "depois": "potencia_dois_elevado_32_10f3",
+      "instrucoes": [
+        661,
+        670
+      ],
+      "ciclos": [
+        967,
+        976
+      ],
+      "processos": [
+        {
+          "piso_pilha": [
+            152,
+            252
+          ],
+          "palavras_pilha": [
+            4,
+            4
+          ],
+          "profundidade": [
+            1,
+            1
+          ],
+          "contagem": [
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "caso": "potencia_quase_limite",
+      "programas": [
+        "potencia"
+      ],
+      "antes": "potencia_quase_limite_10f2",
+      "depois": "potencia_quase_limite_10f3",
+      "instrucoes": [
+        139,
+        148
+      ],
+      "ciclos": [
+        244,
+        253
+      ],
+      "processos": [
+        {
+          "piso_pilha": [
+            152,
+            252
+          ],
+          "palavras_pilha": [
+            4,
+            4
+          ],
+          "profundidade": [
+            1,
+            1
+          ],
+          "contagem": [
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "caso": "potencia_cubo_excede",
+      "programas": [
+        "potencia"
+      ],
+      "antes": "potencia_cubo_excede_10f2",
+      "depois": "potencia_cubo_excede_10f3",
+      "instrucoes": [
+        139,
+        148
+      ],
+      "ciclos": [
+        242,
+        251
+      ],
+      "processos": [
+        {
+          "piso_pilha": [
+            152,
+            252
+          ],
+          "palavras_pilha": [
+            4,
+            4
+          ],
+          "profundidade": [
+            1,
+            1
+          ],
+          "contagem": [
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "caso": "potencia_expoente_max",
+      "programas": [
+        "potencia"
+      ],
+      "antes": "potencia_expoente_max_10f2",
+      "depois": "potencia_expoente_max_10f3",
+      "instrucoes": [
+        661,
+        670
+      ],
+      "ciclos": [
+        967,
+        976
+      ],
+      "processos": [
+        {
+          "piso_pilha": [
+            152,
+            252
+          ],
+          "palavras_pilha": [
+            4,
+            4
+          ],
+          "profundidade": [
+            1,
+            1
+          ],
+          "contagem": [
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "caso": "primos_zero",
+      "programas": [
+        "primos"
+      ],
+      "antes": "primos_zero_10f2",
+      "depois": "primos_zero_10f3",
+      "instrucoes": [
+        19,
+        20
+      ],
+      "ciclos": [
+        44,
+        45
+      ],
+      "processos": [
+        {
+          "piso_pilha": [
+            256,
+            256
+          ],
+          "palavras_pilha": [
+            0,
+            0
+          ],
+          "profundidade": [
+            0,
+            0
+          ],
+          "contagem": [
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "caso": "primos_um",
+      "programas": [
+        "primos"
+      ],
+      "antes": "primos_um_10f2",
+      "depois": "primos_um_10f3",
+      "instrucoes": [
+        19,
+        20
+      ],
+      "ciclos": [
+        44,
+        45
+      ],
+      "processos": [
+        {
+          "piso_pilha": [
+            256,
+            256
+          ],
+          "palavras_pilha": [
+            0,
+            0
+          ],
+          "profundidade": [
+            0,
+            0
+          ],
+          "contagem": [
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "caso": "primos_vinte_cinco",
+      "programas": [
+        "primos"
+      ],
+      "antes": "primos_vinte_cinco_10f2",
+      "depois": "primos_vinte_cinco_10f3",
+      "instrucoes": [
+        2683,
+        2876
+      ],
+      "ciclos": [
+        3547,
+        3740
+      ],
+      "processos": [
+        {
+          "piso_pilha": [
+            152,
+            252
+          ],
+          "palavras_pilha": [
+            4,
+            4
+          ],
+          "profundidade": [
+            1,
+            1
+          ],
+          "contagem": [
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "caso": "primos_cento_vinte_oito",
+      "programas": [
+        "primos"
+      ],
+      "antes": "primos_cento_vinte_oito_10f2",
+      "depois": "primos_cento_vinte_oito_10f3",
+      "instrucoes": [
+        33096,
+        34113
+      ],
+      "ciclos": [
+        43904,
+        44921
+      ],
+      "processos": [
+        {
+          "piso_pilha": [
+            152,
+            252
+          ],
+          "palavras_pilha": [
+            4,
+            4
+          ],
+          "profundidade": [
+            1,
+            1
+          ],
+          "contagem": [
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "caso": "primos_cento_vinte_nove",
+      "programas": [
+        "primos"
+      ],
+      "antes": "primos_cento_vinte_nove_10f2",
+      "depois": "primos_cento_vinte_nove_10f3",
+      "instrucoes": [
+        17,
+        18
+      ],
+      "ciclos": [
+        39,
+        40
+      ],
+      "processos": [
+        {
+          "piso_pilha": [
+            256,
+            256
+          ],
+          "palavras_pilha": [
+            0,
+            0
+          ],
+          "profundidade": [
+            0,
+            0
+          ],
+          "contagem": [
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "caso": "primos_switch_max",
+      "programas": [
+        "primos"
+      ],
+      "antes": "primos_switch_max_10f2",
+      "depois": "primos_switch_max_10f3",
+      "instrucoes": [
+        17,
+        18
+      ],
+      "ciclos": [
+        39,
+        40
+      ],
+      "processos": [
+        {
+          "piso_pilha": [
+            256,
+            256
+          ],
+          "palavras_pilha": [
+            0,
+            0
+          ],
+          "profundidade": [
+            0,
+            0
+          ],
+          "contagem": [
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "caso": "somaAte_zero",
+      "programas": [
+        "somaAte"
+      ],
+      "antes": "somaAte_zero_10f2",
+      "depois": "somaAte_zero_10f3",
+      "instrucoes": [
+        41,
+        50
+      ],
+      "ciclos": [
+        73,
+        82
+      ],
+      "processos": [
+        {
+          "piso_pilha": [
+            153,
+            253
+          ],
+          "palavras_pilha": [
+            3,
+            3
+          ],
+          "profundidade": [
+            1,
+            1
+          ],
+          "contagem": [
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "caso": "somaAte_um",
+      "programas": [
+        "somaAte"
+      ],
+      "antes": "somaAte_um_10f2",
+      "depois": "somaAte_um_10f3",
+      "instrucoes": [
+        55,
+        64
+      ],
+      "ciclos": [
+        92,
+        101
+      ],
+      "processos": [
+        {
+          "piso_pilha": [
+            153,
+            253
+          ],
+          "palavras_pilha": [
+            3,
+            3
+          ],
+          "profundidade": [
+            1,
+            1
+          ],
+          "contagem": [
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "caso": "somaAte_switch_max",
+      "programas": [
+        "somaAte"
+      ],
+      "antes": "somaAte_switch_max_10f2",
+      "depois": "somaAte_switch_max_10f3",
+      "instrucoes": [
+        458779,
+        458788
+      ],
+      "ciclos": [
+        622646,
+        622655
+      ],
+      "processos": [
+        {
+          "piso_pilha": [
+            153,
+            253
+          ],
+          "palavras_pilha": [
+            3,
+            3
+          ],
+          "profundidade": [
+            1,
+            1
+          ],
+          "contagem": [
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "caso": "sort_crescente",
+      "programas": [
+        "sort"
+      ],
+      "antes": "sort_crescente_10f2",
+      "depois": "sort_crescente_10f3",
+      "instrucoes": [
+        2030,
+        2111
+      ],
+      "ciclos": [
+        3059,
+        3140
+      ],
+      "processos": [
+        {
+          "piso_pilha": [
+            147,
+            247
+          ],
+          "palavras_pilha": [
+            9,
+            9
+          ],
+          "profundidade": [
+            2,
+            2
+          ],
+          "contagem": [
+            10,
+            10
+          ]
+        }
+      ]
+    },
+    {
+      "caso": "sort_decrescente",
+      "programas": [
+        "sort"
+      ],
+      "antes": "sort_decrescente_10f2",
+      "depois": "sort_decrescente_10f3",
+      "instrucoes": [
+        2230,
+        2311
+      ],
+      "ciclos": [
+        3359,
+        3440
+      ],
+      "processos": [
+        {
+          "piso_pilha": [
+            147,
+            247
+          ],
+          "palavras_pilha": [
+            9,
+            9
+          ],
+          "profundidade": [
+            2,
+            2
+          ],
+          "contagem": [
+            10,
+            10
+          ]
+        }
+      ]
+    },
+    {
+      "caso": "sort_iguais",
+      "programas": [
+        "sort"
+      ],
+      "antes": "sort_iguais_10f2",
+      "depois": "sort_iguais_10f3",
+      "instrucoes": [
+        2030,
+        2111
+      ],
+      "ciclos": [
+        3059,
+        3140
+      ],
+      "processos": [
+        {
+          "piso_pilha": [
+            147,
+            247
+          ],
+          "palavras_pilha": [
+            9,
+            9
+          ],
+          "profundidade": [
+            2,
+            2
+          ],
+          "contagem": [
+            10,
+            10
+          ]
+        }
+      ]
+    },
+    {
+      "caso": "sort_switch_max",
+      "programas": [
+        "sort"
+      ],
+      "antes": "sort_switch_max_10f2",
+      "depois": "sort_switch_max_10f3",
+      "instrucoes": [
+        2150,
+        2231
+      ],
+      "ciclos": [
+        3239,
+        3320
+      ],
+      "processos": [
+        {
+          "piso_pilha": [
+            147,
+            247
+          ],
+          "palavras_pilha": [
+            9,
+            9
+          ],
+          "profundidade": [
+            2,
+            2
+          ],
+          "contagem": [
+            10,
+            10
+          ]
+        }
+      ]
+    },
+    {
+      "caso": "concorrente_distintos",
+      "programas": [
+        "fib",
+        "gcd"
+      ],
+      "antes": "concorrente_distintos_10f2",
+      "depois": "concorrente_distintos_10f3",
+      "instrucoes": [
+        7156,
+        8606
+      ],
+      "ciclos": [
+        10181,
+        11769
+      ],
+      "processos": [
+        {
+          "piso_pilha": [
+            117,
+            217
+          ],
+          "palavras_pilha": [
+            39,
+            39
+          ],
+          "profundidade": [
+            10,
+            10
+          ],
+          "contagem": [
+            1,
+            1
+          ]
+        },
+        {
+          "piso_pilha": [
+            144,
+            244
+          ],
+          "palavras_pilha": [
+            12,
+            12
+          ],
+          "profundidade": [
+            4,
+            4
+          ],
+          "contagem": [
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "caso": "concorrente_mesmo_id",
+      "programas": [
+        "somaAte",
+        "somaAte"
+      ],
+      "antes": "concorrente_mesmo_id_10f2",
+      "depois": "concorrente_mesmo_id_10f3",
+      "instrucoes": [
+        7222,
+        7240
+      ],
+      "ciclos": [
+        28564,
+        29402
+      ],
+      "processos": [
+        {
+          "piso_pilha": [
+            153,
+            253
+          ],
+          "palavras_pilha": [
+            3,
+            3
+          ],
+          "profundidade": [
+            1,
+            1
+          ],
+          "contagem": [
+            1,
+            1
+          ]
+        },
+        {
+          "piso_pilha": [
+            153,
+            253
+          ],
+          "palavras_pilha": [
+            3,
+            3
+          ],
+          "profundidade": [
+            1,
+            1
+          ],
+          "contagem": [
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "caso": "concorrente_invalido",
+      "programas": [
+        "fib",
+        "fat"
+      ],
+      "antes": "concorrente_invalido_10f2",
+      "depois": "concorrente_invalido_10f3",
+      "instrucoes": [
+        7009,
+        8427
+      ],
+      "ciclos": [
+        13855,
+        15963
+      ],
+      "processos": [
+        {
+          "piso_pilha": [
+            117,
+            217
+          ],
+          "palavras_pilha": [
+            39,
+            39
+          ],
+          "profundidade": [
+            10,
+            10
+          ],
+          "contagem": [
+            1,
+            1
+          ]
+        },
+        {
+          "piso_pilha": [
+            256,
+            256
+          ],
+          "palavras_pilha": [
+            0,
+            0
+          ],
+          "profundidade": [
+            0,
+            0
+          ],
+          "contagem": [
+            1,
+            1
+          ]
+        }
+      ]
+    }
+  ]
+}

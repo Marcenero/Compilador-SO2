@@ -1,0 +1,1 @@
+gcc -std=gnu11 -I C:\Users\ohnom\OneDrive\Desktop\ProjetoCompiladoresAtualizado C:\Users\ohnom\OneDrive\Desktop\ProjetoCompiladoresAtualizado\etapa10f\10f3\testes\montar.c C:\Users\ohnom\OneDrive\Desktop\ProjetoCompiladoresAtualizado\geradorBinario.c -o C:\Users\ohnom\AppData\Local\Temp\FPGA_10F3A_ten96qvu\montar.exe

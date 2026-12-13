@@ -1,0 +1,4 @@
+int main(void) {
+    output(21);
+    return 7;
+}

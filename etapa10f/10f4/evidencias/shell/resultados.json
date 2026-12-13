@@ -1,0 +1,291 @@
+{
+  "copia": "C:\\Users\\ohnom\\AppData\\Local\\Temp\\FPGA_10F4S_4xq_imv2",
+  "casos": [
+    {
+      "nome": "esparso",
+      "quantum": 4,
+      "passou": true,
+      "log": "esparso.log"
+    },
+    {
+      "nome": "guarda_kernel",
+      "quantum": 4,
+      "passou": true,
+      "log": "guarda_kernel.log"
+    },
+    {
+      "nome": "nominal_512",
+      "quantum": 512,
+      "rodadas": [
+        {
+          "n": 1,
+          "saidas": 1,
+          "quantidade_id": 44,
+          "id_publicar": 64,
+          "publicar_usuario": 546,
+          "trap_tela": 133,
+          "fim_menu": 21,
+          "selecao_instrucoes": 118,
+          "apresentacao_instrucoes": 168,
+          "dados": 16,
+          "pilha": 4
+        },
+        {
+          "n": 2,
+          "saidas": 2,
+          "quantidade_id": 44,
+          "id_publicar": 64,
+          "publicar_usuario": 811,
+          "trap_tela": 133,
+          "fim_menu": 21,
+          "selecao_instrucoes": 130,
+          "apresentacao_instrucoes": 297,
+          "dados": 17,
+          "pilha": 4
+        },
+        {
+          "n": 5,
+          "saidas": 123,
+          "quantidade_id": 44,
+          "id_publicar": 64,
+          "publicar_usuario": 1609,
+          "trap_tela": 133,
+          "fim_menu": 21,
+          "selecao_instrucoes": 262,
+          "apresentacao_instrucoes": 3752,
+          "dados": 20,
+          "pilha": 4
+        },
+        {
+          "n": 10,
+          "saidas": 129,
+          "quantidade_id": 44,
+          "id_publicar": 64,
+          "publicar_usuario": 2889,
+          "trap_tela": 133,
+          "fim_menu": 21,
+          "selecao_instrucoes": 482,
+          "apresentacao_instrucoes": 4423,
+          "dados": 25,
+          "pilha": 4
+        },
+        {
+          "n": 1,
+          "saidas": 1,
+          "quantidade_id": 44,
+          "id_publicar": 64,
+          "publicar_usuario": 480,
+          "trap_tela": 133,
+          "fim_menu": 21,
+          "selecao_instrucoes": 86,
+          "apresentacao_instrucoes": 168,
+          "dados": 25,
+          "pilha": 4
+        }
+      ],
+      "passou": true,
+      "log": "nominal_512_vsim.log"
+    },
+    {
+      "nome": "nominal_4",
+      "quantum": 4,
+      "rodadas": [
+        {
+          "n": 1,
+          "saidas": 1,
+          "quantidade_id": 44,
+          "id_publicar": 64,
+          "publicar_usuario": 546,
+          "trap_tela": 133,
+          "fim_menu": 21,
+          "selecao_instrucoes": 118,
+          "apresentacao_instrucoes": 168,
+          "dados": 16,
+          "pilha": 4
+        },
+        {
+          "n": 2,
+          "saidas": 2,
+          "quantidade_id": 44,
+          "id_publicar": 64,
+          "publicar_usuario": 811,
+          "trap_tela": 133,
+          "fim_menu": 21,
+          "selecao_instrucoes": 130,
+          "apresentacao_instrucoes": 297,
+          "dados": 17,
+          "pilha": 4
+        }
+      ],
+      "passou": true,
+      "log": "nominal_4_vsim.log"
+    },
+    {
+      "nome": "nominal_1024",
+      "quantum": 1024,
+      "rodadas": [
+        {
+          "n": 1,
+          "saidas": 1,
+          "quantidade_id": 44,
+          "id_publicar": 64,
+          "publicar_usuario": 546,
+          "trap_tela": 133,
+          "fim_menu": 21,
+          "selecao_instrucoes": 118,
+          "apresentacao_instrucoes": 168,
+          "dados": 16,
+          "pilha": 4
+        },
+        {
+          "n": 2,
+          "saidas": 2,
+          "quantidade_id": 44,
+          "id_publicar": 64,
+          "publicar_usuario": 811,
+          "trap_tela": 133,
+          "fim_menu": 21,
+          "selecao_instrucoes": 130,
+          "apresentacao_instrucoes": 297,
+          "dados": 17,
+          "pilha": 4
+        },
+        {
+          "n": 5,
+          "saidas": 123,
+          "quantidade_id": 44,
+          "id_publicar": 64,
+          "publicar_usuario": 1609,
+          "trap_tela": 133,
+          "fim_menu": 21,
+          "selecao_instrucoes": 262,
+          "apresentacao_instrucoes": 3752,
+          "dados": 20,
+          "pilha": 4
+        },
+        {
+          "n": 10,
+          "saidas": 129,
+          "quantidade_id": 44,
+          "id_publicar": 64,
+          "publicar_usuario": 2889,
+          "trap_tela": 133,
+          "fim_menu": 21,
+          "selecao_instrucoes": 482,
+          "apresentacao_instrucoes": 4423,
+          "dados": 25,
+          "pilha": 4
+        },
+        {
+          "n": 1,
+          "saidas": 1,
+          "quantidade_id": 44,
+          "id_publicar": 64,
+          "publicar_usuario": 480,
+          "trap_tela": 133,
+          "fim_menu": 21,
+          "selecao_instrucoes": 86,
+          "apresentacao_instrucoes": 168,
+          "dados": 25,
+          "pilha": 4
+        }
+      ],
+      "passou": true,
+      "log": "nominal_1024_vsim.log"
+    },
+    {
+      "nome": "dirigido",
+      "quantum": 4,
+      "rodadas": [
+        {
+          "n": 5,
+          "saidas": 132,
+          "quantidade_id": 44,
+          "id_publicar": 64,
+          "publicar_usuario": 1297,
+          "trap_tela": 89,
+          "fim_menu": 21,
+          "selecao_instrucoes": 262,
+          "apresentacao_instrucoes": 3965,
+          "dados": 20,
+          "pilha": 4
+        }
+      ],
+      "passou": true,
+      "log": "dirigido_vsim.log"
+    },
+    {
+      "nome": "controle_10e_512",
+      "quantum": 512,
+      "rodadas": [
+        {
+          "n": 1,
+          "saidas": 1,
+          "quantidade_id": 8,
+          "id_publicar": 13,
+          "publicar_usuario": 546,
+          "trap_tela": 30,
+          "fim_menu": 5,
+          "selecao_instrucoes": 30,
+          "apresentacao_instrucoes": 36,
+          "dados": 2,
+          "pilha": 0
+        },
+        {
+          "n": 2,
+          "saidas": 2,
+          "quantidade_id": 8,
+          "id_publicar": 13,
+          "publicar_usuario": 811,
+          "trap_tela": 30,
+          "fim_menu": 5,
+          "selecao_instrucoes": 34,
+          "apresentacao_instrucoes": 64,
+          "dados": 3,
+          "pilha": 0
+        },
+        {
+          "n": 5,
+          "saidas": 123,
+          "quantidade_id": 8,
+          "id_publicar": 13,
+          "publicar_usuario": 1609,
+          "trap_tela": 30,
+          "fim_menu": 5,
+          "selecao_instrucoes": 73,
+          "apresentacao_instrucoes": 1092,
+          "dados": 6,
+          "pilha": 0
+        },
+        {
+          "n": 10,
+          "saidas": 129,
+          "quantidade_id": 8,
+          "id_publicar": 13,
+          "publicar_usuario": 2889,
+          "trap_tela": 30,
+          "fim_menu": 5,
+          "selecao_instrucoes": 138,
+          "apresentacao_instrucoes": 1240,
+          "dados": 11,
+          "pilha": 0
+        },
+        {
+          "n": 1,
+          "saidas": 1,
+          "quantidade_id": 8,
+          "id_publicar": 13,
+          "publicar_usuario": 480,
+          "trap_tela": 30,
+          "fim_menu": 5,
+          "selecao_instrucoes": 21,
+          "apresentacao_instrucoes": 36,
+          "dados": 11,
+          "pilha": 0
+        }
+      ],
+      "passou": true,
+      "log": "controle_10e_512_vsim.log"
+    }
+  ]
+}

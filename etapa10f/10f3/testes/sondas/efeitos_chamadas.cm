@@ -1,0 +1,21 @@
+int g;
+
+int muda(void) {
+    g = 9;
+    return 2;
+}
+
+int tripla(int a, int b, int c) {
+    return a * 100 + b * 10 + c;
+}
+
+void main(void) {
+    int t3;
+    g = 5;
+    output(tripla(g, muda(), tripla(0, 0, g)));
+    output(g);
+    g = 4;
+    t3 = g + muda();
+    output(t3);
+    output(g);
+}

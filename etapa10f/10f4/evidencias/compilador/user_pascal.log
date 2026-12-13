@@ -1,0 +1,154 @@
+C:\Users\ohnom\AppData\Local\Temp\FPGA_10F4C__flpkl8z\cminus.exe --profile user-so C:\Users\ohnom\OneDrive\Desktop\ProjetoCompiladoresAtualizado\etapa10f\10f2\fontes\pascal.cm
+Analise sintatica concluida com sucesso!
+Analise semantica: Nenhum erro encontrado.
+
+--------------------------------------------------------------------------------------------------------------------------
+|                                      TABELA DE SIMBOLOS DO COMPILADOR C-MINUS                                          |
+--------------------------------------------------------------------------------------------------------------------------
+NOME                 | TIPO       | CATEGORIA      | ESCOPO       | END      | TAM_MEM  | ARRAY   | PARAM   | LINHA 
+--------------------------------------------------------------------------------------------------------------------------
+main                 | void       | FUNC           | global       | -        | 0        | nao     | nao     | 37    
+pascal               | void       | FUNC           | global       | -        | 0        | nao     | nao     | 3     
+linha                | int[]      | ARRAY_GLOBAL   | global       | 16       | 10       | sim     | nao     | 1     
+output               | void       | FUNC           | global       | -        | 0        | nao     | nao     | 0     
+input                | int        | FUNC           | global       | -        | 0        | nao     | nao     | 0     
+j                    | int        | VAR_LOCAL      | pascal       | 28       | 1        | nao     | nao     | 5     
+i                    | int        | VAR_LOCAL      | pascal       | 27       | 1        | nao     | nao     | 4     
+n                    | int        | PARAM          | pascal       | 26       | 1        | nao     | sim     | 3     
+n                    | int        | VAR_LOCAL      | main         | 29       | 1        | nao     | nao     | 38    
+--------------------------------------------------------------------------------------------------------------------------
+Proxima posicao livre para variaveis: mem[30]
+--------------------------------------------------------------------------------------------------------------------------
+
+
+================================================================================
+                      ARVORE SINTATICA ABSTRATA (AST)
+================================================================================
+[int] Array
+  [linha] (array)
+    Const: 10
+[void] Function
+  [pascal] (function)
+    [int] Var
+      [n] (declaration)
+    Compound Statement
+      [int] Var
+        [i] (declaration)
+      [int] Var
+        [j] (declaration)
+      Assign (=)
+        [i] (access)
+        Const: 0
+      While
+        Op: <
+          [i] (access)
+          Const: 10
+        Compound Statement
+          Assign (=)
+            [linha] (array)
+              [i] (access)
+            Const: 0
+          Assign (=)
+            [i] (access)
+            Op: +
+              [i] (access)
+              Const: 1
+      Assign (=)
+        [linha] (array)
+          Const: 0
+        Const: 1
+      Assign (=)
+        [i] (access)
+        Const: 0
+      While
+        Op: <
+          [i] (access)
+          [n] (access)
+        Compound Statement
+          Assign (=)
+            [j] (access)
+            [i] (access)
+          While
+            Op: >
+              [j] (access)
+              Const: 0
+            Compound Statement
+              Assign (=)
+                [linha] (array)
+                  [j] (access)
+                Op: +
+                  [linha] (array)
+                    [j] (access)
+                  [linha] (array)
+                    Op: -
+                      [j] (access)
+                      Const: 1
+              Assign (=)
+                [j] (access)
+                Op: -
+                  [j] (access)
+                  Const: 1
+          Assign (=)
+            [j] (access)
+            Const: 0
+          While
+            Op: <=
+              [j] (access)
+              [i] (access)
+            Compound Statement
+              Call: output()
+                [linha] (array)
+                  [j] (access)
+              Assign (=)
+                [j] (access)
+                Op: +
+                  [j] (access)
+                  Const: 1
+          Assign (=)
+            [i] (access)
+            Op: +
+              [i] (access)
+              Const: 1
+[void] Function
+  [main] (function)
+    Compound Statement
+      [int] Var
+        [n] (declaration)
+      Assign (=)
+        [n] (access)
+        Call: input()
+      If
+        Op: ==
+          [n] (access)
+          Const: 0
+        Compound Statement
+          Call: output()
+            Op: +
+              Op: *
+                Const: 8192
+                Const: 8
+              Const: 1
+        Compound Statement
+          If
+            Op: <=
+              [n] (access)
+              Const: 10
+            Compound Statement
+              Call: pascal()
+                [n] (access)
+            Compound Statement
+              Call: output()
+                Op: +
+                  Op: *
+                    Const: 8192
+                    Const: 8
+                  Const: 1
+================================================================================
+
+Arquivo GraphViz gerado: ast.dot
+Para gerar a imagem, execute:
+   dot -Tpng ast.dot -o ast.png
+   dot -Tsvg ast.dot -o ast.svg (recomendado)
+
+Código Assembly gerado com sucesso: assembly_customizado.txt
+Binario gerado com sucesso: codigo_binario.txt

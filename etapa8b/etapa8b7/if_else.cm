@@ -1,0 +1,1 @@
+void main(void) { int resultado; if (5 < 3) resultado = 1; else resultado = 9; }

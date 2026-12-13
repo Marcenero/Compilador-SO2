@@ -1,0 +1,105 @@
+C:\intelFPGA_lite\19.1\modelsim_ase\win32aloem\vsim.exe -c -voptargs=+acc -gQUANTUM=512 tb_programa10f1 +id=6 +n=1 +n0=1 +n1=0 +estatico=29 +vetor=16 +tamanho_vetor=10 +sp=155 +max_commits=150000 +max_ciclos=480000 -do "run -all; quit -f"
+Reading C:/intelFPGA_lite/19.1/modelsim_ase/tcl/vsim/pref.tcl
+
+# 10.5b
+
+# vsim -c -voptargs="+acc" tb_programa10f1 "+id=6" "+n=1" "+n0=1" "+n1=0" "+estatico=29" "+vetor=16" "+tamanho_vetor=10" "+sp=155" "+max_commits=150000" "+max_ciclos=480000" -do "run -all; quit -f" -gQUANTUM=512 
+# Start time: 17:02:03 on Nov 30,2026
+# Loading sv_std.std
+# Loading work.tb_programa10f1
+# Loading work.ProcessadorVerilog_Etapa10E
+# Loading work.ProcessadorVerilog
+# Loading work.recarga_catalogo10e
+# Loading work.divisorDeFrequencia
+# Loading work.TemporizadorQuantum
+# Loading work.moduloPC_janela_recarga
+# Loading work.somador1
+# Loading work.memoriaInstrucoes
+# Loading work.ControladorBoot
+# Loading work.HDSimulado
+# Loading work.carregadorProgramas
+# Loading work.BiosROM
+# Loading work.SeletorInstrucoes
+# Loading work.moduloDebounce
+# Loading work.unidadeDeControle
+# Loading work.controleEncerramento
+# Loading work.moduloEntrada
+# Loading work.extensorDeSinal
+# Loading work.MUXReg
+# Loading work.bancoDeRegistradores
+# Loading work.DecodificadorBCD
+# Loading work.MUX
+# Loading work.MUX0
+# Loading work.ula
+# Loading work.somadorBranch
+# Loading work.MemoriaDados10D
+# Loading work.controladorLCD9D
+# Loading work.escalonadorRR10
+# Loading work.gerenciadorContextos10
+# Loading work.memoriaContextos
+# Loading work.contexto_sync
+# run -all
+# JAL PID 0 PC 98 ALVO 2 A0 10 A1 0 A2 0
+# ENCERROU PID 0 PC 102 OP 35 SP 155 RET 0
+# PID 0 IN 1 DEPTH 1 CALLS 1 SP_LOW 154 OVER 0 UNDER 0 REM 0 COUNT 55 OUT_OVER 0
+# DADOS 0 000000000000000000000000000000000000000000000000000000003c000001 0000000000000000000000000000000000000000000000000000000003ff0000 0000000000000000000000000c00000000000000000000000000000000000000
+# BUFFER 0 0 00000001
+# BUFFER 0 1 00000001
+# BUFFER 0 2 00000001
+# BUFFER 0 3 00000001
+# BUFFER 0 4 00000002
+# BUFFER 0 5 00000001
+# BUFFER 0 6 00000001
+# BUFFER 0 7 00000003
+# BUFFER 0 8 00000003
+# BUFFER 0 9 00000001
+# BUFFER 0 10 00000001
+# BUFFER 0 11 00000004
+# BUFFER 0 12 00000006
+# BUFFER 0 13 00000004
+# BUFFER 0 14 00000001
+# BUFFER 0 15 00000001
+# BUFFER 0 16 00000005
+# BUFFER 0 17 0000000a
+# BUFFER 0 18 0000000a
+# BUFFER 0 19 00000005
+# BUFFER 0 20 00000001
+# BUFFER 0 21 00000001
+# BUFFER 0 22 00000006
+# BUFFER 0 23 0000000f
+# BUFFER 0 24 00000014
+# BUFFER 0 25 0000000f
+# BUFFER 0 26 00000006
+# BUFFER 0 27 00000001
+# BUFFER 0 28 00000001
+# BUFFER 0 29 00000007
+# BUFFER 0 30 00000015
+# BUFFER 0 31 00000023
+# BUFFER 0 32 00000023
+# BUFFER 0 33 00000015
+# BUFFER 0 34 00000007
+# BUFFER 0 35 00000001
+# BUFFER 0 36 00000001
+# BUFFER 0 37 00000008
+# BUFFER 0 38 0000001c
+# BUFFER 0 39 00000038
+# BUFFER 0 40 00000046
+# BUFFER 0 41 00000038
+# BUFFER 0 42 0000001c
+# BUFFER 0 43 00000008
+# BUFFER 0 44 00000001
+# BUFFER 0 45 00000001
+# BUFFER 0 46 00000009
+# BUFFER 0 47 00000024
+# BUFFER 0 48 00000054
+# BUFFER 0 49 0000007e
+# BUFFER 0 50 0000007e
+# BUFFER 0 51 00000054
+# BUFFER 0 52 00000024
+# BUFFER 0 53 00000009
+# BUFFER 0 54 00000001
+# FIM ENCERROU PC 32 COMMITS 2471 CICLOS 3244 IRQ 0 CARGAS 1 HALTS 1
+# ** Note: $finish    : C:/Users/ohnom/AppData/Local/Temp/FPGA_10F1_PROGRAMAS_o0dqmbum/tb_programa10f1.v(52)
+#    Time: 8722250 ns  Iteration: 2  Instance: /tb_programa10f1
+# End time: 17:02:05 on Nov 30,2026, Elapsed time: 0:00:02
+# Errors: 0, Warnings: 0

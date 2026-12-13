@@ -1,0 +1,150 @@
+C:\Users\ohnom\AppData\Local\Temp\comp_10f2_f0jnx5xp\cminus.exe C:\Users\ohnom\OneDrive\Desktop\ProjetoCompiladoresAtualizado\etapa10f\10f2\fontes\potencia.cm
+Analise sintatica concluida com sucesso!
+Analise semantica: Nenhum erro encontrado.
+
+--------------------------------------------------------------------------------------------------------------------------
+|                                      TABELA DE SIMBOLOS DO COMPILADOR C-MINUS                                          |
+--------------------------------------------------------------------------------------------------------------------------
+NOME                 | TIPO       | CATEGORIA      | ESCOPO       | END      | TAM_MEM  | ARRAY   | PARAM   | LINHA 
+--------------------------------------------------------------------------------------------------------------------------
+main                 | void       | FUNC           | global       | -        | 0        | nao     | nao     | 33    
+potencia             | int        | FUNC           | global       | -        | 0        | nao     | nao     | 1     
+output               | void       | FUNC           | global       | -        | 0        | nao     | nao     | 0     
+input                | int        | FUNC           | global       | -        | 0        | nao     | nao     | 0     
+limite               | int        | VAR_LOCAL      | potencia     | 20       | 1        | nao     | nao     | 4     
+i                    | int        | VAR_LOCAL      | potencia     | 19       | 1        | nao     | nao     | 3     
+resultado            | int        | VAR_LOCAL      | potencia     | 18       | 1        | nao     | nao     | 2     
+expoente             | int        | PARAM          | potencia     | 17       | 1        | nao     | sim     | 1     
+base                 | int        | PARAM          | potencia     | 16       | 1        | nao     | sim     | 1     
+resultado            | int        | VAR_LOCAL      | main         | 23       | 1        | nao     | nao     | 36    
+expoente             | int        | VAR_LOCAL      | main         | 22       | 1        | nao     | nao     | 35    
+base                 | int        | VAR_LOCAL      | main         | 21       | 1        | nao     | nao     | 34    
+--------------------------------------------------------------------------------------------------------------------------
+Proxima posicao livre para variaveis: mem[24]
+--------------------------------------------------------------------------------------------------------------------------
+
+
+================================================================================
+                      ARVORE SINTATICA ABSTRATA (AST)
+================================================================================
+[int] Function
+  [potencia] (function)
+    [int] Var
+      [base] (declaration)
+    [int] Var
+      [expoente] (declaration)
+    Compound Statement
+      [int] Var
+        [resultado] (declaration)
+      [int] Var
+        [i] (declaration)
+      [int] Var
+        [limite] (declaration)
+      Assign (=)
+        [resultado] (access)
+        Const: 1
+      If
+        Op: >
+          [expoente] (access)
+          Const: 0
+        Compound Statement
+          If
+            Op: ==
+              [base] (access)
+              Const: 0
+            Compound Statement
+              Assign (=)
+                [resultado] (access)
+                Const: 0
+            Compound Statement
+              If
+                Op: >
+                  [base] (access)
+                  Const: 1
+                Compound Statement
+                  Assign (=)
+                    [limite] (access)
+                    Op: *
+                      Const: 8192
+                      Const: 8
+                  Assign (=)
+                    [limite] (access)
+                    Op: *
+                      Op: -
+                        [limite] (access)
+                        Const: 1
+                      Op: +
+                        [limite] (access)
+                        Const: 1
+                  Assign (=)
+                    [limite] (access)
+                    Op: /
+                      [limite] (access)
+                      [base] (access)
+                  Assign (=)
+                    [i] (access)
+                    Const: 0
+                  While
+                    Op: <
+                      [i] (access)
+                      [expoente] (access)
+                    Compound Statement
+                      If
+                        Op: >
+                          [resultado] (access)
+                          [limite] (access)
+                        Compound Statement
+                          Assign (=)
+                            [resultado] (access)
+                            Op: +
+                              Op: *
+                                Const: 8192
+                                Const: 8
+                              Const: 1
+                          Assign (=)
+                            [i] (access)
+                            [expoente] (access)
+                        Compound Statement
+                          Assign (=)
+                            [resultado] (access)
+                            Op: *
+                              [resultado] (access)
+                              [base] (access)
+                          Assign (=)
+                            [i] (access)
+                            Op: +
+                              [i] (access)
+                              Const: 1
+      Return
+        [resultado] (access)
+[void] Function
+  [main] (function)
+    Compound Statement
+      [int] Var
+        [base] (declaration)
+      [int] Var
+        [expoente] (declaration)
+      [int] Var
+        [resultado] (declaration)
+      Assign (=)
+        [base] (access)
+        Call: input()
+      Assign (=)
+        [expoente] (access)
+        Call: input()
+      Assign (=)
+        [resultado] (access)
+        Call: potencia()
+          [base] (access)
+          [expoente] (access)
+      Call: output()
+        [resultado] (access)
+================================================================================
+
+Arquivo GraphViz gerado: ast.dot
+Para gerar a imagem, execute:
+   dot -Tpng ast.dot -o ast.png
+   dot -Tsvg ast.dot -o ast.svg (recomendado)
+
+Código Assembly gerado com sucesso: assembly_customizado.txt
+Binário gerado com sucesso: codigo_binario.txt

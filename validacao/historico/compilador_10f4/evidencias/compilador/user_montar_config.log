@@ -1,0 +1,2 @@
+C:\Users\ohnom\AppData\Local\Temp\FPGA_10F4C_6gyq3uah\montar_perfil.exe user-so C:\Users\ohnom\AppData\Local\Temp\FPGA_10F4C_6gyq3uah\user_montar_config.asm C:\Users\ohnom\AppData\Local\Temp\FPGA_10F4C_6gyq3uah\user_montar_config.bin
+ERRO MONTAGEM: C:\Users\ohnom\AppData\Local\Temp\FPGA_10F4C_6gyq3uah\user_montar_config.asm:1: CONFIG_SLOTS exige kernel-so 'config_fase'.

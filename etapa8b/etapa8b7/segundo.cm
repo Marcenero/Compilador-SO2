@@ -1,0 +1,1 @@
+void main(void) { int reservado; int resultado; resultado = 8 + 3; }

@@ -1,0 +1,21 @@
+*** CODIGO INTERMEDIARIO QUADRUPLAS ***
+
+(FUNC, int, main, _)
+(LOCAL, int, %0, _)
+(CALL, @0, input, 0)
+(MOVE, %0, @0, _)
+(BNE, %0, 0, _L0)
+(ARG, 10, _, _)
+(CALL, _, output, 1)
+(RETURN, 20, _, _)
+(LABEL, _L0, _, _)
+(BNE, %0, 1, _L1)
+(ARG, 11, _, _)
+(CALL, _, output, 1)
+(RETURN, 21, _, _)
+(LABEL, _L1, _, _)
+(ARG, 12, _, _)
+(CALL, _, output, 1)
+(END_FUNC, _, _, _)
+
+******************************************

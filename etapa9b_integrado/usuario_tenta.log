@@ -1,0 +1,53 @@
+COMMAND ['C:\\intelFPGA_lite\\19.1\\modelsim_ase\\win32aloem\\vsim.exe', '-c', '-lib', 'work', 'tb_9b', '+l0=4', '+l1=27', '+mask=1', '+rounds=1', '+first=0', '+invalid=0', '+user=1', '+irqhalt=0', '+unsafe=0', '+r0=12', '+r1=-1', '-do', 'run -all; quit -f']
+Reading C:/intelFPGA_lite/19.1/modelsim_ase/tcl/vsim/pref.tcl
+
+# 10.5b
+
+# vsim -c -lib work tb_9b "+l0=4" "+l1=27" "+mask=1" "+rounds=1" "+first=0" "+invalid=0" "+user=1" "+irqhalt=0" "+unsafe=0" "+r0=12" "+r1=-1" -do "run -all; quit -f" 
+# Start time: 17:57:07 on Nov 16,2026
+# Loading sv_std.std
+# Loading work.tb_9b
+# Loading work.ProcessadorVerilog
+# Loading work.divisorDeFrequencia
+# Loading work.TemporizadorQuantum
+# Loading work.moduloPC
+# Loading work.somador1
+# Loading work.memoriaInstrucoes
+# Loading work.ControladorBoot
+# Loading work.HDSimulado
+# Loading work.carregadorProgramas
+# Loading work.BiosROM
+# Loading work.SeletorInstrucoes
+# Loading work.moduloDebounce
+# Loading work.unidadeDeControle
+# Loading work.controleEncerramento
+# Loading work.moduloEntrada
+# Loading work.extensorDeSinal
+# Loading work.MUXReg
+# Loading work.bancoDeRegistradores
+# Loading work.moduloSaida
+# Loading work.DecodificadorBCD
+# Loading work.MUX
+# Loading work.MUX0
+# Loading work.ula
+# Loading work.somadorBranch
+# Loading work.MemoriaDados
+# Loading work.escalonadorRoundRobin
+# Loading work.gerenciadorContextos
+# Loading work.memoriaContextos
+# run -all
+# CONFIG ACEITA PC=0 mascara=1 rodada=1
+# INICIO rodada=1 p=0 registradores zerados e contextos invalidados
+# CONFIG USUARIO IGNORADA PC=64
+# EXEC p=0 PC=64 op=a0000003 estado=1/0
+# EXEC p=0 PC=65 op=4400000c estado=1/0
+# EXEC p=0 PC=66 op=4c000009 estado=1/0
+# TERMINO p=0 PC=67 continuar=0
+# PASSOU 9B mask=1 rounds=1 irq=0 eret=0 end=1/0 invalid=0 user=1 irqhalt=0
+# ** Note: $finish    : C:/Users/ohnom/OneDrive/Desktop/ProjetoCompiladoresAtualizado/etapa9b_integrado/tb_9b.v(98)
+#    Time: 567191 ns  Iteration: 0  Instance: /tb_9b
+# End time: 17:57:07 on Nov 16,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+
+
+EXIT 0

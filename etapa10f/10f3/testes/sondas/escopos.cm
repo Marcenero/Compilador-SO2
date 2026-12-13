@@ -1,0 +1,17 @@
+int t3;
+
+int constante(void) {
+    t3 = 9;
+    return 1;
+}
+
+void main(void) {
+    t3 = 3;
+    {
+        int t3;
+        t3 = 7;
+        output(t3 + constante());
+        output(t3);
+    }
+    output(t3);
+}

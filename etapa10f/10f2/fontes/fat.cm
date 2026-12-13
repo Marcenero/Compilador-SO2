@@ -1,0 +1,23 @@
+int fatorial(int n)
+{
+	if(n <= 1)
+		return 1;
+	else
+	{
+		return n*fatorial(n-1);
+	}
+}
+
+int main(void)
+{
+	int n;
+	int fat;
+	n = input();
+	if(n <= 12)
+	{
+		fat = fatorial(n);
+		output(fat);
+	}
+	else
+		output(8192 * 8 + 1);
+}

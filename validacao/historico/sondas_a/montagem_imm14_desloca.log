@@ -1,0 +1,2 @@
+C:\Users\ohnom\AppData\Local\Temp\FPGA_10F3A_8w65a4k5\montar.exe C:\Users\ohnom\OneDrive\Desktop\ProcessadorSO_POST\CompiladorSO_BIOS\validacao\historico\sondas_a\montagem_imm14_desloca.asm C:\Users\ohnom\AppData\Local\Temp\FPGA_10F3A_8w65a4k5\imm14_desloca.bin
+ERRO MONTAGEM: C:\Users\ohnom\OneDrive\Desktop\ProcessadorSO_POST\CompiladorSO_BIOS\validacao\historico\sondas_a\montagem_imm14_desloca.asm:1: imediato fora do campo ou rotulo inexistente '16384'.

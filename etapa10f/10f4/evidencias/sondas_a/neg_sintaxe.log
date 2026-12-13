@@ -1,0 +1,15 @@
+C:\Users\ohnom\AppData\Local\Temp\FPGA_10F3A_ten96qvu\cminus.exe C:\Users\ohnom\AppData\Local\Temp\FPGA_10F3A_ten96qvu\neg_sintaxe\sintaxe.cm
+
+--------------------------------------------------------------------------------------------------------------------------
+|                                      TABELA DE SIMBOLOS DO COMPILADOR C-MINUS                                          |
+--------------------------------------------------------------------------------------------------------------------------
+NOME                 | TIPO       | CATEGORIA      | ESCOPO       | END      | TAM_MEM  | ARRAY   | PARAM   | LINHA 
+--------------------------------------------------------------------------------------------------------------------------
+main                 | void       | FUNC           | global       | -        | 0        | nao     | nao     | 1     
+output               | void       | FUNC           | global       | -        | 0        | nao     | nao     | 0     
+input                | int        | FUNC           | global       | -        | 0        | nao     | nao     | 0     
+--------------------------------------------------------------------------------------------------------------------------
+Proxima posicao livre para variaveis: mem[16]
+--------------------------------------------------------------------------------------------------------------------------
+
+ERRO SINTATICO: token inesperado '}', esperado ';' - LINHA: 1

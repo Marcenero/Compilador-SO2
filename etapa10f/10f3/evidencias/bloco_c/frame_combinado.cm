@@ -1,0 +1,1 @@
+int v[240]; void f(void){} void main(void){f();}

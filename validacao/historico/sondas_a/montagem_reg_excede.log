@@ -1,0 +1,2 @@
+C:\Users\ohnom\AppData\Local\Temp\FPGA_10F3A_8w65a4k5\montar.exe C:\Users\ohnom\OneDrive\Desktop\ProcessadorSO_POST\CompiladorSO_BIOS\validacao\historico\sondas_a\montagem_reg_excede.asm C:\Users\ohnom\AppData\Local\Temp\FPGA_10F3A_8w65a4k5\reg_excede.bin
+ERRO MONTAGEM: C:\Users\ohnom\OneDrive\Desktop\ProcessadorSO_POST\CompiladorSO_BIOS\validacao\historico\sondas_a\montagem_reg_excede.asm:1: registrador fora de t0..t63 't64'.

@@ -1,0 +1,55 @@
+C:\intelFPGA_lite\19.1\modelsim_ase\win32aloem\vsim.exe -c -voptargs=+acc -gQUANTUM=512 tb_programa10f2 +n=1 +menu=1 +sp=155 +id0=4 +n0=2 +estatico0=19 +vetor0=-1 +id1=0 +n1=0 +estatico1=-1 +vetor1=-1 +max_commits=150000 +max_ciclos=480000 -do "run -all; quit -f"
+Reading C:/intelFPGA_lite/19.1/modelsim_ase/tcl/vsim/pref.tcl
+
+# 10.5b
+
+# vsim -c -voptargs="+acc" tb_programa10f2 "+n=1" "+menu=1" "+sp=155" "+id0=4" "+n0=2" "+estatico0=19" "+vetor0=-1" "+id1=0" "+n1=0" "+estatico1=-1" "+vetor1=-1" "+max_commits=150000" "+max_ciclos=480000" -do "run -all; quit -f" -gQUANTUM=512 
+# Start time: 17:19:57 on Nov 30,2026
+# Loading sv_std.std
+# Loading work.tb_programa10f2
+# Loading work.ProcessadorVerilog_Etapa10E
+# Loading work.ProcessadorVerilog
+# Loading work.recarga_catalogo10e
+# Loading work.divisorDeFrequencia
+# Loading work.TemporizadorQuantum
+# Loading work.moduloPC_janela_recarga
+# Loading work.somador1
+# Loading work.memoriaInstrucoes
+# Loading work.ControladorBoot
+# Loading work.HDSimulado
+# Loading work.carregadorProgramas
+# Loading work.BiosROM
+# Loading work.SeletorInstrucoes
+# Loading work.moduloDebounce
+# Loading work.unidadeDeControle
+# Loading work.controleEncerramento
+# Loading work.moduloEntrada
+# Loading work.extensorDeSinal
+# Loading work.MUXReg
+# Loading work.bancoDeRegistradores
+# Loading work.DecodificadorBCD
+# Loading work.MUX
+# Loading work.MUX0
+# Loading work.ula
+# Loading work.somadorBranch
+# Loading work.MemoriaDados10D
+# Loading work.controladorLCD9D
+# Loading work.escalonadorRR10
+# Loading work.gerenciadorContextos10
+# Loading work.memoriaContextos
+# Loading work.contexto_sync
+# run -all
+# JAL PID 0 PC 63 ALVO 2 A0 0 A1 17 A2 0
+# JAL PID 0 PC 35 ALVO 2 A0 17 A1 0 A2 0
+# ENCERROU PID 0 PC 73 OP 35 SP 155 RET 17
+# APRESENTA 0 0 17 0
+# MENU PC 163 APRESENTADOS 1 FORA_FAIXA 0
+# PID 0 IN 2 DEPTH 2 CALLS 2 SP_LOW 150 OVER 0 UNDER 0 REM 0 COUNT 1 OUT_OVER 0
+# DADOS 0 00000000000000000000000000000000000000000000000000000000000f0003 0000000000000000000000000000000000000000000000000000000000000000 0000000000000000000000000fc0000000000000000000000000000000000000
+# DIVISOES 0 1
+# BUFFER 0 0 00000011
+# FIM ENCERROU PC 32 COMMITS 82 CICLOS 168 IRQ 0 CARGAS 1 HALTS 1
+# ** Note: $finish    : C:/Users/ohnom/AppData/Local/Temp/FPGA_10F2_3r56mi_7/tb_programa10f2.v(57)
+#    Time: 5678752 ns  Iteration: 0  Instance: /tb_programa10f2
+# End time: 17:19:58 on Nov 30,2026, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0

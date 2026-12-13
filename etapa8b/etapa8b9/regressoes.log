@@ -1,0 +1,24 @@
+['etapa8b/etapa8b8/testar_8b8.py'] exit=0
+PASSOU 8B8-08: dez programas, tres arquivos identicos a base pre-8B8
+PASSOU 8B8-10: opcoes invalidas rejeitadas sem sobrescrita
+PASSOU retorno: syscall em PC=68, valor=12
+PASSOU voidmain: syscall em PC=71, valor=void
+PASSOU voidret: syscall em PC=67, valor=void
+PASSOU funcao: syscall em PC=83, valor=12
+PASSOU cond_true: syscall em PC=74, valor=12
+PASSOU cond_false: syscall em PC=74, valor=33
+PASSOU main_primeiro: syscall em PC=68, valor=void
+PASSOU aninhado: syscall em PC=101, valor=7
+
+
+['etapa8b/etapa8b8/regressoes_8b8.py'] exit=0
+PASSOU etapa8b/etapa8b7/gerar_casos.py
+PASSOU etapa8b/etapa8b7/simular.py retorno
+PASSOU etapa8b/etapa8b7/simular.py syscall
+PASSOU etapa8b/etapa8b7/simular.py if_simples
+PASSOU etapa8b/etapa8b7/simular.py if_else
+PASSOU etapa8b/etapa8b7/simular.py laco
+PASSOU etapa8b/etapa8b7/simular.py funcao
+PASSOU etapa8b/etapa8b7/simular_dois.py
+PASSOU etapa8b/etapa8b7/regressoes.py
+

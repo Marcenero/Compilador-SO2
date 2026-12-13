@@ -1,0 +1,31 @@
+{
+  "capacidade_hd": 8192,
+  "catalogo_reservado": [
+    0,
+    63
+  ],
+  "palavras_por_registro": 5,
+  "kernel": {
+    "id": 0,
+    "nome": "kernel",
+    "origem_hd": 128,
+    "fim_exclusivo": 362,
+    "tamanho": 234,
+    "entrada_logica": 0,
+    "sha256_binario": null,
+    "sha256_palavras": "ee2c1047c12cf6ab7829718900c73331507eb03c6dcfe63e0ac7b84457cf6817"
+  },
+  "programas": [
+    {
+      "id": 1,
+      "nome": "aninhada",
+      "origem_hd": 362,
+      "fim_exclusivo": 404,
+      "tamanho": 42,
+      "entrada_logica": 0,
+      "sha256_binario": "94171378df610baf83fc080f52d5487a354b5fc71b5f337a3c4bfc1a8f831be4",
+      "sha256_palavras": "b8e4177a868a5145ab336c4942a0d85917970a7d345fda684d29f8da9bba785b"
+    }
+  ],
+  "sha256_imagem": "c30e03076d7cf626d83dc52d4b6dd7914decc26f9994d484d11b5467514d55ca"
+}

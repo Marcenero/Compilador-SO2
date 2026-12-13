@@ -1,0 +1,41 @@
+['etapa8b/etapa8b7/gerar_casos.py'] exit=0
+retorno 5 instrucoes
+if_simples 10 instrucoes
+if_else 12 instrucoes
+laco 22 instrucoes
+funcao 26 instrucoes
+segundo 8 instrucoes
+
+
+['etapa8b/etapa8b7/simular.py', 'retorno'] exit=0
+PASSOU retorno
+
+
+['etapa8b/etapa8b7/simular.py', 'syscall'] exit=0
+PASSOU syscall
+
+
+['etapa8b/etapa8b7/simular.py', 'if_simples'] exit=0
+PASSOU if_simples
+
+
+['etapa8b/etapa8b7/simular.py', 'if_else'] exit=0
+PASSOU if_else
+
+
+['etapa8b/etapa8b7/simular.py', 'laco'] exit=0
+PASSOU laco
+
+
+['etapa8b/etapa8b7/simular.py', 'funcao'] exit=0
+PASSOU funcao
+
+
+['etapa8b/etapa8b7/simular_dois.py'] exit=0
+PASSOU dois C- com RAM de dados distinta e sem uso de pilha
+
+
+['etapa8b/etapa8b7/regressoes.py'] exit=0
+PASSOU 8B.6 completa
+PASSOU 8A 8B e 6D.3
+

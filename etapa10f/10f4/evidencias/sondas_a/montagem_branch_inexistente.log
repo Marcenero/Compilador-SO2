@@ -1,0 +1,2 @@
+C:\Users\ohnom\AppData\Local\Temp\FPGA_10F3A_ten96qvu\montar.exe C:\Users\ohnom\OneDrive\Desktop\ProjetoCompiladoresAtualizado\etapa10f\10f4\evidencias\sondas_a\montagem_branch_inexistente.asm C:\Users\ohnom\AppData\Local\Temp\FPGA_10F3A_ten96qvu\branch_inexistente.bin
+ERRO MONTAGEM: C:\Users\ohnom\OneDrive\Desktop\ProjetoCompiladoresAtualizado\etapa10f\10f4\evidencias\sondas_a\montagem_branch_inexistente.asm:1: deslocamento ou rotulo de branch invalido 'falta'.

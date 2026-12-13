@@ -1,0 +1,351 @@
+[
+  {
+    "nome": "aridade",
+    "retorno": 1,
+    "passou": true
+  },
+  {
+    "nome": "tipo_arg",
+    "retorno": 1,
+    "passou": true
+  },
+  {
+    "nome": "armazenamento_argumentos",
+    "retorno": 1,
+    "passou": true
+  },
+  {
+    "nome": "retorno_tipo",
+    "retorno": 1,
+    "passou": true
+  },
+  {
+    "nome": "aninhada",
+    "opcoes": [],
+    "esperado": [
+      50
+    ],
+    "passou": true,
+    "motivo": "ENCERROU",
+    "processos": [
+      {
+        "inputs": 0,
+        "profundidade": 1,
+        "chamadas": 2,
+        "piso_pilha": 155,
+        "overflow_alu": 0,
+        "underflow_alu": 0,
+        "rem_executados": 0,
+        "contagem": 1,
+        "overflow_buffer": 0,
+        "saidas": [
+          50
+        ],
+        "dados_diretos": [
+          0,
+          1,
+          16,
+          17,
+          18
+        ],
+        "vetor": [],
+        "pilha": [
+          155
+        ]
+      }
+    ],
+    "eventos": [
+      "JAL PID 0 PC 37 ALVO 2 A0 9 A1 0 A2 0",
+      "JAL PID 0 PC 43 ALVO 16 A0 4 A1 10 A2 0",
+      "ENCERROU PID 0 PC 47 OP 35 SP 155 RET 50"
+    ],
+    "pc_fim": 32,
+    "instrucoes_executadas": 41,
+    "ciclos": 51,
+    "irqs": 0,
+    "cargas": 1,
+    "encerramentos": 1
+  },
+  {
+    "nome": "fib_expressao",
+    "opcoes": [],
+    "esperado": [
+      8
+    ],
+    "passou": true,
+    "motivo": "ENCERROU",
+    "processos": [
+      {
+        "inputs": 1,
+        "profundidade": 6,
+        "chamadas": 25,
+        "piso_pilha": 144,
+        "overflow_alu": 0,
+        "underflow_alu": 0,
+        "rem_executados": 0,
+        "contagem": 1,
+        "overflow_buffer": 0,
+        "saidas": [
+          8
+        ],
+        "dados_diretos": [
+          0,
+          16
+        ],
+        "vetor": [],
+        "pilha": [
+          144,
+          145,
+          146,
+          147,
+          148,
+          149,
+          150,
+          151,
+          152,
+          153,
+          154,
+          155
+        ]
+      }
+    ],
+    "eventos": [
+      "JAL PID 0 PC 56 ALVO 2 A0 6 A1 0 A2 0",
+      "JAL PID 0 PC 21 ALVO 2 A0 5 A1 0 A2 0",
+      "JAL PID 0 PC 21 ALVO 2 A0 4 A1 0 A2 0",
+      "JAL PID 0 PC 21 ALVO 2 A0 3 A1 0 A2 0",
+      "ENCERROU PID 0 PC 60 OP 35 SP 155 RET 8"
+    ],
+    "pc_fim": 32,
+    "instrucoes_executadas": 680,
+    "ciclos": 873,
+    "irqs": 0,
+    "cargas": 1,
+    "encerramentos": 1
+  },
+  {
+    "nome": "efeitos_chamadas",
+    "opcoes": [],
+    "esperado": [
+      529,
+      9,
+      6,
+      9
+    ],
+    "passou": true,
+    "motivo": "ENCERROU",
+    "processos": [
+      {
+        "inputs": 0,
+        "profundidade": 1,
+        "chamadas": 4,
+        "piso_pilha": 152,
+        "overflow_alu": 0,
+        "underflow_alu": 0,
+        "rem_executados": 0,
+        "contagem": 4,
+        "overflow_buffer": 0,
+        "saidas": [
+          529,
+          9,
+          6,
+          9
+        ],
+        "dados_diretos": [
+          0,
+          1,
+          2,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "vetor": [],
+        "pilha": [
+          152,
+          153,
+          154,
+          155
+        ]
+      }
+    ],
+    "eventos": [
+      "JAL PID 0 PC 48 ALVO 2 A0 0 A1 0 A2 0",
+      "JAL PID 0 PC 68 ALVO 13 A0 0 A1 0 A2 9",
+      "JAL PID 0 PC 86 ALVO 13 A0 5 A1 2 A2 9",
+      "JAL PID 0 PC 103 ALVO 2 A0 5 A1 2 A2 9",
+      "ENCERROU PID 0 PC 119 OP 35 SP 155 RET 2"
+    ],
+    "pc_fim": 32,
+    "instrucoes_executadas": 145,
+    "ciclos": 184,
+    "irqs": 0,
+    "cargas": 1,
+    "encerramentos": 1
+  },
+  {
+    "nome": "vetores_chamadas",
+    "opcoes": [],
+    "esperado": [
+      7,
+      7,
+      46,
+      7
+    ],
+    "passou": true,
+    "motivo": "ENCERROU",
+    "processos": [
+      {
+        "inputs": 0,
+        "profundidade": 4,
+        "chamadas": 5,
+        "piso_pilha": 134,
+        "overflow_alu": 0,
+        "underflow_alu": 0,
+        "rem_executados": 0,
+        "contagem": 4,
+        "overflow_buffer": 0,
+        "saidas": [
+          7,
+          7,
+          46,
+          7
+        ],
+        "dados_diretos": [
+          0,
+          1,
+          16,
+          17,
+          18,
+          19,
+          20,
+          133,
+          139,
+          145,
+          151,
+          154
+        ],
+        "vetor": [],
+        "pilha": [
+          134,
+          135,
+          136,
+          137,
+          138,
+          140,
+          141,
+          142,
+          143,
+          144,
+          146,
+          147,
+          148,
+          149,
+          150,
+          152,
+          153,
+          155
+        ]
+      }
+    ],
+    "eventos": [
+      "JAL PID 0 PC 106 ALVO 2 A0 154 A1 7 A2 0",
+      "JAL PID 0 PC 118 ALVO 20 A0 3 A1 154 A2 0",
+      "JAL PID 0 PC 64 ALVO 20 A0 2 A1 151 A2 0",
+      "JAL PID 0 PC 64 ALVO 20 A0 1 A1 145 A2 0",
+      "ENCERROU PID 0 PC 129 OP 35 SP 155 RET 46"
+    ],
+    "pc_fim": 32,
+    "instrucoes_executadas": 250,
+    "ciclos": 318,
+    "irqs": 0,
+    "cargas": 1,
+    "encerramentos": 1
+  },
+  {
+    "nome": "input_descartado",
+    "opcoes": [],
+    "esperado": [
+      9
+    ],
+    "passou": true,
+    "motivo": "ENCERROU",
+    "processos": [
+      {
+        "inputs": 2,
+        "profundidade": 0,
+        "chamadas": 0,
+        "piso_pilha": 256,
+        "overflow_alu": 0,
+        "underflow_alu": 0,
+        "rem_executados": 0,
+        "contagem": 1,
+        "overflow_buffer": 0,
+        "saidas": [
+          9
+        ],
+        "dados_diretos": [],
+        "vetor": [],
+        "pilha": []
+      }
+    ],
+    "eventos": [
+      "ENCERROU PID 0 PC 6 OP 35 SP 155 RET 0"
+    ],
+    "pc_fim": 32,
+    "instrucoes_executadas": 6,
+    "ciclos": 70,
+    "irqs": 0,
+    "cargas": 1,
+    "encerramentos": 1
+  },
+  {
+    "nome": "escopos",
+    "opcoes": [],
+    "esperado": [
+      8,
+      7,
+      9
+    ],
+    "passou": true,
+    "motivo": "ENCERROU",
+    "processos": [
+      {
+        "inputs": 0,
+        "profundidade": 1,
+        "chamadas": 1,
+        "piso_pilha": 154,
+        "overflow_alu": 0,
+        "underflow_alu": 0,
+        "rem_executados": 0,
+        "contagem": 3,
+        "overflow_buffer": 0,
+        "saidas": [
+          8,
+          7,
+          9
+        ],
+        "dados_diretos": [
+          16,
+          17
+        ],
+        "vetor": [],
+        "pilha": [
+          154,
+          155
+        ]
+      }
+    ],
+    "eventos": [
+      "JAL PID 0 PC 20 ALVO 2 A0 0 A1 0 A2 0",
+      "ENCERROU PID 0 PC 34 OP 35 SP 155 RET 1"
+    ],
+    "pc_fim": 32,
+    "instrucoes_executadas": 31,
+    "ciclos": 41,
+    "irqs": 0,
+    "cargas": 1,
+    "encerramentos": 1
+  }
+]

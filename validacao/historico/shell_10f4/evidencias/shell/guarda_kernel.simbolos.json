@@ -1,0 +1,87 @@
+{
+  "compilado": 61,
+  "ligacao": 49,
+  "total": 110,
+  "maior_pc": 109,
+  "ultimo_estatico": 17,
+  "simbolos": {
+    "_vetor_boot": 0,
+    "_vetor_retomada": 32,
+    "_vetor_irq": 40,
+    "_vetor_eret": 41,
+    "_kernel_boot": 42,
+    "_kernel_retomada": 45,
+    "crescer": 49,
+    "retomar": 90,
+    "main": 99,
+    "_kernel_fim": 104,
+    "_kernel_pilha_sem_espaco": 105
+  },
+  "transferencias": [
+    {
+      "pc": 0,
+      "instrucao": "jump",
+      "alvo": 42
+    },
+    {
+      "pc": 32,
+      "instrucao": "jump",
+      "alvo": 45
+    },
+    {
+      "pc": 44,
+      "instrucao": "jump",
+      "alvo": 99
+    },
+    {
+      "pc": 47,
+      "instrucao": "jal",
+      "alvo": 90
+    },
+    {
+      "pc": 48,
+      "instrucao": "jump",
+      "alvo": 99
+    },
+    {
+      "pc": 50,
+      "instrucao": "bgt",
+      "alvo": 105
+    },
+    {
+      "pc": 52,
+      "instrucao": "blt",
+      "alvo": 105
+    },
+    {
+      "pc": 68,
+      "instrucao": "bgt",
+      "alvo": 105
+    },
+    {
+      "pc": 70,
+      "instrucao": "blt",
+      "alvo": 105
+    },
+    {
+      "pc": 76,
+      "instrucao": "jal",
+      "alvo": 49
+    },
+    {
+      "pc": 91,
+      "instrucao": "bgt",
+      "alvo": 105
+    },
+    {
+      "pc": 93,
+      "instrucao": "blt",
+      "alvo": 105
+    },
+    {
+      "pc": 103,
+      "instrucao": "jal",
+      "alvo": 49
+    }
+  ]
+}

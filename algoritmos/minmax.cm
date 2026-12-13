@@ -1,0 +1,40 @@
+int vet[10];
+
+void minmax(int a[], int tamanho) {
+    int i;
+    int menor;
+    int maior;
+
+    menor = a[0];
+    maior = a[0];
+
+    i = 1;
+
+    while (i < tamanho) {
+        if (a[i] < menor) {
+            menor = a[i];
+        }
+
+        if (a[i] > maior) {
+            maior = a[i];
+        }
+
+        i = i + 1;
+    }
+
+    output(menor);
+    output(maior);
+}
+
+void main(void) {
+    int i;
+
+    i = 0;
+
+    while (i < 10) {
+        vet[i] = input();
+        i = i + 1;
+    }
+
+    minmax(vet, 10);
+}

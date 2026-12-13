@@ -1,0 +1,6461 @@
+{
+  "sha256_hd_nominal": "5cc584afd2ea26e51f4f80d55b38cf6ebb1b8299763f626725703519b8bac0e7",
+  "sha256_bancada": "421c791c20013989dbfa365cf7acd795b8d11df10c64afa73e99463a93d007c6",
+  "copia_temporaria": "C:\\Users\\ohnom\\AppData\\Local\\Temp\\FPGA_10F1_PROGRAMAS_o0dqmbum",
+  "casos": [
+    {
+      "caso": "busca_primeiro_historico",
+      "programa": "busca",
+      "variante": "historico",
+      "entradas": [
+        [
+          9,
+          3,
+          7,
+          1,
+          8,
+          2,
+          6,
+          5,
+          4,
+          0,
+          9
+        ]
+      ],
+      "esperado": [
+        [
+          0
+        ]
+      ],
+      "quantum": 512,
+      "manifesto": "hd_historico_busca.json",
+      "limites": {
+        "id": 1,
+        "n": 1,
+        "n0": 11,
+        "n1": 0,
+        "estatico": 32,
+        "vetor": 16,
+        "tamanho_vetor": 10,
+        "sp": 155,
+        "max_commits": 150000,
+        "max_ciclos": 480000
+      },
+      "status_modelsim": 0,
+      "motivo": "ENCERROU",
+      "processos": [
+        {
+          "inputs": 11,
+          "profundidade": 1,
+          "chamadas": 1,
+          "piso_pilha": 152,
+          "overflow_alu": 0,
+          "underflow_alu": 0,
+          "rem_executados": 0,
+          "contagem": 1,
+          "overflow_buffer": 0,
+          "saidas": [
+            0
+          ],
+          "dados_diretos": [
+            0,
+            1,
+            2,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32
+          ],
+          "vetor": [
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25
+          ],
+          "pilha": [
+            152,
+            153,
+            154,
+            155
+          ]
+        }
+      ],
+      "eventos": [
+        "JAL PID 0 PC 73 ALVO 2 A0 16 A1 1 A2 9",
+        "ENCERROU PID 0 PC 88 OP 35 SP 155 RET 0"
+      ],
+      "pc_fim": 32,
+      "instrucoes_executadas": 215,
+      "ciclos": 545,
+      "irqs": 0,
+      "cargas": 1,
+      "encerramentos": 1,
+      "confere": true
+    },
+    {
+      "caso": "busca_outro_historico",
+      "programa": "busca",
+      "variante": "historico",
+      "entradas": [
+        [
+          9,
+          3,
+          7,
+          1,
+          8,
+          2,
+          6,
+          5,
+          4,
+          0,
+          8
+        ]
+      ],
+      "esperado": [
+        [
+          4
+        ]
+      ],
+      "quantum": 512,
+      "manifesto": "hd_historico_busca.json",
+      "limites": {
+        "id": 1,
+        "n": 1,
+        "n0": 11,
+        "n1": 0,
+        "estatico": 32,
+        "vetor": 16,
+        "tamanho_vetor": 10,
+        "sp": 155,
+        "max_commits": 150000,
+        "max_ciclos": 480000
+      },
+      "status_modelsim": 0,
+      "motivo": "ENCERROU",
+      "processos": [
+        {
+          "inputs": 11,
+          "profundidade": 1,
+          "chamadas": 1,
+          "piso_pilha": 152,
+          "overflow_alu": 0,
+          "underflow_alu": 0,
+          "rem_executados": 0,
+          "contagem": 1,
+          "overflow_buffer": 0,
+          "saidas": [
+            11
+          ],
+          "dados_diretos": [
+            0,
+            1,
+            2,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32
+          ],
+          "vetor": [
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25
+          ],
+          "pilha": [
+            152,
+            153,
+            154,
+            155
+          ]
+        }
+      ],
+      "eventos": [
+        "JAL PID 0 PC 73 ALVO 2 A0 16 A1 1 A2 8",
+        "ENCERROU PID 0 PC 88 OP 35 SP 155 RET 11"
+      ],
+      "pc_fim": 32,
+      "instrucoes_executadas": 225,
+      "ciclos": 557,
+      "irqs": 0,
+      "cargas": 1,
+      "encerramentos": 1,
+      "confere": false
+    },
+    {
+      "caso": "busca_ausente_historico",
+      "programa": "busca",
+      "variante": "historico",
+      "entradas": [
+        [
+          9,
+          3,
+          7,
+          1,
+          8,
+          2,
+          6,
+          5,
+          4,
+          0,
+          11
+        ]
+      ],
+      "esperado": [
+        [
+          11
+        ]
+      ],
+      "quantum": 512,
+      "manifesto": "hd_historico_busca.json",
+      "limites": {
+        "id": 1,
+        "n": 1,
+        "n0": 11,
+        "n1": 0,
+        "estatico": 32,
+        "vetor": 16,
+        "tamanho_vetor": 10,
+        "sp": 155,
+        "max_commits": 150000,
+        "max_ciclos": 480000
+      },
+      "status_modelsim": 0,
+      "motivo": "ENCERROU",
+      "processos": [
+        {
+          "inputs": 11,
+          "profundidade": 1,
+          "chamadas": 1,
+          "piso_pilha": 152,
+          "overflow_alu": 0,
+          "underflow_alu": 0,
+          "rem_executados": 0,
+          "contagem": 1,
+          "overflow_buffer": 0,
+          "saidas": [
+            11
+          ],
+          "dados_diretos": [
+            0,
+            1,
+            2,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32
+          ],
+          "vetor": [
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25
+          ],
+          "pilha": [
+            152,
+            153,
+            154,
+            155
+          ]
+        }
+      ],
+      "eventos": [
+        "JAL PID 0 PC 73 ALVO 2 A0 16 A1 1 A2 11",
+        "ENCERROU PID 0 PC 88 OP 35 SP 155 RET 11"
+      ],
+      "pc_fim": 32,
+      "instrucoes_executadas": 225,
+      "ciclos": 557,
+      "irqs": 0,
+      "cargas": 1,
+      "encerramentos": 1,
+      "confere": true
+    },
+    {
+      "caso": "fat_zero_historico",
+      "programa": "fat",
+      "variante": "historico",
+      "entradas": [
+        [
+          0
+        ]
+      ],
+      "esperado": [
+        [
+          1
+        ]
+      ],
+      "quantum": 512,
+      "manifesto": "hd_historico_fat.json",
+      "limites": {
+        "id": 2,
+        "n": 1,
+        "n0": 1,
+        "n1": 0,
+        "estatico": 18,
+        "vetor": -1,
+        "tamanho_vetor": 10,
+        "sp": 155,
+        "max_commits": 150000,
+        "max_ciclos": 480000
+      },
+      "status_modelsim": 0,
+      "motivo": "COLISAO_PILHA",
+      "processos": [
+        {
+          "inputs": 1,
+          "profundidade": 68,
+          "chamadas": 68,
+          "piso_pilha": 19,
+          "overflow_alu": 0,
+          "underflow_alu": 1,
+          "rem_executados": 0,
+          "contagem": 0,
+          "overflow_buffer": 0,
+          "saidas": [],
+          "dados_diretos": [
+            0,
+            16,
+            17,
+            18
+          ],
+          "vetor": [],
+          "pilha": [
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            40,
+            41,
+            42,
+            43,
+            44,
+            45,
+            46,
+            47,
+            48,
+            49,
+            50,
+            51,
+            52,
+            53,
+            54,
+            55,
+            56,
+            57,
+            58,
+            59,
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69,
+            70,
+            71,
+            72,
+            73,
+            74,
+            75,
+            76,
+            77,
+            78,
+            79,
+            80,
+            81,
+            82,
+            83,
+            84,
+            85,
+            86,
+            87,
+            88,
+            89,
+            90,
+            91,
+            92,
+            93,
+            94,
+            95,
+            96,
+            97,
+            98,
+            99,
+            100,
+            101,
+            102,
+            103,
+            104,
+            105,
+            106,
+            107,
+            108,
+            109,
+            110,
+            111,
+            112,
+            113,
+            114,
+            115,
+            116,
+            117,
+            118,
+            119,
+            120,
+            121,
+            122,
+            123,
+            124,
+            125,
+            126,
+            127,
+            128,
+            129,
+            130,
+            131,
+            132,
+            133,
+            134,
+            135,
+            136,
+            137,
+            138,
+            139,
+            140,
+            141,
+            142,
+            143,
+            144,
+            145,
+            146,
+            147,
+            148,
+            149,
+            150,
+            151,
+            152,
+            153,
+            154,
+            155
+          ]
+        }
+      ],
+      "eventos": [
+        "JAL PID 0 PC 45 ALVO 2 A0 0 A1 0 A2 0",
+        "ALU_UNDER PC 16 OP 1 A 0 B 1 MOD32 4294967295",
+        "JAL PID 0 PC 22 ALVO 2 A0 4294967295 A1 0 A2 0",
+        "JAL PID 0 PC 22 ALVO 2 A0 4294967294 A1 0 A2 0",
+        "JAL PID 0 PC 22 ALVO 2 A0 4294967293 A1 0 A2 0",
+        "LIMITE PILHA PC 20 END 18 OP 21"
+      ],
+      "pc_fim": 20,
+      "instrucoes_executadas": 1167,
+      "ciclos": 1460,
+      "irqs": 0,
+      "cargas": 1,
+      "encerramentos": 0,
+      "confere": false
+    },
+    {
+      "caso": "fat_um_historico",
+      "programa": "fat",
+      "variante": "historico",
+      "entradas": [
+        [
+          1
+        ]
+      ],
+      "esperado": [
+        [
+          1
+        ]
+      ],
+      "quantum": 512,
+      "manifesto": "hd_historico_fat.json",
+      "limites": {
+        "id": 2,
+        "n": 1,
+        "n0": 1,
+        "n1": 0,
+        "estatico": 18,
+        "vetor": -1,
+        "tamanho_vetor": 10,
+        "sp": 155,
+        "max_commits": 150000,
+        "max_ciclos": 480000
+      },
+      "status_modelsim": 0,
+      "motivo": "ENCERROU",
+      "processos": [
+        {
+          "inputs": 1,
+          "profundidade": 1,
+          "chamadas": 1,
+          "piso_pilha": 153,
+          "overflow_alu": 0,
+          "underflow_alu": 0,
+          "rem_executados": 0,
+          "contagem": 1,
+          "overflow_buffer": 0,
+          "saidas": [
+            1
+          ],
+          "dados_diretos": [
+            0,
+            16,
+            17,
+            18
+          ],
+          "vetor": [],
+          "pilha": [
+            153,
+            154,
+            155
+          ]
+        }
+      ],
+      "eventos": [
+        "JAL PID 0 PC 45 ALVO 2 A0 1 A1 0 A2 0",
+        "ENCERROU PID 0 PC 57 OP 35 SP 155 RET 1"
+      ],
+      "pc_fim": 32,
+      "instrucoes_executadas": 36,
+      "ciclos": 66,
+      "irqs": 0,
+      "cargas": 1,
+      "encerramentos": 1,
+      "confere": true
+    },
+    {
+      "caso": "fat_cinco_historico",
+      "programa": "fat",
+      "variante": "historico",
+      "entradas": [
+        [
+          5
+        ]
+      ],
+      "esperado": [
+        [
+          120
+        ]
+      ],
+      "quantum": 512,
+      "manifesto": "hd_historico_fat.json",
+      "limites": {
+        "id": 2,
+        "n": 1,
+        "n0": 1,
+        "n1": 0,
+        "estatico": 18,
+        "vetor": -1,
+        "tamanho_vetor": 10,
+        "sp": 155,
+        "max_commits": 150000,
+        "max_ciclos": 480000
+      },
+      "status_modelsim": 0,
+      "motivo": "ENCERROU",
+      "processos": [
+        {
+          "inputs": 1,
+          "profundidade": 5,
+          "chamadas": 5,
+          "piso_pilha": 145,
+          "overflow_alu": 0,
+          "underflow_alu": 0,
+          "rem_executados": 0,
+          "contagem": 1,
+          "overflow_buffer": 0,
+          "saidas": [
+            120
+          ],
+          "dados_diretos": [
+            0,
+            16,
+            17,
+            18
+          ],
+          "vetor": [],
+          "pilha": [
+            145,
+            146,
+            147,
+            148,
+            149,
+            150,
+            151,
+            152,
+            153,
+            154,
+            155
+          ]
+        }
+      ],
+      "eventos": [
+        "JAL PID 0 PC 45 ALVO 2 A0 5 A1 0 A2 0",
+        "JAL PID 0 PC 22 ALVO 2 A0 4 A1 0 A2 0",
+        "JAL PID 0 PC 22 ALVO 2 A0 3 A1 0 A2 0",
+        "JAL PID 0 PC 22 ALVO 2 A0 2 A1 0 A2 0",
+        "ENCERROU PID 0 PC 57 OP 35 SP 155 RET 120"
+      ],
+      "pc_fim": 32,
+      "instrucoes_executadas": 148,
+      "ciclos": 206,
+      "irqs": 0,
+      "cargas": 1,
+      "encerramentos": 1,
+      "confere": true
+    },
+    {
+      "caso": "fat_doze_historico",
+      "programa": "fat",
+      "variante": "historico",
+      "entradas": [
+        [
+          12
+        ]
+      ],
+      "esperado": [
+        [
+          479001600
+        ]
+      ],
+      "quantum": 512,
+      "manifesto": "hd_historico_fat.json",
+      "limites": {
+        "id": 2,
+        "n": 1,
+        "n0": 1,
+        "n1": 0,
+        "estatico": 18,
+        "vetor": -1,
+        "tamanho_vetor": 10,
+        "sp": 155,
+        "max_commits": 150000,
+        "max_ciclos": 480000
+      },
+      "status_modelsim": 0,
+      "motivo": "ENCERROU",
+      "processos": [
+        {
+          "inputs": 1,
+          "profundidade": 12,
+          "chamadas": 12,
+          "piso_pilha": 131,
+          "overflow_alu": 0,
+          "underflow_alu": 0,
+          "rem_executados": 0,
+          "contagem": 1,
+          "overflow_buffer": 0,
+          "saidas": [
+            479001600
+          ],
+          "dados_diretos": [
+            0,
+            16,
+            17,
+            18
+          ],
+          "vetor": [],
+          "pilha": [
+            131,
+            132,
+            133,
+            134,
+            135,
+            136,
+            137,
+            138,
+            139,
+            140,
+            141,
+            142,
+            143,
+            144,
+            145,
+            146,
+            147,
+            148,
+            149,
+            150,
+            151,
+            152,
+            153,
+            154,
+            155
+          ]
+        }
+      ],
+      "eventos": [
+        "JAL PID 0 PC 45 ALVO 2 A0 12 A1 0 A2 0",
+        "JAL PID 0 PC 22 ALVO 2 A0 11 A1 0 A2 0",
+        "JAL PID 0 PC 22 ALVO 2 A0 10 A1 0 A2 0",
+        "JAL PID 0 PC 22 ALVO 2 A0 9 A1 0 A2 0",
+        "ENCERROU PID 0 PC 57 OP 35 SP 155 RET 479001600"
+      ],
+      "pc_fim": 32,
+      "instrucoes_executadas": 344,
+      "ciclos": 451,
+      "irqs": 0,
+      "cargas": 1,
+      "encerramentos": 1,
+      "confere": true
+    },
+    {
+      "caso": "fat_treze_historico",
+      "programa": "fat",
+      "variante": "historico",
+      "entradas": [
+        [
+          13
+        ]
+      ],
+      "esperado": [
+        [
+          6227020800
+        ]
+      ],
+      "quantum": 512,
+      "manifesto": "hd_historico_fat.json",
+      "limites": {
+        "id": 2,
+        "n": 1,
+        "n0": 1,
+        "n1": 0,
+        "estatico": 18,
+        "vetor": -1,
+        "tamanho_vetor": 10,
+        "sp": 155,
+        "max_commits": 150000,
+        "max_ciclos": 480000
+      },
+      "status_modelsim": 0,
+      "motivo": "ENCERROU",
+      "processos": [
+        {
+          "inputs": 1,
+          "profundidade": 13,
+          "chamadas": 13,
+          "piso_pilha": 129,
+          "overflow_alu": 1,
+          "underflow_alu": 0,
+          "rem_executados": 0,
+          "contagem": 1,
+          "overflow_buffer": 0,
+          "saidas": [
+            1932053504
+          ],
+          "dados_diretos": [
+            0,
+            16,
+            17,
+            18
+          ],
+          "vetor": [],
+          "pilha": [
+            129,
+            130,
+            131,
+            132,
+            133,
+            134,
+            135,
+            136,
+            137,
+            138,
+            139,
+            140,
+            141,
+            142,
+            143,
+            144,
+            145,
+            146,
+            147,
+            148,
+            149,
+            150,
+            151,
+            152,
+            153,
+            154,
+            155
+          ]
+        }
+      ],
+      "eventos": [
+        "JAL PID 0 PC 45 ALVO 2 A0 13 A1 0 A2 0",
+        "JAL PID 0 PC 22 ALVO 2 A0 12 A1 0 A2 0",
+        "JAL PID 0 PC 22 ALVO 2 A0 11 A1 0 A2 0",
+        "JAL PID 0 PC 22 ALVO 2 A0 10 A1 0 A2 0",
+        "ALU_OVER PC 29 OP 2 A 13 B 479001600 EXATO 6227020800 MOD32 1932053504",
+        "ENCERROU PID 0 PC 57 OP 35 SP 155 RET 1932053504"
+      ],
+      "pc_fim": 32,
+      "instrucoes_executadas": 372,
+      "ciclos": 486,
+      "irqs": 0,
+      "cargas": 1,
+      "encerramentos": 1,
+      "confere": false
+    },
+    {
+      "caso": "fib_zero_historico",
+      "programa": "fib",
+      "variante": "historico",
+      "entradas": [
+        [
+          0
+        ]
+      ],
+      "esperado": [
+        [
+          0
+        ]
+      ],
+      "quantum": 512,
+      "manifesto": "hd_historico_fib.json",
+      "limites": {
+        "id": 3,
+        "n": 1,
+        "n0": 1,
+        "n1": 0,
+        "estatico": 18,
+        "vetor": -1,
+        "tamanho_vetor": 10,
+        "sp": 155,
+        "max_commits": 150000,
+        "max_ciclos": 480000
+      },
+      "status_modelsim": 0,
+      "motivo": "ENCERROU",
+      "processos": [
+        {
+          "inputs": 1,
+          "profundidade": 1,
+          "chamadas": 1,
+          "piso_pilha": 153,
+          "overflow_alu": 0,
+          "underflow_alu": 0,
+          "rem_executados": 0,
+          "contagem": 1,
+          "overflow_buffer": 0,
+          "saidas": [
+            0
+          ],
+          "dados_diretos": [
+            0,
+            16,
+            17,
+            18
+          ],
+          "vetor": [],
+          "pilha": [
+            153,
+            154,
+            155
+          ]
+        }
+      ],
+      "eventos": [
+        "JAL PID 0 PC 57 ALVO 2 A0 0 A1 0 A2 0",
+        "ENCERROU PID 0 PC 69 OP 35 SP 155 RET 0"
+      ],
+      "pc_fim": 32,
+      "instrucoes_executadas": 36,
+      "ciclos": 67,
+      "irqs": 0,
+      "cargas": 1,
+      "encerramentos": 1,
+      "confere": true
+    },
+    {
+      "caso": "fib_um_historico",
+      "programa": "fib",
+      "variante": "historico",
+      "entradas": [
+        [
+          1
+        ]
+      ],
+      "esperado": [
+        [
+          1
+        ]
+      ],
+      "quantum": 512,
+      "manifesto": "hd_historico_fib.json",
+      "limites": {
+        "id": 3,
+        "n": 1,
+        "n0": 1,
+        "n1": 0,
+        "estatico": 18,
+        "vetor": -1,
+        "tamanho_vetor": 10,
+        "sp": 155,
+        "max_commits": 150000,
+        "max_ciclos": 480000
+      },
+      "status_modelsim": 0,
+      "motivo": "ENCERROU",
+      "processos": [
+        {
+          "inputs": 1,
+          "profundidade": 1,
+          "chamadas": 1,
+          "piso_pilha": 153,
+          "overflow_alu": 0,
+          "underflow_alu": 0,
+          "rem_executados": 0,
+          "contagem": 1,
+          "overflow_buffer": 0,
+          "saidas": [
+            1
+          ],
+          "dados_diretos": [
+            0,
+            16,
+            17,
+            18
+          ],
+          "vetor": [],
+          "pilha": [
+            153,
+            154,
+            155
+          ]
+        }
+      ],
+      "eventos": [
+        "JAL PID 0 PC 57 ALVO 2 A0 1 A1 0 A2 0",
+        "ENCERROU PID 0 PC 69 OP 35 SP 155 RET 1"
+      ],
+      "pc_fim": 32,
+      "instrucoes_executadas": 36,
+      "ciclos": 67,
+      "irqs": 0,
+      "cargas": 1,
+      "encerramentos": 1,
+      "confere": true
+    },
+    {
+      "caso": "fib_seis_historico",
+      "programa": "fib",
+      "variante": "historico",
+      "entradas": [
+        [
+          6
+        ]
+      ],
+      "esperado": [
+        [
+          8
+        ]
+      ],
+      "quantum": 512,
+      "manifesto": "hd_historico_fib.json",
+      "limites": {
+        "id": 3,
+        "n": 1,
+        "n0": 1,
+        "n1": 0,
+        "estatico": 18,
+        "vetor": -1,
+        "tamanho_vetor": 10,
+        "sp": 155,
+        "max_commits": 150000,
+        "max_ciclos": 480000
+      },
+      "status_modelsim": 0,
+      "motivo": "ENCERROU",
+      "processos": [
+        {
+          "inputs": 1,
+          "profundidade": 6,
+          "chamadas": 25,
+          "piso_pilha": 143,
+          "overflow_alu": 0,
+          "underflow_alu": 0,
+          "rem_executados": 0,
+          "contagem": 1,
+          "overflow_buffer": 0,
+          "saidas": [
+            3
+          ],
+          "dados_diretos": [
+            0,
+            16,
+            17,
+            18
+          ],
+          "vetor": [],
+          "pilha": [
+            143,
+            144,
+            145,
+            146,
+            147,
+            148,
+            149,
+            150,
+            151,
+            152,
+            153,
+            154,
+            155
+          ]
+        }
+      ],
+      "eventos": [
+        "JAL PID 0 PC 57 ALVO 2 A0 6 A1 0 A2 0",
+        "JAL PID 0 PC 21 ALVO 2 A0 5 A1 0 A2 0",
+        "JAL PID 0 PC 21 ALVO 2 A0 4 A1 0 A2 0",
+        "JAL PID 0 PC 21 ALVO 2 A0 3 A1 0 A2 0",
+        "ENCERROU PID 0 PC 69 OP 35 SP 155 RET 3"
+      ],
+      "pc_fim": 32,
+      "instrucoes_executadas": 648,
+      "ciclos": 835,
+      "irqs": 0,
+      "cargas": 1,
+      "encerramentos": 1,
+      "confere": false
+    },
+    {
+      "caso": "fib_dez_historico",
+      "programa": "fib",
+      "variante": "historico",
+      "entradas": [
+        [
+          10
+        ]
+      ],
+      "esperado": [
+        [
+          55
+        ]
+      ],
+      "quantum": 512,
+      "manifesto": "hd_historico_fib.json",
+      "limites": {
+        "id": 3,
+        "n": 1,
+        "n0": 1,
+        "n1": 0,
+        "estatico": 18,
+        "vetor": -1,
+        "tamanho_vetor": 10,
+        "sp": 155,
+        "max_commits": 150000,
+        "max_ciclos": 480000
+      },
+      "status_modelsim": 0,
+      "motivo": "ENCERROU",
+      "processos": [
+        {
+          "inputs": 1,
+          "profundidade": 10,
+          "chamadas": 177,
+          "piso_pilha": 135,
+          "overflow_alu": 0,
+          "underflow_alu": 0,
+          "rem_executados": 0,
+          "contagem": 1,
+          "overflow_buffer": 0,
+          "saidas": [
+            5
+          ],
+          "dados_diretos": [
+            0,
+            16,
+            17,
+            18
+          ],
+          "vetor": [],
+          "pilha": [
+            135,
+            136,
+            137,
+            138,
+            139,
+            140,
+            141,
+            142,
+            143,
+            144,
+            145,
+            146,
+            147,
+            148,
+            149,
+            150,
+            151,
+            152,
+            153,
+            154,
+            155
+          ]
+        }
+      ],
+      "eventos": [
+        "JAL PID 0 PC 57 ALVO 2 A0 10 A1 0 A2 0",
+        "JAL PID 0 PC 21 ALVO 2 A0 9 A1 0 A2 0",
+        "JAL PID 0 PC 21 ALVO 2 A0 8 A1 0 A2 0",
+        "JAL PID 0 PC 21 ALVO 2 A0 7 A1 0 A2 0",
+        "ENCERROU PID 0 PC 69 OP 35 SP 155 RET 5"
+      ],
+      "pc_fim": 32,
+      "instrucoes_executadas": 4524,
+      "ciclos": 5699,
+      "irqs": 0,
+      "cargas": 1,
+      "encerramentos": 1,
+      "confere": false
+    },
+    {
+      "caso": "gcd_nominal_historico",
+      "programa": "gcd",
+      "variante": "historico",
+      "entradas": [
+        [
+          48,
+          18
+        ]
+      ],
+      "esperado": [
+        [
+          6
+        ]
+      ],
+      "quantum": 512,
+      "manifesto": "hd_historico_gcd.json",
+      "limites": {
+        "id": 4,
+        "n": 1,
+        "n0": 2,
+        "n1": 0,
+        "estatico": 19,
+        "vetor": -1,
+        "tamanho_vetor": 10,
+        "sp": 155,
+        "max_commits": 150000,
+        "max_ciclos": 480000
+      },
+      "status_modelsim": 0,
+      "motivo": "ENCERROU",
+      "processos": [
+        {
+          "inputs": 2,
+          "profundidade": 4,
+          "chamadas": 4,
+          "piso_pilha": 144,
+          "overflow_alu": 0,
+          "underflow_alu": 0,
+          "rem_executados": 0,
+          "contagem": 1,
+          "overflow_buffer": 0,
+          "saidas": [
+            6
+          ],
+          "dados_diretos": [
+            0,
+            1,
+            16,
+            17,
+            18,
+            19
+          ],
+          "vetor": [],
+          "pilha": [
+            144,
+            145,
+            146,
+            147,
+            148,
+            149,
+            150,
+            151,
+            152,
+            153,
+            154,
+            155
+          ]
+        }
+      ],
+      "eventos": [
+        "JAL PID 0 PC 63 ALVO 2 A0 48 A1 18 A2 0",
+        "JAL PID 0 PC 35 ALVO 2 A0 18 A1 12 A2 0",
+        "JAL PID 0 PC 35 ALVO 2 A0 12 A1 6 A2 0",
+        "JAL PID 0 PC 35 ALVO 2 A0 6 A1 0 A2 0",
+        "ENCERROU PID 0 PC 73 OP 35 SP 155 RET 6"
+      ],
+      "pc_fim": 32,
+      "instrucoes_executadas": 164,
+      "ciclos": 276,
+      "irqs": 0,
+      "cargas": 1,
+      "encerramentos": 1,
+      "confere": true
+    },
+    {
+      "caso": "gcd_zero_historico",
+      "programa": "gcd",
+      "variante": "historico",
+      "entradas": [
+        [
+          17,
+          0
+        ]
+      ],
+      "esperado": [
+        [
+          17
+        ]
+      ],
+      "quantum": 512,
+      "manifesto": "hd_historico_gcd.json",
+      "limites": {
+        "id": 4,
+        "n": 1,
+        "n0": 2,
+        "n1": 0,
+        "estatico": 19,
+        "vetor": -1,
+        "tamanho_vetor": 10,
+        "sp": 155,
+        "max_commits": 150000,
+        "max_ciclos": 480000
+      },
+      "status_modelsim": 0,
+      "motivo": "ENCERROU",
+      "processos": [
+        {
+          "inputs": 2,
+          "profundidade": 1,
+          "chamadas": 1,
+          "piso_pilha": 153,
+          "overflow_alu": 0,
+          "underflow_alu": 0,
+          "rem_executados": 0,
+          "contagem": 1,
+          "overflow_buffer": 0,
+          "saidas": [
+            17
+          ],
+          "dados_diretos": [
+            0,
+            1,
+            16,
+            17,
+            18,
+            19
+          ],
+          "vetor": [],
+          "pilha": [
+            153,
+            154,
+            155
+          ]
+        }
+      ],
+      "eventos": [
+        "JAL PID 0 PC 63 ALVO 2 A0 17 A1 0 A2 0",
+        "ENCERROU PID 0 PC 73 OP 35 SP 155 RET 17"
+      ],
+      "pc_fim": 32,
+      "instrucoes_executadas": 41,
+      "ciclos": 114,
+      "irqs": 0,
+      "cargas": 1,
+      "encerramentos": 1,
+      "confere": true
+    },
+    {
+      "caso": "gcd_fibonacci_historico",
+      "programa": "gcd",
+      "variante": "historico",
+      "entradas": [
+        [
+          17711,
+          28657
+        ]
+      ],
+      "esperado": [
+        [
+          1
+        ]
+      ],
+      "quantum": 512,
+      "manifesto": "hd_historico_gcd.json",
+      "limites": {
+        "id": 4,
+        "n": 1,
+        "n0": 2,
+        "n1": 0,
+        "estatico": 19,
+        "vetor": -1,
+        "tamanho_vetor": 10,
+        "sp": 155,
+        "max_commits": 150000,
+        "max_ciclos": 480000
+      },
+      "status_modelsim": 0,
+      "motivo": "ENCERROU",
+      "processos": [
+        {
+          "inputs": 2,
+          "profundidade": 23,
+          "chamadas": 23,
+          "piso_pilha": 87,
+          "overflow_alu": 0,
+          "underflow_alu": 0,
+          "rem_executados": 0,
+          "contagem": 1,
+          "overflow_buffer": 0,
+          "saidas": [
+            1
+          ],
+          "dados_diretos": [
+            0,
+            1,
+            16,
+            17,
+            18,
+            19
+          ],
+          "vetor": [],
+          "pilha": [
+            87,
+            88,
+            89,
+            90,
+            91,
+            92,
+            93,
+            94,
+            95,
+            96,
+            97,
+            98,
+            99,
+            100,
+            101,
+            102,
+            103,
+            104,
+            105,
+            106,
+            107,
+            108,
+            109,
+            110,
+            111,
+            112,
+            113,
+            114,
+            115,
+            116,
+            117,
+            118,
+            119,
+            120,
+            121,
+            122,
+            123,
+            124,
+            125,
+            126,
+            127,
+            128,
+            129,
+            130,
+            131,
+            132,
+            133,
+            134,
+            135,
+            136,
+            137,
+            138,
+            139,
+            140,
+            141,
+            142,
+            143,
+            144,
+            145,
+            146,
+            147,
+            148,
+            149,
+            150,
+            151,
+            152,
+            153,
+            154,
+            155
+          ]
+        }
+      ],
+      "eventos": [
+        "JAL PID 0 PC 63 ALVO 2 A0 17711 A1 28657 A2 0",
+        "JAL PID 0 PC 35 ALVO 2 A0 28657 A1 17711 A2 0",
+        "JAL PID 0 PC 35 ALVO 2 A0 17711 A1 10946 A2 0",
+        "JAL PID 0 PC 35 ALVO 2 A0 10946 A1 6765 A2 0",
+        "ENCERROU PID 0 PC 73 OP 35 SP 155 RET 1"
+      ],
+      "pc_fim": 32,
+      "instrucoes_executadas": 943,
+      "ciclos": 1302,
+      "irqs": 0,
+      "cargas": 1,
+      "encerramentos": 1,
+      "confere": true
+    },
+    {
+      "caso": "minmax_misto_historico",
+      "programa": "minmax",
+      "variante": "historico",
+      "entradas": [
+        [
+          9,
+          3,
+          7,
+          1,
+          8,
+          2,
+          6,
+          5,
+          4,
+          0
+        ]
+      ],
+      "esperado": [
+        [
+          0,
+          9
+        ]
+      ],
+      "quantum": 512,
+      "manifesto": "hd_historico_minmax.json",
+      "limites": {
+        "id": 5,
+        "n": 1,
+        "n0": 10,
+        "n1": 0,
+        "estatico": 31,
+        "vetor": 16,
+        "tamanho_vetor": 10,
+        "sp": 155,
+        "max_commits": 150000,
+        "max_ciclos": 480000
+      },
+      "status_modelsim": 0,
+      "motivo": "ENCERROU",
+      "processos": [
+        {
+          "inputs": 10,
+          "profundidade": 1,
+          "chamadas": 1,
+          "piso_pilha": 154,
+          "overflow_alu": 0,
+          "underflow_alu": 0,
+          "rem_executados": 0,
+          "contagem": 2,
+          "overflow_buffer": 0,
+          "saidas": [
+            0,
+            9
+          ],
+          "dados_diretos": [
+            0,
+            1,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31
+          ],
+          "vetor": [
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25
+          ],
+          "pilha": [
+            154,
+            155
+          ]
+        }
+      ],
+      "eventos": [
+        "JAL PID 0 PC 86 ALVO 2 A0 16 A1 10 A2 0",
+        "ENCERROU PID 0 PC 90 OP 35 SP 155 RET 0"
+      ],
+      "pc_fim": 32,
+      "instrucoes_executadas": 421,
+      "ciclos": 829,
+      "irqs": 0,
+      "cargas": 1,
+      "encerramentos": 1,
+      "confere": true
+    },
+    {
+      "caso": "pascal_cinco_historico",
+      "programa": "pascal",
+      "variante": "historico",
+      "entradas": [
+        [
+          5
+        ]
+      ],
+      "esperado": [
+        [
+          1,
+          1,
+          1,
+          1,
+          2,
+          1,
+          1,
+          3,
+          3,
+          1,
+          1,
+          4,
+          6,
+          4,
+          1
+        ]
+      ],
+      "quantum": 512,
+      "manifesto": "hd_historico_pascal.json",
+      "limites": {
+        "id": 6,
+        "n": 1,
+        "n0": 1,
+        "n1": 0,
+        "estatico": 29,
+        "vetor": 16,
+        "tamanho_vetor": 10,
+        "sp": 155,
+        "max_commits": 150000,
+        "max_ciclos": 480000
+      },
+      "status_modelsim": 0,
+      "motivo": "ENCERROU",
+      "processos": [
+        {
+          "inputs": 1,
+          "profundidade": 1,
+          "chamadas": 1,
+          "piso_pilha": 154,
+          "overflow_alu": 0,
+          "underflow_alu": 0,
+          "rem_executados": 0,
+          "contagem": 15,
+          "overflow_buffer": 0,
+          "saidas": [
+            1,
+            1,
+            1,
+            1,
+            2,
+            1,
+            1,
+            3,
+            3,
+            1,
+            1,
+            4,
+            6,
+            4,
+            1
+          ],
+          "dados_diretos": [
+            0,
+            26,
+            27,
+            28,
+            29
+          ],
+          "vetor": [
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25
+          ],
+          "pilha": [
+            154,
+            155
+          ]
+        }
+      ],
+      "eventos": [
+        "JAL PID 0 PC 98 ALVO 2 A0 5 A1 0 A2 0",
+        "ENCERROU PID 0 PC 102 OP 35 SP 155 RET 0"
+      ],
+      "pc_fim": 32,
+      "instrucoes_executadas": 786,
+      "ciclos": 1039,
+      "irqs": 0,
+      "cargas": 1,
+      "encerramentos": 1,
+      "confere": true
+    },
+    {
+      "caso": "pascal_dez_historico",
+      "programa": "pascal",
+      "variante": "historico",
+      "entradas": [
+        [
+          10
+        ]
+      ],
+      "esperado": [
+        [
+          1,
+          1,
+          1,
+          1,
+          2,
+          1,
+          1,
+          3,
+          3,
+          1,
+          1,
+          4,
+          6,
+          4,
+          1,
+          1,
+          5,
+          10,
+          10,
+          5,
+          1,
+          1,
+          6,
+          15,
+          20,
+          15,
+          6,
+          1,
+          1,
+          7,
+          21,
+          35,
+          35,
+          21,
+          7,
+          1,
+          1,
+          8,
+          28,
+          56,
+          70,
+          56,
+          28,
+          8,
+          1,
+          1,
+          9,
+          36,
+          84,
+          126,
+          126,
+          84,
+          36,
+          9,
+          1
+        ]
+      ],
+      "quantum": 512,
+      "manifesto": "hd_historico_pascal.json",
+      "limites": {
+        "id": 6,
+        "n": 1,
+        "n0": 1,
+        "n1": 0,
+        "estatico": 29,
+        "vetor": 16,
+        "tamanho_vetor": 10,
+        "sp": 155,
+        "max_commits": 150000,
+        "max_ciclos": 480000
+      },
+      "status_modelsim": 0,
+      "motivo": "ENCERROU",
+      "processos": [
+        {
+          "inputs": 1,
+          "profundidade": 1,
+          "chamadas": 1,
+          "piso_pilha": 154,
+          "overflow_alu": 0,
+          "underflow_alu": 0,
+          "rem_executados": 0,
+          "contagem": 55,
+          "overflow_buffer": 0,
+          "saidas": [
+            1,
+            1,
+            1,
+            1,
+            2,
+            1,
+            1,
+            3,
+            3,
+            1,
+            1,
+            4,
+            6,
+            4,
+            1,
+            1,
+            5,
+            10,
+            10,
+            5,
+            1,
+            1,
+            6,
+            15,
+            20,
+            15,
+            6,
+            1,
+            1,
+            7,
+            21,
+            35,
+            35,
+            21,
+            7,
+            1,
+            1,
+            8,
+            28,
+            56,
+            70,
+            56,
+            28,
+            8,
+            1,
+            1,
+            9,
+            36,
+            84,
+            126,
+            126,
+            84,
+            36,
+            9,
+            1
+          ],
+          "dados_diretos": [
+            0,
+            26,
+            27,
+            28,
+            29
+          ],
+          "vetor": [
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25
+          ],
+          "pilha": [
+            154,
+            155
+          ]
+        }
+      ],
+      "eventos": [
+        "JAL PID 0 PC 98 ALVO 2 A0 10 A1 0 A2 0",
+        "ENCERROU PID 0 PC 102 OP 35 SP 155 RET 0"
+      ],
+      "pc_fim": 32,
+      "instrucoes_executadas": 2471,
+      "ciclos": 3244,
+      "irqs": 0,
+      "cargas": 1,
+      "encerramentos": 1,
+      "confere": true
+    },
+    {
+      "caso": "pascal_onze_historico",
+      "programa": "pascal",
+      "variante": "historico",
+      "entradas": [
+        [
+          11
+        ]
+      ],
+      "esperado": [
+        null
+      ],
+      "quantum": 512,
+      "manifesto": "hd_historico_pascal.json",
+      "limites": {
+        "id": 6,
+        "n": 1,
+        "n0": 1,
+        "n1": 0,
+        "estatico": 29,
+        "vetor": 16,
+        "tamanho_vetor": 10,
+        "sp": 155,
+        "max_commits": 150000,
+        "max_ciclos": 480000
+      },
+      "status_modelsim": 0,
+      "motivo": "FORA_VETOR",
+      "processos": [
+        {
+          "inputs": 1,
+          "profundidade": 1,
+          "chamadas": 1,
+          "piso_pilha": 154,
+          "overflow_alu": 0,
+          "underflow_alu": 0,
+          "rem_executados": 0,
+          "contagem": 55,
+          "overflow_buffer": 0,
+          "saidas": [
+            1,
+            1,
+            1,
+            1,
+            2,
+            1,
+            1,
+            3,
+            3,
+            1,
+            1,
+            4,
+            6,
+            4,
+            1,
+            1,
+            5,
+            10,
+            10,
+            5,
+            1,
+            1,
+            6,
+            15,
+            20,
+            15,
+            6,
+            1,
+            1,
+            7,
+            21,
+            35,
+            35,
+            21,
+            7,
+            1,
+            1,
+            8,
+            28,
+            56,
+            70,
+            56,
+            28,
+            8,
+            1,
+            1,
+            9,
+            36,
+            84,
+            126,
+            126,
+            84,
+            36,
+            9,
+            1
+          ],
+          "dados_diretos": [
+            0,
+            26,
+            27,
+            28,
+            29
+          ],
+          "vetor": [
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25
+          ],
+          "pilha": [
+            154,
+            155
+          ]
+        }
+      ],
+      "eventos": [
+        "JAL PID 0 PC 98 ALVO 2 A0 11 A1 0 A2 0",
+        "LIMITE VETOR PC 41 END 26 OP 20"
+      ],
+      "pc_fim": 41,
+      "instrucoes_executadas": 2472,
+      "ciclos": 3245,
+      "irqs": 0,
+      "cargas": 1,
+      "encerramentos": 0,
+      "confere": false
+    },
+    {
+      "caso": "potencia_nominal_historico",
+      "programa": "potencia",
+      "variante": "historico",
+      "entradas": [
+        [
+          2,
+          5
+        ]
+      ],
+      "esperado": [
+        [
+          32
+        ]
+      ],
+      "quantum": 512,
+      "manifesto": "hd_historico_potencia.json",
+      "limites": {
+        "id": 7,
+        "n": 1,
+        "n0": 2,
+        "n1": 0,
+        "estatico": 22,
+        "vetor": -1,
+        "tamanho_vetor": 10,
+        "sp": 155,
+        "max_commits": 150000,
+        "max_ciclos": 480000
+      },
+      "status_modelsim": 0,
+      "motivo": "ENCERROU",
+      "processos": [
+        {
+          "inputs": 2,
+          "profundidade": 1,
+          "chamadas": 1,
+          "piso_pilha": 152,
+          "overflow_alu": 0,
+          "underflow_alu": 0,
+          "rem_executados": 0,
+          "contagem": 1,
+          "overflow_buffer": 0,
+          "saidas": [
+            32
+          ],
+          "dados_diretos": [
+            0,
+            1,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22
+          ],
+          "vetor": [],
+          "pilha": [
+            152,
+            153,
+            154,
+            155
+          ]
+        }
+      ],
+      "eventos": [
+        "JAL PID 0 PC 50 ALVO 2 A0 2 A1 5 A2 0",
+        "ENCERROU PID 0 PC 65 OP 35 SP 155 RET 32"
+      ],
+      "pc_fim": 32,
+      "instrucoes_executadas": 124,
+      "ciclos": 226,
+      "irqs": 0,
+      "cargas": 1,
+      "encerramentos": 1,
+      "confere": true
+    },
+    {
+      "caso": "potencia_zero_historico",
+      "programa": "potencia",
+      "variante": "historico",
+      "entradas": [
+        [
+          2,
+          0
+        ]
+      ],
+      "esperado": [
+        [
+          1
+        ]
+      ],
+      "quantum": 512,
+      "manifesto": "hd_historico_potencia.json",
+      "limites": {
+        "id": 7,
+        "n": 1,
+        "n0": 2,
+        "n1": 0,
+        "estatico": 22,
+        "vetor": -1,
+        "tamanho_vetor": 10,
+        "sp": 155,
+        "max_commits": 150000,
+        "max_ciclos": 480000
+      },
+      "status_modelsim": 0,
+      "motivo": "ENCERROU",
+      "processos": [
+        {
+          "inputs": 2,
+          "profundidade": 1,
+          "chamadas": 1,
+          "piso_pilha": 152,
+          "overflow_alu": 0,
+          "underflow_alu": 0,
+          "rem_executados": 0,
+          "contagem": 1,
+          "overflow_buffer": 0,
+          "saidas": [
+            1
+          ],
+          "dados_diretos": [
+            0,
+            1,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22
+          ],
+          "vetor": [],
+          "pilha": [
+            152,
+            153,
+            154,
+            155
+          ]
+        }
+      ],
+      "eventos": [
+        "JAL PID 0 PC 50 ALVO 2 A0 2 A1 0 A2 0",
+        "ENCERROU PID 0 PC 65 OP 35 SP 155 RET 1"
+      ],
+      "pc_fim": 32,
+      "instrucoes_executadas": 54,
+      "ciclos": 131,
+      "irqs": 0,
+      "cargas": 1,
+      "encerramentos": 1,
+      "confere": true
+    },
+    {
+      "caso": "potencia_overflow_historico",
+      "programa": "potencia",
+      "variante": "historico",
+      "entradas": [
+        [
+          32767,
+          3
+        ]
+      ],
+      "esperado": [
+        [
+          35181150961663
+        ]
+      ],
+      "quantum": 512,
+      "manifesto": "hd_historico_potencia.json",
+      "limites": {
+        "id": 7,
+        "n": 1,
+        "n0": 2,
+        "n1": 0,
+        "estatico": 22,
+        "vetor": -1,
+        "tamanho_vetor": 10,
+        "sp": 155,
+        "max_commits": 150000,
+        "max_ciclos": 480000
+      },
+      "status_modelsim": 0,
+      "motivo": "ENCERROU",
+      "processos": [
+        {
+          "inputs": 2,
+          "profundidade": 1,
+          "chamadas": 1,
+          "piso_pilha": 152,
+          "overflow_alu": 1,
+          "underflow_alu": 0,
+          "rem_executados": 0,
+          "contagem": 1,
+          "overflow_buffer": 0,
+          "saidas": [
+            1073840127
+          ],
+          "dados_diretos": [
+            0,
+            1,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22
+          ],
+          "vetor": [],
+          "pilha": [
+            152,
+            153,
+            154,
+            155
+          ]
+        }
+      ],
+      "eventos": [
+        "JAL PID 0 PC 50 ALVO 2 A0 32767 A1 3 A2 0",
+        "ALU_OVER PC 18 OP 2 A 1073676289 B 32767 EXATO 35181150961663 MOD32 1073840127",
+        "ENCERROU PID 0 PC 65 OP 35 SP 155 RET 1073840127"
+      ],
+      "pc_fim": 32,
+      "instrucoes_executadas": 96,
+      "ciclos": 188,
+      "irqs": 0,
+      "cargas": 1,
+      "encerramentos": 1,
+      "confere": false
+    },
+    {
+      "caso": "primos_dois_historico",
+      "programa": "primos",
+      "variante": "historico",
+      "entradas": [
+        [
+          2
+        ]
+      ],
+      "esperado": [
+        [
+          1
+        ]
+      ],
+      "quantum": 512,
+      "manifesto": "hd_historico_primos.json",
+      "limites": {
+        "id": 8,
+        "n": 1,
+        "n0": 1,
+        "n1": 0,
+        "estatico": 23,
+        "vetor": -1,
+        "tamanho_vetor": 10,
+        "sp": 155,
+        "max_commits": 12000,
+        "max_ciclos": 480000
+      },
+      "status_modelsim": 0,
+      "motivo": "ENCERROU",
+      "processos": [
+        {
+          "inputs": 1,
+          "profundidade": 1,
+          "chamadas": 1,
+          "piso_pilha": 152,
+          "overflow_alu": 0,
+          "underflow_alu": 0,
+          "rem_executados": 0,
+          "contagem": 1,
+          "overflow_buffer": 0,
+          "saidas": [
+            1
+          ],
+          "dados_diretos": [
+            0,
+            19,
+            20,
+            21,
+            22,
+            23
+          ],
+          "vetor": [],
+          "pilha": [
+            152,
+            153,
+            154,
+            155
+          ]
+        }
+      ],
+      "eventos": [
+        "JAL PID 0 PC 105 ALVO 31 A0 2 A1 0 A2 0",
+        "ENCERROU PID 0 PC 132 OP 35 SP 155 RET 1"
+      ],
+      "pc_fim": 32,
+      "instrucoes_executadas": 71,
+      "ciclos": 111,
+      "irqs": 0,
+      "cargas": 1,
+      "encerramentos": 1,
+      "confere": true
+    },
+    {
+      "caso": "primos_dez_historico",
+      "programa": "primos",
+      "variante": "historico",
+      "entradas": [
+        [
+          10
+        ]
+      ],
+      "esperado": [
+        [
+          4
+        ]
+      ],
+      "quantum": 512,
+      "manifesto": "hd_historico_primos.json",
+      "limites": {
+        "id": 8,
+        "n": 1,
+        "n0": 1,
+        "n1": 0,
+        "estatico": 23,
+        "vetor": -1,
+        "tamanho_vetor": 10,
+        "sp": 155,
+        "max_commits": 12000,
+        "max_ciclos": 480000
+      },
+      "status_modelsim": 0,
+      "motivo": "ORCAMENTO_INSTRUCOES",
+      "processos": [
+        {
+          "inputs": 1,
+          "profundidade": 2,
+          "chamadas": 3,
+          "piso_pilha": 149,
+          "overflow_alu": 0,
+          "underflow_alu": 1,
+          "rem_executados": 0,
+          "contagem": 0,
+          "overflow_buffer": 0,
+          "saidas": [],
+          "dados_diretos": [
+            0,
+            1,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23
+          ],
+          "vetor": [],
+          "pilha": [
+            149,
+            150,
+            151,
+            152,
+            153,
+            154,
+            155
+          ]
+        }
+      ],
+      "eventos": [
+        "JAL PID 0 PC 105 ALVO 31 A0 2 A1 0 A2 0",
+        "JAL PID 0 PC 105 ALVO 31 A0 3 A1 0 A2 0",
+        "JAL PID 0 PC 58 ALVO 2 A0 3 A1 2 A2 0",
+        "ALU_UNDER PC 16 OP 1 A 1 B 2 MOD32 4294967295"
+      ],
+      "pc_fim": 19,
+      "instrucoes_executadas": 12000,
+      "ciclos": 16014,
+      "irqs": 0,
+      "cargas": 1,
+      "encerramentos": 0,
+      "confere": false
+    },
+    {
+      "caso": "primos_noventa_sete_historico",
+      "programa": "primos",
+      "variante": "historico",
+      "entradas": [
+        [
+          97
+        ]
+      ],
+      "esperado": [
+        [
+          25
+        ]
+      ],
+      "quantum": 512,
+      "manifesto": "hd_historico_primos.json",
+      "limites": {
+        "id": 8,
+        "n": 1,
+        "n0": 1,
+        "n1": 0,
+        "estatico": 23,
+        "vetor": -1,
+        "tamanho_vetor": 10,
+        "sp": 155,
+        "max_commits": 12000,
+        "max_ciclos": 480000
+      },
+      "status_modelsim": 0,
+      "motivo": "ORCAMENTO_INSTRUCOES",
+      "processos": [
+        {
+          "inputs": 1,
+          "profundidade": 2,
+          "chamadas": 3,
+          "piso_pilha": 149,
+          "overflow_alu": 0,
+          "underflow_alu": 1,
+          "rem_executados": 0,
+          "contagem": 0,
+          "overflow_buffer": 0,
+          "saidas": [],
+          "dados_diretos": [
+            0,
+            1,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23
+          ],
+          "vetor": [],
+          "pilha": [
+            149,
+            150,
+            151,
+            152,
+            153,
+            154,
+            155
+          ]
+        }
+      ],
+      "eventos": [
+        "JAL PID 0 PC 105 ALVO 31 A0 2 A1 0 A2 0",
+        "JAL PID 0 PC 105 ALVO 31 A0 3 A1 0 A2 0",
+        "JAL PID 0 PC 58 ALVO 2 A0 3 A1 2 A2 0",
+        "ALU_UNDER PC 16 OP 1 A 1 B 2 MOD32 4294967295"
+      ],
+      "pc_fim": 19,
+      "instrucoes_executadas": 12000,
+      "ciclos": 16014,
+      "irqs": 0,
+      "cargas": 1,
+      "encerramentos": 0,
+      "confere": false
+    },
+    {
+      "caso": "somaAte_dez_historico",
+      "programa": "somaAte",
+      "variante": "historico",
+      "entradas": [
+        [
+          10
+        ]
+      ],
+      "esperado": [
+        [
+          55
+        ]
+      ],
+      "quantum": 512,
+      "manifesto": "hd_historico_somaAte.json",
+      "limites": {
+        "id": 9,
+        "n": 1,
+        "n0": 1,
+        "n1": 0,
+        "estatico": 20,
+        "vetor": -1,
+        "tamanho_vetor": 10,
+        "sp": 155,
+        "max_commits": 150000,
+        "max_ciclos": 480000
+      },
+      "status_modelsim": 0,
+      "motivo": "ENCERROU",
+      "processos": [
+        {
+          "inputs": 1,
+          "profundidade": 1,
+          "chamadas": 1,
+          "piso_pilha": 153,
+          "overflow_alu": 0,
+          "underflow_alu": 0,
+          "rem_executados": 0,
+          "contagem": 1,
+          "overflow_buffer": 0,
+          "saidas": [
+            55
+          ],
+          "dados_diretos": [
+            0,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "vetor": [],
+          "pilha": [
+            153,
+            154,
+            155
+          ]
+        }
+      ],
+      "eventos": [
+        "JAL PID 0 PC 40 ALVO 2 A0 10 A1 0 A2 0",
+        "ENCERROU PID 0 PC 52 OP 35 SP 155 RET 55"
+      ],
+      "pc_fim": 32,
+      "instrucoes_executadas": 181,
+      "ciclos": 263,
+      "irqs": 0,
+      "cargas": 1,
+      "encerramentos": 1,
+      "confere": true
+    },
+    {
+      "caso": "somaAte_quinhentos_historico",
+      "programa": "somaAte",
+      "variante": "historico",
+      "entradas": [
+        [
+          500
+        ]
+      ],
+      "esperado": [
+        [
+          125250
+        ]
+      ],
+      "quantum": 512,
+      "manifesto": "hd_historico_somaAte.json",
+      "limites": {
+        "id": 9,
+        "n": 1,
+        "n0": 1,
+        "n1": 0,
+        "estatico": 20,
+        "vetor": -1,
+        "tamanho_vetor": 10,
+        "sp": 155,
+        "max_commits": 150000,
+        "max_ciclos": 480000
+      },
+      "status_modelsim": 0,
+      "motivo": "ENCERROU",
+      "processos": [
+        {
+          "inputs": 1,
+          "profundidade": 1,
+          "chamadas": 1,
+          "piso_pilha": 153,
+          "overflow_alu": 0,
+          "underflow_alu": 0,
+          "rem_executados": 0,
+          "contagem": 1,
+          "overflow_buffer": 0,
+          "saidas": [
+            125250
+          ],
+          "dados_diretos": [
+            0,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "vetor": [],
+          "pilha": [
+            153,
+            154,
+            155
+          ]
+        }
+      ],
+      "eventos": [
+        "JAL PID 0 PC 40 ALVO 2 A0 500 A1 0 A2 0",
+        "ENCERROU PID 0 PC 52 OP 35 SP 155 RET 125250"
+      ],
+      "pc_fim": 32,
+      "instrucoes_executadas": 7041,
+      "ciclos": 9573,
+      "irqs": 0,
+      "cargas": 1,
+      "encerramentos": 1,
+      "confere": true
+    },
+    {
+      "caso": "sort_misto_historico",
+      "programa": "sort",
+      "variante": "historico",
+      "entradas": [
+        [
+          9,
+          3,
+          7,
+          1,
+          8,
+          2,
+          6,
+          5,
+          4,
+          0
+        ]
+      ],
+      "esperado": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ]
+      ],
+      "quantum": 512,
+      "manifesto": "hd_historico_sort.json",
+      "limites": {
+        "id": 10,
+        "n": 1,
+        "n0": 10,
+        "n1": 0,
+        "estatico": 38,
+        "vetor": 16,
+        "tamanho_vetor": 10,
+        "sp": 155,
+        "max_commits": 150000,
+        "max_ciclos": 480000
+      },
+      "status_modelsim": 0,
+      "motivo": "ENCERROU",
+      "processos": [
+        {
+          "inputs": 10,
+          "profundidade": 2,
+          "chamadas": 10,
+          "piso_pilha": 147,
+          "overflow_alu": 0,
+          "underflow_alu": 0,
+          "rem_executados": 0,
+          "contagem": 10,
+          "overflow_buffer": 0,
+          "saidas": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "dados_diretos": [
+            0,
+            1,
+            2,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38
+          ],
+          "vetor": [
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25
+          ],
+          "pilha": [
+            147,
+            148,
+            149,
+            150,
+            151,
+            152,
+            153,
+            154,
+            155
+          ]
+        }
+      ],
+      "eventos": [
+        "JAL PID 0 PC 171 ALVO 52 A0 16 A1 0 A2 10",
+        "JAL PID 0 PC 93 ALVO 2 A0 16 A1 0 A2 10",
+        "JAL PID 0 PC 93 ALVO 2 A0 16 A1 1 A2 10",
+        "JAL PID 0 PC 93 ALVO 2 A0 16 A1 2 A2 10",
+        "ENCERROU PID 0 PC 193 OP 35 SP 155 RET 8"
+      ],
+      "pc_fim": 32,
+      "instrucoes_executadas": 2126,
+      "ciclos": 3203,
+      "irqs": 0,
+      "cargas": 1,
+      "encerramentos": 1,
+      "confere": true
+    },
+    {
+      "caso": "sort_duplicatas_historico",
+      "programa": "sort",
+      "variante": "historico",
+      "entradas": [
+        [
+          7,
+          2,
+          7,
+          4,
+          2,
+          8,
+          4,
+          0,
+          8,
+          2
+        ]
+      ],
+      "esperado": [
+        [
+          0,
+          2,
+          2,
+          2,
+          4,
+          4,
+          7,
+          7,
+          8,
+          8
+        ]
+      ],
+      "quantum": 512,
+      "manifesto": "hd_historico_sort.json",
+      "limites": {
+        "id": 10,
+        "n": 1,
+        "n0": 10,
+        "n1": 0,
+        "estatico": 38,
+        "vetor": 16,
+        "tamanho_vetor": 10,
+        "sp": 155,
+        "max_commits": 150000,
+        "max_ciclos": 480000
+      },
+      "status_modelsim": 0,
+      "motivo": "ENCERROU",
+      "processos": [
+        {
+          "inputs": 10,
+          "profundidade": 2,
+          "chamadas": 10,
+          "piso_pilha": 147,
+          "overflow_alu": 0,
+          "underflow_alu": 0,
+          "rem_executados": 0,
+          "contagem": 10,
+          "overflow_buffer": 0,
+          "saidas": [
+            0,
+            2,
+            2,
+            2,
+            4,
+            4,
+            7,
+            7,
+            8,
+            8
+          ],
+          "dados_diretos": [
+            0,
+            1,
+            2,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38
+          ],
+          "vetor": [
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25
+          ],
+          "pilha": [
+            147,
+            148,
+            149,
+            150,
+            151,
+            152,
+            153,
+            154,
+            155
+          ]
+        }
+      ],
+      "eventos": [
+        "JAL PID 0 PC 171 ALVO 52 A0 16 A1 0 A2 10",
+        "JAL PID 0 PC 93 ALVO 2 A0 16 A1 0 A2 10",
+        "JAL PID 0 PC 93 ALVO 2 A0 16 A1 1 A2 10",
+        "JAL PID 0 PC 93 ALVO 2 A0 16 A1 2 A2 10",
+        "ENCERROU PID 0 PC 193 OP 35 SP 155 RET 8"
+      ],
+      "pc_fim": 32,
+      "instrucoes_executadas": 2094,
+      "ciclos": 3155,
+      "irqs": 0,
+      "cargas": 1,
+      "encerramentos": 1,
+      "confere": true
+    },
+    {
+      "caso": "busca_primeiro_novo",
+      "programa": "busca",
+      "variante": "novo",
+      "entradas": [
+        [
+          9,
+          3,
+          7,
+          1,
+          8,
+          2,
+          6,
+          5,
+          4,
+          0,
+          9
+        ]
+      ],
+      "esperado": [
+        [
+          0
+        ]
+      ],
+      "quantum": 512,
+      "manifesto": "hd_novo_busca.json",
+      "limites": {
+        "id": 1,
+        "n": 1,
+        "n0": 11,
+        "n1": 0,
+        "estatico": 32,
+        "vetor": 16,
+        "tamanho_vetor": 10,
+        "sp": 155,
+        "max_commits": 150000,
+        "max_ciclos": 480000
+      },
+      "status_modelsim": 0,
+      "motivo": "ENCERROU",
+      "processos": [
+        {
+          "inputs": 11,
+          "profundidade": 1,
+          "chamadas": 1,
+          "piso_pilha": 152,
+          "overflow_alu": 0,
+          "underflow_alu": 0,
+          "rem_executados": 0,
+          "contagem": 1,
+          "overflow_buffer": 0,
+          "saidas": [
+            0
+          ],
+          "dados_diretos": [
+            0,
+            1,
+            2,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32
+          ],
+          "vetor": [
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25
+          ],
+          "pilha": [
+            152,
+            153,
+            154,
+            155
+          ]
+        }
+      ],
+      "eventos": [
+        "JAL PID 0 PC 73 ALVO 2 A0 16 A1 10 A2 9",
+        "ENCERROU PID 0 PC 88 OP 35 SP 155 RET 0"
+      ],
+      "pc_fim": 32,
+      "instrucoes_executadas": 215,
+      "ciclos": 545,
+      "irqs": 0,
+      "cargas": 1,
+      "encerramentos": 1,
+      "confere": true
+    },
+    {
+      "caso": "busca_outro_novo",
+      "programa": "busca",
+      "variante": "novo",
+      "entradas": [
+        [
+          9,
+          3,
+          7,
+          1,
+          8,
+          2,
+          6,
+          5,
+          4,
+          0,
+          8
+        ]
+      ],
+      "esperado": [
+        [
+          4
+        ]
+      ],
+      "quantum": 512,
+      "manifesto": "hd_novo_busca.json",
+      "limites": {
+        "id": 1,
+        "n": 1,
+        "n0": 11,
+        "n1": 0,
+        "estatico": 32,
+        "vetor": 16,
+        "tamanho_vetor": 10,
+        "sp": 155,
+        "max_commits": 150000,
+        "max_ciclos": 480000
+      },
+      "status_modelsim": 0,
+      "motivo": "ENCERROU",
+      "processos": [
+        {
+          "inputs": 11,
+          "profundidade": 1,
+          "chamadas": 1,
+          "piso_pilha": 152,
+          "overflow_alu": 0,
+          "underflow_alu": 0,
+          "rem_executados": 0,
+          "contagem": 1,
+          "overflow_buffer": 0,
+          "saidas": [
+            4
+          ],
+          "dados_diretos": [
+            0,
+            1,
+            2,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32
+          ],
+          "vetor": [
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25
+          ],
+          "pilha": [
+            152,
+            153,
+            154,
+            155
+          ]
+        }
+      ],
+      "eventos": [
+        "JAL PID 0 PC 73 ALVO 2 A0 16 A1 10 A2 8",
+        "ENCERROU PID 0 PC 88 OP 35 SP 155 RET 4"
+      ],
+      "pc_fim": 32,
+      "instrucoes_executadas": 279,
+      "ciclos": 637,
+      "irqs": 0,
+      "cargas": 1,
+      "encerramentos": 1,
+      "confere": true
+    },
+    {
+      "caso": "busca_ausente_novo",
+      "programa": "busca",
+      "variante": "novo",
+      "entradas": [
+        [
+          9,
+          3,
+          7,
+          1,
+          8,
+          2,
+          6,
+          5,
+          4,
+          0,
+          11
+        ]
+      ],
+      "esperado": [
+        [
+          11
+        ]
+      ],
+      "quantum": 512,
+      "manifesto": "hd_novo_busca.json",
+      "limites": {
+        "id": 1,
+        "n": 1,
+        "n0": 11,
+        "n1": 0,
+        "estatico": 32,
+        "vetor": 16,
+        "tamanho_vetor": 10,
+        "sp": 155,
+        "max_commits": 150000,
+        "max_ciclos": 480000
+      },
+      "status_modelsim": 0,
+      "motivo": "ENCERROU",
+      "processos": [
+        {
+          "inputs": 11,
+          "profundidade": 1,
+          "chamadas": 1,
+          "piso_pilha": 152,
+          "overflow_alu": 0,
+          "underflow_alu": 0,
+          "rem_executados": 0,
+          "contagem": 1,
+          "overflow_buffer": 0,
+          "saidas": [
+            11
+          ],
+          "dados_diretos": [
+            0,
+            1,
+            2,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32
+          ],
+          "vetor": [
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25
+          ],
+          "pilha": [
+            152,
+            153,
+            154,
+            155
+          ]
+        }
+      ],
+      "eventos": [
+        "JAL PID 0 PC 73 ALVO 2 A0 16 A1 10 A2 11",
+        "ENCERROU PID 0 PC 88 OP 35 SP 155 RET 11"
+      ],
+      "pc_fim": 32,
+      "instrucoes_executadas": 369,
+      "ciclos": 764,
+      "irqs": 0,
+      "cargas": 1,
+      "encerramentos": 1,
+      "confere": true
+    },
+    {
+      "caso": "fat_zero_novo",
+      "programa": "fat",
+      "variante": "novo",
+      "entradas": [
+        [
+          0
+        ]
+      ],
+      "esperado": [
+        [
+          1
+        ]
+      ],
+      "quantum": 512,
+      "manifesto": "hd_novo_fat.json",
+      "limites": {
+        "id": 2,
+        "n": 1,
+        "n0": 1,
+        "n1": 0,
+        "estatico": 18,
+        "vetor": -1,
+        "tamanho_vetor": 10,
+        "sp": 155,
+        "max_commits": 150000,
+        "max_ciclos": 480000
+      },
+      "status_modelsim": 0,
+      "motivo": "COLISAO_PILHA",
+      "processos": [
+        {
+          "inputs": 1,
+          "profundidade": 68,
+          "chamadas": 68,
+          "piso_pilha": 19,
+          "overflow_alu": 0,
+          "underflow_alu": 1,
+          "rem_executados": 0,
+          "contagem": 0,
+          "overflow_buffer": 0,
+          "saidas": [],
+          "dados_diretos": [
+            0,
+            16,
+            17,
+            18
+          ],
+          "vetor": [],
+          "pilha": [
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            40,
+            41,
+            42,
+            43,
+            44,
+            45,
+            46,
+            47,
+            48,
+            49,
+            50,
+            51,
+            52,
+            53,
+            54,
+            55,
+            56,
+            57,
+            58,
+            59,
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69,
+            70,
+            71,
+            72,
+            73,
+            74,
+            75,
+            76,
+            77,
+            78,
+            79,
+            80,
+            81,
+            82,
+            83,
+            84,
+            85,
+            86,
+            87,
+            88,
+            89,
+            90,
+            91,
+            92,
+            93,
+            94,
+            95,
+            96,
+            97,
+            98,
+            99,
+            100,
+            101,
+            102,
+            103,
+            104,
+            105,
+            106,
+            107,
+            108,
+            109,
+            110,
+            111,
+            112,
+            113,
+            114,
+            115,
+            116,
+            117,
+            118,
+            119,
+            120,
+            121,
+            122,
+            123,
+            124,
+            125,
+            126,
+            127,
+            128,
+            129,
+            130,
+            131,
+            132,
+            133,
+            134,
+            135,
+            136,
+            137,
+            138,
+            139,
+            140,
+            141,
+            142,
+            143,
+            144,
+            145,
+            146,
+            147,
+            148,
+            149,
+            150,
+            151,
+            152,
+            153,
+            154,
+            155
+          ]
+        }
+      ],
+      "eventos": [
+        "JAL PID 0 PC 45 ALVO 2 A0 0 A1 0 A2 0",
+        "ALU_UNDER PC 16 OP 1 A 0 B 1 MOD32 4294967295",
+        "JAL PID 0 PC 22 ALVO 2 A0 4294967295 A1 0 A2 0",
+        "JAL PID 0 PC 22 ALVO 2 A0 4294967294 A1 0 A2 0",
+        "JAL PID 0 PC 22 ALVO 2 A0 4294967293 A1 0 A2 0",
+        "LIMITE PILHA PC 20 END 18 OP 21"
+      ],
+      "pc_fim": 20,
+      "instrucoes_executadas": 1167,
+      "ciclos": 1460,
+      "irqs": 0,
+      "cargas": 1,
+      "encerramentos": 0,
+      "confere": false
+    },
+    {
+      "caso": "fat_um_novo",
+      "programa": "fat",
+      "variante": "novo",
+      "entradas": [
+        [
+          1
+        ]
+      ],
+      "esperado": [
+        [
+          1
+        ]
+      ],
+      "quantum": 512,
+      "manifesto": "hd_novo_fat.json",
+      "limites": {
+        "id": 2,
+        "n": 1,
+        "n0": 1,
+        "n1": 0,
+        "estatico": 18,
+        "vetor": -1,
+        "tamanho_vetor": 10,
+        "sp": 155,
+        "max_commits": 150000,
+        "max_ciclos": 480000
+      },
+      "status_modelsim": 0,
+      "motivo": "ENCERROU",
+      "processos": [
+        {
+          "inputs": 1,
+          "profundidade": 1,
+          "chamadas": 1,
+          "piso_pilha": 153,
+          "overflow_alu": 0,
+          "underflow_alu": 0,
+          "rem_executados": 0,
+          "contagem": 1,
+          "overflow_buffer": 0,
+          "saidas": [
+            1
+          ],
+          "dados_diretos": [
+            0,
+            16,
+            17,
+            18
+          ],
+          "vetor": [],
+          "pilha": [
+            153,
+            154,
+            155
+          ]
+        }
+      ],
+      "eventos": [
+        "JAL PID 0 PC 45 ALVO 2 A0 1 A1 0 A2 0",
+        "ENCERROU PID 0 PC 57 OP 35 SP 155 RET 1"
+      ],
+      "pc_fim": 32,
+      "instrucoes_executadas": 36,
+      "ciclos": 66,
+      "irqs": 0,
+      "cargas": 1,
+      "encerramentos": 1,
+      "confere": true
+    },
+    {
+      "caso": "fat_cinco_novo",
+      "programa": "fat",
+      "variante": "novo",
+      "entradas": [
+        [
+          5
+        ]
+      ],
+      "esperado": [
+        [
+          120
+        ]
+      ],
+      "quantum": 512,
+      "manifesto": "hd_novo_fat.json",
+      "limites": {
+        "id": 2,
+        "n": 1,
+        "n0": 1,
+        "n1": 0,
+        "estatico": 18,
+        "vetor": -1,
+        "tamanho_vetor": 10,
+        "sp": 155,
+        "max_commits": 150000,
+        "max_ciclos": 480000
+      },
+      "status_modelsim": 0,
+      "motivo": "ENCERROU",
+      "processos": [
+        {
+          "inputs": 1,
+          "profundidade": 5,
+          "chamadas": 5,
+          "piso_pilha": 145,
+          "overflow_alu": 0,
+          "underflow_alu": 0,
+          "rem_executados": 0,
+          "contagem": 1,
+          "overflow_buffer": 0,
+          "saidas": [
+            120
+          ],
+          "dados_diretos": [
+            0,
+            16,
+            17,
+            18
+          ],
+          "vetor": [],
+          "pilha": [
+            145,
+            146,
+            147,
+            148,
+            149,
+            150,
+            151,
+            152,
+            153,
+            154,
+            155
+          ]
+        }
+      ],
+      "eventos": [
+        "JAL PID 0 PC 45 ALVO 2 A0 5 A1 0 A2 0",
+        "JAL PID 0 PC 22 ALVO 2 A0 4 A1 0 A2 0",
+        "JAL PID 0 PC 22 ALVO 2 A0 3 A1 0 A2 0",
+        "JAL PID 0 PC 22 ALVO 2 A0 2 A1 0 A2 0",
+        "ENCERROU PID 0 PC 57 OP 35 SP 155 RET 120"
+      ],
+      "pc_fim": 32,
+      "instrucoes_executadas": 148,
+      "ciclos": 206,
+      "irqs": 0,
+      "cargas": 1,
+      "encerramentos": 1,
+      "confere": true
+    },
+    {
+      "caso": "fat_doze_novo",
+      "programa": "fat",
+      "variante": "novo",
+      "entradas": [
+        [
+          12
+        ]
+      ],
+      "esperado": [
+        [
+          479001600
+        ]
+      ],
+      "quantum": 512,
+      "manifesto": "hd_novo_fat.json",
+      "limites": {
+        "id": 2,
+        "n": 1,
+        "n0": 1,
+        "n1": 0,
+        "estatico": 18,
+        "vetor": -1,
+        "tamanho_vetor": 10,
+        "sp": 155,
+        "max_commits": 150000,
+        "max_ciclos": 480000
+      },
+      "status_modelsim": 0,
+      "motivo": "ENCERROU",
+      "processos": [
+        {
+          "inputs": 1,
+          "profundidade": 12,
+          "chamadas": 12,
+          "piso_pilha": 131,
+          "overflow_alu": 0,
+          "underflow_alu": 0,
+          "rem_executados": 0,
+          "contagem": 1,
+          "overflow_buffer": 0,
+          "saidas": [
+            479001600
+          ],
+          "dados_diretos": [
+            0,
+            16,
+            17,
+            18
+          ],
+          "vetor": [],
+          "pilha": [
+            131,
+            132,
+            133,
+            134,
+            135,
+            136,
+            137,
+            138,
+            139,
+            140,
+            141,
+            142,
+            143,
+            144,
+            145,
+            146,
+            147,
+            148,
+            149,
+            150,
+            151,
+            152,
+            153,
+            154,
+            155
+          ]
+        }
+      ],
+      "eventos": [
+        "JAL PID 0 PC 45 ALVO 2 A0 12 A1 0 A2 0",
+        "JAL PID 0 PC 22 ALVO 2 A0 11 A1 0 A2 0",
+        "JAL PID 0 PC 22 ALVO 2 A0 10 A1 0 A2 0",
+        "JAL PID 0 PC 22 ALVO 2 A0 9 A1 0 A2 0",
+        "ENCERROU PID 0 PC 57 OP 35 SP 155 RET 479001600"
+      ],
+      "pc_fim": 32,
+      "instrucoes_executadas": 344,
+      "ciclos": 451,
+      "irqs": 0,
+      "cargas": 1,
+      "encerramentos": 1,
+      "confere": true
+    },
+    {
+      "caso": "fat_treze_novo",
+      "programa": "fat",
+      "variante": "novo",
+      "entradas": [
+        [
+          13
+        ]
+      ],
+      "esperado": [
+        [
+          6227020800
+        ]
+      ],
+      "quantum": 512,
+      "manifesto": "hd_novo_fat.json",
+      "limites": {
+        "id": 2,
+        "n": 1,
+        "n0": 1,
+        "n1": 0,
+        "estatico": 18,
+        "vetor": -1,
+        "tamanho_vetor": 10,
+        "sp": 155,
+        "max_commits": 150000,
+        "max_ciclos": 480000
+      },
+      "status_modelsim": 0,
+      "motivo": "ENCERROU",
+      "processos": [
+        {
+          "inputs": 1,
+          "profundidade": 13,
+          "chamadas": 13,
+          "piso_pilha": 129,
+          "overflow_alu": 1,
+          "underflow_alu": 0,
+          "rem_executados": 0,
+          "contagem": 1,
+          "overflow_buffer": 0,
+          "saidas": [
+            1932053504
+          ],
+          "dados_diretos": [
+            0,
+            16,
+            17,
+            18
+          ],
+          "vetor": [],
+          "pilha": [
+            129,
+            130,
+            131,
+            132,
+            133,
+            134,
+            135,
+            136,
+            137,
+            138,
+            139,
+            140,
+            141,
+            142,
+            143,
+            144,
+            145,
+            146,
+            147,
+            148,
+            149,
+            150,
+            151,
+            152,
+            153,
+            154,
+            155
+          ]
+        }
+      ],
+      "eventos": [
+        "JAL PID 0 PC 45 ALVO 2 A0 13 A1 0 A2 0",
+        "JAL PID 0 PC 22 ALVO 2 A0 12 A1 0 A2 0",
+        "JAL PID 0 PC 22 ALVO 2 A0 11 A1 0 A2 0",
+        "JAL PID 0 PC 22 ALVO 2 A0 10 A1 0 A2 0",
+        "ALU_OVER PC 29 OP 2 A 13 B 479001600 EXATO 6227020800 MOD32 1932053504",
+        "ENCERROU PID 0 PC 57 OP 35 SP 155 RET 1932053504"
+      ],
+      "pc_fim": 32,
+      "instrucoes_executadas": 372,
+      "ciclos": 486,
+      "irqs": 0,
+      "cargas": 1,
+      "encerramentos": 1,
+      "confere": false
+    },
+    {
+      "caso": "fib_zero_novo",
+      "programa": "fib",
+      "variante": "novo",
+      "entradas": [
+        [
+          0
+        ]
+      ],
+      "esperado": [
+        [
+          0
+        ]
+      ],
+      "quantum": 512,
+      "manifesto": "hd_novo_fib.json",
+      "limites": {
+        "id": 3,
+        "n": 1,
+        "n0": 1,
+        "n1": 0,
+        "estatico": 20,
+        "vetor": -1,
+        "tamanho_vetor": 10,
+        "sp": 155,
+        "max_commits": 150000,
+        "max_ciclos": 480000
+      },
+      "status_modelsim": 0,
+      "motivo": "ENCERROU",
+      "processos": [
+        {
+          "inputs": 1,
+          "profundidade": 1,
+          "chamadas": 1,
+          "piso_pilha": 153,
+          "overflow_alu": 0,
+          "underflow_alu": 0,
+          "rem_executados": 0,
+          "contagem": 1,
+          "overflow_buffer": 0,
+          "saidas": [
+            0
+          ],
+          "dados_diretos": [
+            0,
+            16,
+            19,
+            20
+          ],
+          "vetor": [],
+          "pilha": [
+            153,
+            154,
+            155
+          ]
+        }
+      ],
+      "eventos": [
+        "JAL PID 0 PC 85 ALVO 2 A0 0 A1 0 A2 0",
+        "ENCERROU PID 0 PC 97 OP 35 SP 155 RET 0"
+      ],
+      "pc_fim": 32,
+      "instrucoes_executadas": 36,
+      "ciclos": 67,
+      "irqs": 0,
+      "cargas": 1,
+      "encerramentos": 1,
+      "confere": true
+    },
+    {
+      "caso": "fib_um_novo",
+      "programa": "fib",
+      "variante": "novo",
+      "entradas": [
+        [
+          1
+        ]
+      ],
+      "esperado": [
+        [
+          1
+        ]
+      ],
+      "quantum": 512,
+      "manifesto": "hd_novo_fib.json",
+      "limites": {
+        "id": 3,
+        "n": 1,
+        "n0": 1,
+        "n1": 0,
+        "estatico": 20,
+        "vetor": -1,
+        "tamanho_vetor": 10,
+        "sp": 155,
+        "max_commits": 150000,
+        "max_ciclos": 480000
+      },
+      "status_modelsim": 0,
+      "motivo": "ENCERROU",
+      "processos": [
+        {
+          "inputs": 1,
+          "profundidade": 1,
+          "chamadas": 1,
+          "piso_pilha": 153,
+          "overflow_alu": 0,
+          "underflow_alu": 0,
+          "rem_executados": 0,
+          "contagem": 1,
+          "overflow_buffer": 0,
+          "saidas": [
+            1
+          ],
+          "dados_diretos": [
+            0,
+            16,
+            19,
+            20
+          ],
+          "vetor": [],
+          "pilha": [
+            153,
+            154,
+            155
+          ]
+        }
+      ],
+      "eventos": [
+        "JAL PID 0 PC 85 ALVO 2 A0 1 A1 0 A2 0",
+        "ENCERROU PID 0 PC 97 OP 35 SP 155 RET 1"
+      ],
+      "pc_fim": 32,
+      "instrucoes_executadas": 36,
+      "ciclos": 67,
+      "irqs": 0,
+      "cargas": 1,
+      "encerramentos": 1,
+      "confere": true
+    },
+    {
+      "caso": "fib_seis_novo",
+      "programa": "fib",
+      "variante": "novo",
+      "entradas": [
+        [
+          6
+        ]
+      ],
+      "esperado": [
+        [
+          8
+        ]
+      ],
+      "quantum": 512,
+      "manifesto": "hd_novo_fib.json",
+      "limites": {
+        "id": 3,
+        "n": 1,
+        "n0": 1,
+        "n1": 0,
+        "estatico": 20,
+        "vetor": -1,
+        "tamanho_vetor": 10,
+        "sp": 155,
+        "max_commits": 150000,
+        "max_ciclos": 480000
+      },
+      "status_modelsim": 0,
+      "motivo": "ENCERROU",
+      "processos": [
+        {
+          "inputs": 1,
+          "profundidade": 6,
+          "chamadas": 25,
+          "piso_pilha": 133,
+          "overflow_alu": 0,
+          "underflow_alu": 0,
+          "rem_executados": 0,
+          "contagem": 1,
+          "overflow_buffer": 0,
+          "saidas": [
+            8
+          ],
+          "dados_diretos": [
+            0,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "vetor": [],
+          "pilha": [
+            133,
+            134,
+            135,
+            136,
+            137,
+            138,
+            139,
+            140,
+            141,
+            142,
+            143,
+            144,
+            145,
+            146,
+            147,
+            148,
+            149,
+            150,
+            151,
+            152,
+            153,
+            154,
+            155
+          ]
+        }
+      ],
+      "eventos": [
+        "JAL PID 0 PC 85 ALVO 2 A0 6 A1 0 A2 0",
+        "JAL PID 0 PC 27 ALVO 2 A0 5 A1 0 A2 0",
+        "JAL PID 0 PC 27 ALVO 2 A0 4 A1 0 A2 0",
+        "JAL PID 0 PC 27 ALVO 2 A0 3 A1 0 A2 0",
+        "ENCERROU PID 0 PC 97 OP 35 SP 155 RET 8"
+      ],
+      "pc_fim": 32,
+      "instrucoes_executadas": 984,
+      "ciclos": 1291,
+      "irqs": 0,
+      "cargas": 1,
+      "encerramentos": 1,
+      "confere": true
+    },
+    {
+      "caso": "fib_dez_novo",
+      "programa": "fib",
+      "variante": "novo",
+      "entradas": [
+        [
+          10
+        ]
+      ],
+      "esperado": [
+        [
+          55
+        ]
+      ],
+      "quantum": 512,
+      "manifesto": "hd_novo_fib.json",
+      "limites": {
+        "id": 3,
+        "n": 1,
+        "n0": 1,
+        "n1": 0,
+        "estatico": 20,
+        "vetor": -1,
+        "tamanho_vetor": 10,
+        "sp": 155,
+        "max_commits": 150000,
+        "max_ciclos": 480000
+      },
+      "status_modelsim": 0,
+      "motivo": "ENCERROU",
+      "processos": [
+        {
+          "inputs": 1,
+          "profundidade": 10,
+          "chamadas": 177,
+          "piso_pilha": 117,
+          "overflow_alu": 0,
+          "underflow_alu": 0,
+          "rem_executados": 0,
+          "contagem": 1,
+          "overflow_buffer": 0,
+          "saidas": [
+            55
+          ],
+          "dados_diretos": [
+            0,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "vetor": [],
+          "pilha": [
+            117,
+            118,
+            119,
+            120,
+            121,
+            122,
+            123,
+            124,
+            125,
+            126,
+            127,
+            128,
+            129,
+            130,
+            131,
+            132,
+            133,
+            134,
+            135,
+            136,
+            137,
+            138,
+            139,
+            140,
+            141,
+            142,
+            143,
+            144,
+            145,
+            146,
+            147,
+            148,
+            149,
+            150,
+            151,
+            152,
+            153,
+            154,
+            155
+          ]
+        }
+      ],
+      "eventos": [
+        "JAL PID 0 PC 85 ALVO 2 A0 10 A1 0 A2 0",
+        "JAL PID 0 PC 27 ALVO 2 A0 9 A1 0 A2 0",
+        "JAL PID 0 PC 27 ALVO 2 A0 8 A1 0 A2 0",
+        "JAL PID 0 PC 27 ALVO 2 A0 7 A1 0 A2 0",
+        "ENCERROU PID 0 PC 97 OP 35 SP 155 RET 55"
+      ],
+      "pc_fim": 32,
+      "instrucoes_executadas": 6988,
+      "ciclos": 9043,
+      "irqs": 0,
+      "cargas": 1,
+      "encerramentos": 1,
+      "confere": true
+    },
+    {
+      "caso": "gcd_nominal_novo",
+      "programa": "gcd",
+      "variante": "novo",
+      "entradas": [
+        [
+          48,
+          18
+        ]
+      ],
+      "esperado": [
+        [
+          6
+        ]
+      ],
+      "quantum": 512,
+      "manifesto": "hd_novo_gcd.json",
+      "limites": {
+        "id": 4,
+        "n": 1,
+        "n0": 2,
+        "n1": 0,
+        "estatico": 19,
+        "vetor": -1,
+        "tamanho_vetor": 10,
+        "sp": 155,
+        "max_commits": 150000,
+        "max_ciclos": 480000
+      },
+      "status_modelsim": 0,
+      "motivo": "ENCERROU",
+      "processos": [
+        {
+          "inputs": 2,
+          "profundidade": 4,
+          "chamadas": 4,
+          "piso_pilha": 144,
+          "overflow_alu": 0,
+          "underflow_alu": 0,
+          "rem_executados": 0,
+          "contagem": 1,
+          "overflow_buffer": 0,
+          "saidas": [
+            6
+          ],
+          "dados_diretos": [
+            0,
+            1,
+            16,
+            17,
+            18,
+            19
+          ],
+          "vetor": [],
+          "pilha": [
+            144,
+            145,
+            146,
+            147,
+            148,
+            149,
+            150,
+            151,
+            152,
+            153,
+            154,
+            155
+          ]
+        }
+      ],
+      "eventos": [
+        "JAL PID 0 PC 63 ALVO 2 A0 48 A1 18 A2 0",
+        "JAL PID 0 PC 35 ALVO 2 A0 18 A1 12 A2 0",
+        "JAL PID 0 PC 35 ALVO 2 A0 12 A1 6 A2 0",
+        "JAL PID 0 PC 35 ALVO 2 A0 6 A1 0 A2 0",
+        "ENCERROU PID 0 PC 73 OP 35 SP 155 RET 6"
+      ],
+      "pc_fim": 32,
+      "instrucoes_executadas": 164,
+      "ciclos": 276,
+      "irqs": 0,
+      "cargas": 1,
+      "encerramentos": 1,
+      "confere": true
+    },
+    {
+      "caso": "gcd_zero_novo",
+      "programa": "gcd",
+      "variante": "novo",
+      "entradas": [
+        [
+          17,
+          0
+        ]
+      ],
+      "esperado": [
+        [
+          17
+        ]
+      ],
+      "quantum": 512,
+      "manifesto": "hd_novo_gcd.json",
+      "limites": {
+        "id": 4,
+        "n": 1,
+        "n0": 2,
+        "n1": 0,
+        "estatico": 19,
+        "vetor": -1,
+        "tamanho_vetor": 10,
+        "sp": 155,
+        "max_commits": 150000,
+        "max_ciclos": 480000
+      },
+      "status_modelsim": 0,
+      "motivo": "ENCERROU",
+      "processos": [
+        {
+          "inputs": 2,
+          "profundidade": 1,
+          "chamadas": 1,
+          "piso_pilha": 153,
+          "overflow_alu": 0,
+          "underflow_alu": 0,
+          "rem_executados": 0,
+          "contagem": 1,
+          "overflow_buffer": 0,
+          "saidas": [
+            17
+          ],
+          "dados_diretos": [
+            0,
+            1,
+            16,
+            17,
+            18,
+            19
+          ],
+          "vetor": [],
+          "pilha": [
+            153,
+            154,
+            155
+          ]
+        }
+      ],
+      "eventos": [
+        "JAL PID 0 PC 63 ALVO 2 A0 17 A1 0 A2 0",
+        "ENCERROU PID 0 PC 73 OP 35 SP 155 RET 17"
+      ],
+      "pc_fim": 32,
+      "instrucoes_executadas": 41,
+      "ciclos": 114,
+      "irqs": 0,
+      "cargas": 1,
+      "encerramentos": 1,
+      "confere": true
+    },
+    {
+      "caso": "gcd_fibonacci_novo",
+      "programa": "gcd",
+      "variante": "novo",
+      "entradas": [
+        [
+          17711,
+          28657
+        ]
+      ],
+      "esperado": [
+        [
+          1
+        ]
+      ],
+      "quantum": 512,
+      "manifesto": "hd_novo_gcd.json",
+      "limites": {
+        "id": 4,
+        "n": 1,
+        "n0": 2,
+        "n1": 0,
+        "estatico": 19,
+        "vetor": -1,
+        "tamanho_vetor": 10,
+        "sp": 155,
+        "max_commits": 150000,
+        "max_ciclos": 480000
+      },
+      "status_modelsim": 0,
+      "motivo": "ENCERROU",
+      "processos": [
+        {
+          "inputs": 2,
+          "profundidade": 23,
+          "chamadas": 23,
+          "piso_pilha": 87,
+          "overflow_alu": 0,
+          "underflow_alu": 0,
+          "rem_executados": 0,
+          "contagem": 1,
+          "overflow_buffer": 0,
+          "saidas": [
+            1
+          ],
+          "dados_diretos": [
+            0,
+            1,
+            16,
+            17,
+            18,
+            19
+          ],
+          "vetor": [],
+          "pilha": [
+            87,
+            88,
+            89,
+            90,
+            91,
+            92,
+            93,
+            94,
+            95,
+            96,
+            97,
+            98,
+            99,
+            100,
+            101,
+            102,
+            103,
+            104,
+            105,
+            106,
+            107,
+            108,
+            109,
+            110,
+            111,
+            112,
+            113,
+            114,
+            115,
+            116,
+            117,
+            118,
+            119,
+            120,
+            121,
+            122,
+            123,
+            124,
+            125,
+            126,
+            127,
+            128,
+            129,
+            130,
+            131,
+            132,
+            133,
+            134,
+            135,
+            136,
+            137,
+            138,
+            139,
+            140,
+            141,
+            142,
+            143,
+            144,
+            145,
+            146,
+            147,
+            148,
+            149,
+            150,
+            151,
+            152,
+            153,
+            154,
+            155
+          ]
+        }
+      ],
+      "eventos": [
+        "JAL PID 0 PC 63 ALVO 2 A0 17711 A1 28657 A2 0",
+        "JAL PID 0 PC 35 ALVO 2 A0 28657 A1 17711 A2 0",
+        "JAL PID 0 PC 35 ALVO 2 A0 17711 A1 10946 A2 0",
+        "JAL PID 0 PC 35 ALVO 2 A0 10946 A1 6765 A2 0",
+        "ENCERROU PID 0 PC 73 OP 35 SP 155 RET 1"
+      ],
+      "pc_fim": 32,
+      "instrucoes_executadas": 943,
+      "ciclos": 1302,
+      "irqs": 0,
+      "cargas": 1,
+      "encerramentos": 1,
+      "confere": true
+    },
+    {
+      "caso": "minmax_misto_novo",
+      "programa": "minmax",
+      "variante": "novo",
+      "entradas": [
+        [
+          9,
+          3,
+          7,
+          1,
+          8,
+          2,
+          6,
+          5,
+          4,
+          0
+        ]
+      ],
+      "esperado": [
+        [
+          0,
+          9
+        ]
+      ],
+      "quantum": 512,
+      "manifesto": "hd_novo_minmax.json",
+      "limites": {
+        "id": 5,
+        "n": 1,
+        "n0": 10,
+        "n1": 0,
+        "estatico": 31,
+        "vetor": 16,
+        "tamanho_vetor": 10,
+        "sp": 155,
+        "max_commits": 150000,
+        "max_ciclos": 480000
+      },
+      "status_modelsim": 0,
+      "motivo": "ENCERROU",
+      "processos": [
+        {
+          "inputs": 10,
+          "profundidade": 1,
+          "chamadas": 1,
+          "piso_pilha": 154,
+          "overflow_alu": 0,
+          "underflow_alu": 0,
+          "rem_executados": 0,
+          "contagem": 2,
+          "overflow_buffer": 0,
+          "saidas": [
+            0,
+            9
+          ],
+          "dados_diretos": [
+            0,
+            1,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31
+          ],
+          "vetor": [
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25
+          ],
+          "pilha": [
+            154,
+            155
+          ]
+        }
+      ],
+      "eventos": [
+        "JAL PID 0 PC 86 ALVO 2 A0 16 A1 10 A2 0",
+        "ENCERROU PID 0 PC 90 OP 35 SP 155 RET 0"
+      ],
+      "pc_fim": 32,
+      "instrucoes_executadas": 421,
+      "ciclos": 829,
+      "irqs": 0,
+      "cargas": 1,
+      "encerramentos": 1,
+      "confere": true
+    },
+    {
+      "caso": "pascal_cinco_novo",
+      "programa": "pascal",
+      "variante": "novo",
+      "entradas": [
+        [
+          5
+        ]
+      ],
+      "esperado": [
+        [
+          1,
+          1,
+          1,
+          1,
+          2,
+          1,
+          1,
+          3,
+          3,
+          1,
+          1,
+          4,
+          6,
+          4,
+          1
+        ]
+      ],
+      "quantum": 512,
+      "manifesto": "hd_novo_pascal.json",
+      "limites": {
+        "id": 6,
+        "n": 1,
+        "n0": 1,
+        "n1": 0,
+        "estatico": 29,
+        "vetor": 16,
+        "tamanho_vetor": 10,
+        "sp": 155,
+        "max_commits": 150000,
+        "max_ciclos": 480000
+      },
+      "status_modelsim": 0,
+      "motivo": "ENCERROU",
+      "processos": [
+        {
+          "inputs": 1,
+          "profundidade": 1,
+          "chamadas": 1,
+          "piso_pilha": 154,
+          "overflow_alu": 0,
+          "underflow_alu": 0,
+          "rem_executados": 0,
+          "contagem": 15,
+          "overflow_buffer": 0,
+          "saidas": [
+            1,
+            1,
+            1,
+            1,
+            2,
+            1,
+            1,
+            3,
+            3,
+            1,
+            1,
+            4,
+            6,
+            4,
+            1
+          ],
+          "dados_diretos": [
+            0,
+            26,
+            27,
+            28,
+            29
+          ],
+          "vetor": [
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25
+          ],
+          "pilha": [
+            154,
+            155
+          ]
+        }
+      ],
+      "eventos": [
+        "JAL PID 0 PC 98 ALVO 2 A0 5 A1 0 A2 0",
+        "ENCERROU PID 0 PC 102 OP 35 SP 155 RET 0"
+      ],
+      "pc_fim": 32,
+      "instrucoes_executadas": 786,
+      "ciclos": 1039,
+      "irqs": 0,
+      "cargas": 1,
+      "encerramentos": 1,
+      "confere": true
+    },
+    {
+      "caso": "pascal_dez_novo",
+      "programa": "pascal",
+      "variante": "novo",
+      "entradas": [
+        [
+          10
+        ]
+      ],
+      "esperado": [
+        [
+          1,
+          1,
+          1,
+          1,
+          2,
+          1,
+          1,
+          3,
+          3,
+          1,
+          1,
+          4,
+          6,
+          4,
+          1,
+          1,
+          5,
+          10,
+          10,
+          5,
+          1,
+          1,
+          6,
+          15,
+          20,
+          15,
+          6,
+          1,
+          1,
+          7,
+          21,
+          35,
+          35,
+          21,
+          7,
+          1,
+          1,
+          8,
+          28,
+          56,
+          70,
+          56,
+          28,
+          8,
+          1,
+          1,
+          9,
+          36,
+          84,
+          126,
+          126,
+          84,
+          36,
+          9,
+          1
+        ]
+      ],
+      "quantum": 512,
+      "manifesto": "hd_novo_pascal.json",
+      "limites": {
+        "id": 6,
+        "n": 1,
+        "n0": 1,
+        "n1": 0,
+        "estatico": 29,
+        "vetor": 16,
+        "tamanho_vetor": 10,
+        "sp": 155,
+        "max_commits": 150000,
+        "max_ciclos": 480000
+      },
+      "status_modelsim": 0,
+      "motivo": "ENCERROU",
+      "processos": [
+        {
+          "inputs": 1,
+          "profundidade": 1,
+          "chamadas": 1,
+          "piso_pilha": 154,
+          "overflow_alu": 0,
+          "underflow_alu": 0,
+          "rem_executados": 0,
+          "contagem": 55,
+          "overflow_buffer": 0,
+          "saidas": [
+            1,
+            1,
+            1,
+            1,
+            2,
+            1,
+            1,
+            3,
+            3,
+            1,
+            1,
+            4,
+            6,
+            4,
+            1,
+            1,
+            5,
+            10,
+            10,
+            5,
+            1,
+            1,
+            6,
+            15,
+            20,
+            15,
+            6,
+            1,
+            1,
+            7,
+            21,
+            35,
+            35,
+            21,
+            7,
+            1,
+            1,
+            8,
+            28,
+            56,
+            70,
+            56,
+            28,
+            8,
+            1,
+            1,
+            9,
+            36,
+            84,
+            126,
+            126,
+            84,
+            36,
+            9,
+            1
+          ],
+          "dados_diretos": [
+            0,
+            26,
+            27,
+            28,
+            29
+          ],
+          "vetor": [
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25
+          ],
+          "pilha": [
+            154,
+            155
+          ]
+        }
+      ],
+      "eventos": [
+        "JAL PID 0 PC 98 ALVO 2 A0 10 A1 0 A2 0",
+        "ENCERROU PID 0 PC 102 OP 35 SP 155 RET 0"
+      ],
+      "pc_fim": 32,
+      "instrucoes_executadas": 2471,
+      "ciclos": 3244,
+      "irqs": 0,
+      "cargas": 1,
+      "encerramentos": 1,
+      "confere": true
+    },
+    {
+      "caso": "pascal_onze_novo",
+      "programa": "pascal",
+      "variante": "novo",
+      "entradas": [
+        [
+          11
+        ]
+      ],
+      "esperado": [
+        null
+      ],
+      "quantum": 512,
+      "manifesto": "hd_novo_pascal.json",
+      "limites": {
+        "id": 6,
+        "n": 1,
+        "n0": 1,
+        "n1": 0,
+        "estatico": 29,
+        "vetor": 16,
+        "tamanho_vetor": 10,
+        "sp": 155,
+        "max_commits": 150000,
+        "max_ciclos": 480000
+      },
+      "status_modelsim": 0,
+      "motivo": "FORA_VETOR",
+      "processos": [
+        {
+          "inputs": 1,
+          "profundidade": 1,
+          "chamadas": 1,
+          "piso_pilha": 154,
+          "overflow_alu": 0,
+          "underflow_alu": 0,
+          "rem_executados": 0,
+          "contagem": 55,
+          "overflow_buffer": 0,
+          "saidas": [
+            1,
+            1,
+            1,
+            1,
+            2,
+            1,
+            1,
+            3,
+            3,
+            1,
+            1,
+            4,
+            6,
+            4,
+            1,
+            1,
+            5,
+            10,
+            10,
+            5,
+            1,
+            1,
+            6,
+            15,
+            20,
+            15,
+            6,
+            1,
+            1,
+            7,
+            21,
+            35,
+            35,
+            21,
+            7,
+            1,
+            1,
+            8,
+            28,
+            56,
+            70,
+            56,
+            28,
+            8,
+            1,
+            1,
+            9,
+            36,
+            84,
+            126,
+            126,
+            84,
+            36,
+            9,
+            1
+          ],
+          "dados_diretos": [
+            0,
+            26,
+            27,
+            28,
+            29
+          ],
+          "vetor": [
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25
+          ],
+          "pilha": [
+            154,
+            155
+          ]
+        }
+      ],
+      "eventos": [
+        "JAL PID 0 PC 98 ALVO 2 A0 11 A1 0 A2 0",
+        "LIMITE VETOR PC 41 END 26 OP 20"
+      ],
+      "pc_fim": 41,
+      "instrucoes_executadas": 2472,
+      "ciclos": 3245,
+      "irqs": 0,
+      "cargas": 1,
+      "encerramentos": 0,
+      "confere": false
+    },
+    {
+      "caso": "potencia_nominal_novo",
+      "programa": "potencia",
+      "variante": "novo",
+      "entradas": [
+        [
+          2,
+          5
+        ]
+      ],
+      "esperado": [
+        [
+          32
+        ]
+      ],
+      "quantum": 512,
+      "manifesto": "hd_novo_potencia.json",
+      "limites": {
+        "id": 7,
+        "n": 1,
+        "n0": 2,
+        "n1": 0,
+        "estatico": 22,
+        "vetor": -1,
+        "tamanho_vetor": 10,
+        "sp": 155,
+        "max_commits": 150000,
+        "max_ciclos": 480000
+      },
+      "status_modelsim": 0,
+      "motivo": "ENCERROU",
+      "processos": [
+        {
+          "inputs": 2,
+          "profundidade": 1,
+          "chamadas": 1,
+          "piso_pilha": 152,
+          "overflow_alu": 0,
+          "underflow_alu": 0,
+          "rem_executados": 0,
+          "contagem": 1,
+          "overflow_buffer": 0,
+          "saidas": [
+            32
+          ],
+          "dados_diretos": [
+            0,
+            1,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22
+          ],
+          "vetor": [],
+          "pilha": [
+            152,
+            153,
+            154,
+            155
+          ]
+        }
+      ],
+      "eventos": [
+        "JAL PID 0 PC 50 ALVO 2 A0 2 A1 5 A2 0",
+        "ENCERROU PID 0 PC 65 OP 35 SP 155 RET 32"
+      ],
+      "pc_fim": 32,
+      "instrucoes_executadas": 124,
+      "ciclos": 226,
+      "irqs": 0,
+      "cargas": 1,
+      "encerramentos": 1,
+      "confere": true
+    },
+    {
+      "caso": "potencia_zero_novo",
+      "programa": "potencia",
+      "variante": "novo",
+      "entradas": [
+        [
+          2,
+          0
+        ]
+      ],
+      "esperado": [
+        [
+          1
+        ]
+      ],
+      "quantum": 512,
+      "manifesto": "hd_novo_potencia.json",
+      "limites": {
+        "id": 7,
+        "n": 1,
+        "n0": 2,
+        "n1": 0,
+        "estatico": 22,
+        "vetor": -1,
+        "tamanho_vetor": 10,
+        "sp": 155,
+        "max_commits": 150000,
+        "max_ciclos": 480000
+      },
+      "status_modelsim": 0,
+      "motivo": "ENCERROU",
+      "processos": [
+        {
+          "inputs": 2,
+          "profundidade": 1,
+          "chamadas": 1,
+          "piso_pilha": 152,
+          "overflow_alu": 0,
+          "underflow_alu": 0,
+          "rem_executados": 0,
+          "contagem": 1,
+          "overflow_buffer": 0,
+          "saidas": [
+            1
+          ],
+          "dados_diretos": [
+            0,
+            1,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22
+          ],
+          "vetor": [],
+          "pilha": [
+            152,
+            153,
+            154,
+            155
+          ]
+        }
+      ],
+      "eventos": [
+        "JAL PID 0 PC 50 ALVO 2 A0 2 A1 0 A2 0",
+        "ENCERROU PID 0 PC 65 OP 35 SP 155 RET 1"
+      ],
+      "pc_fim": 32,
+      "instrucoes_executadas": 54,
+      "ciclos": 131,
+      "irqs": 0,
+      "cargas": 1,
+      "encerramentos": 1,
+      "confere": true
+    },
+    {
+      "caso": "potencia_overflow_novo",
+      "programa": "potencia",
+      "variante": "novo",
+      "entradas": [
+        [
+          32767,
+          3
+        ]
+      ],
+      "esperado": [
+        [
+          35181150961663
+        ]
+      ],
+      "quantum": 512,
+      "manifesto": "hd_novo_potencia.json",
+      "limites": {
+        "id": 7,
+        "n": 1,
+        "n0": 2,
+        "n1": 0,
+        "estatico": 22,
+        "vetor": -1,
+        "tamanho_vetor": 10,
+        "sp": 155,
+        "max_commits": 150000,
+        "max_ciclos": 480000
+      },
+      "status_modelsim": 0,
+      "motivo": "ENCERROU",
+      "processos": [
+        {
+          "inputs": 2,
+          "profundidade": 1,
+          "chamadas": 1,
+          "piso_pilha": 152,
+          "overflow_alu": 1,
+          "underflow_alu": 0,
+          "rem_executados": 0,
+          "contagem": 1,
+          "overflow_buffer": 0,
+          "saidas": [
+            1073840127
+          ],
+          "dados_diretos": [
+            0,
+            1,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22
+          ],
+          "vetor": [],
+          "pilha": [
+            152,
+            153,
+            154,
+            155
+          ]
+        }
+      ],
+      "eventos": [
+        "JAL PID 0 PC 50 ALVO 2 A0 32767 A1 3 A2 0",
+        "ALU_OVER PC 18 OP 2 A 1073676289 B 32767 EXATO 35181150961663 MOD32 1073840127",
+        "ENCERROU PID 0 PC 65 OP 35 SP 155 RET 1073840127"
+      ],
+      "pc_fim": 32,
+      "instrucoes_executadas": 96,
+      "ciclos": 188,
+      "irqs": 0,
+      "cargas": 1,
+      "encerramentos": 1,
+      "confere": false
+    },
+    {
+      "caso": "primos_dois_novo",
+      "programa": "primos",
+      "variante": "novo",
+      "entradas": [
+        [
+          2
+        ]
+      ],
+      "esperado": [
+        [
+          1
+        ]
+      ],
+      "quantum": 512,
+      "manifesto": "hd_novo_primos.json",
+      "limites": {
+        "id": 8,
+        "n": 1,
+        "n0": 1,
+        "n1": 0,
+        "estatico": 20,
+        "vetor": -1,
+        "tamanho_vetor": 10,
+        "sp": 155,
+        "max_commits": 150000,
+        "max_ciclos": 480000
+      },
+      "status_modelsim": 0,
+      "motivo": "ENCERROU",
+      "processos": [
+        {
+          "inputs": 1,
+          "profundidade": 1,
+          "chamadas": 1,
+          "piso_pilha": 152,
+          "overflow_alu": 0,
+          "underflow_alu": 0,
+          "rem_executados": 0,
+          "contagem": 1,
+          "overflow_buffer": 0,
+          "saidas": [
+            1
+          ],
+          "dados_diretos": [
+            0,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "vetor": [],
+          "pilha": [
+            152,
+            153,
+            154,
+            155
+          ]
+        }
+      ],
+      "eventos": [
+        "JAL PID 0 PC 61 ALVO 2 A0 2 A1 0 A2 0",
+        "ENCERROU PID 0 PC 88 OP 35 SP 155 RET 1"
+      ],
+      "pc_fim": 32,
+      "instrucoes_executadas": 71,
+      "ciclos": 111,
+      "irqs": 0,
+      "cargas": 1,
+      "encerramentos": 1,
+      "confere": true
+    },
+    {
+      "caso": "primos_dez_novo",
+      "programa": "primos",
+      "variante": "novo",
+      "entradas": [
+        [
+          10
+        ]
+      ],
+      "esperado": [
+        [
+          4
+        ]
+      ],
+      "quantum": 512,
+      "manifesto": "hd_novo_primos.json",
+      "limites": {
+        "id": 8,
+        "n": 1,
+        "n0": 1,
+        "n1": 0,
+        "estatico": 20,
+        "vetor": -1,
+        "tamanho_vetor": 10,
+        "sp": 155,
+        "max_commits": 150000,
+        "max_ciclos": 480000
+      },
+      "status_modelsim": 0,
+      "motivo": "ENCERROU",
+      "processos": [
+        {
+          "inputs": 1,
+          "profundidade": 1,
+          "chamadas": 9,
+          "piso_pilha": 152,
+          "overflow_alu": 0,
+          "underflow_alu": 0,
+          "rem_executados": 15,
+          "contagem": 1,
+          "overflow_buffer": 0,
+          "saidas": [
+            4
+          ],
+          "dados_diretos": [
+            0,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "vetor": [],
+          "pilha": [
+            152,
+            153,
+            154,
+            155
+          ]
+        }
+      ],
+      "eventos": [
+        "JAL PID 0 PC 61 ALVO 2 A0 2 A1 0 A2 0",
+        "JAL PID 0 PC 61 ALVO 2 A0 3 A1 0 A2 0",
+        "JAL PID 0 PC 61 ALVO 2 A0 4 A1 0 A2 0",
+        "JAL PID 0 PC 61 ALVO 2 A0 5 A1 0 A2 0",
+        "ENCERROU PID 0 PC 88 OP 35 SP 155 RET 0"
+      ],
+      "pc_fim": 32,
+      "instrucoes_executadas": 669,
+      "ciclos": 892,
+      "irqs": 0,
+      "cargas": 1,
+      "encerramentos": 1,
+      "confere": true
+    },
+    {
+      "caso": "primos_noventa_sete_novo",
+      "programa": "primos",
+      "variante": "novo",
+      "entradas": [
+        [
+          97
+        ]
+      ],
+      "esperado": [
+        [
+          25
+        ]
+      ],
+      "quantum": 512,
+      "manifesto": "hd_novo_primos.json",
+      "limites": {
+        "id": 8,
+        "n": 1,
+        "n0": 1,
+        "n1": 0,
+        "estatico": 20,
+        "vetor": -1,
+        "tamanho_vetor": 10,
+        "sp": 155,
+        "max_commits": 150000,
+        "max_ciclos": 480000
+      },
+      "status_modelsim": 0,
+      "motivo": "ENCERROU",
+      "processos": [
+        {
+          "inputs": 1,
+          "profundidade": 1,
+          "chamadas": 96,
+          "piso_pilha": 152,
+          "overflow_alu": 0,
+          "underflow_alu": 0,
+          "rem_executados": 1129,
+          "contagem": 1,
+          "overflow_buffer": 0,
+          "saidas": [
+            25
+          ],
+          "dados_diretos": [
+            0,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "vetor": [],
+          "pilha": [
+            152,
+            153,
+            154,
+            155
+          ]
+        }
+      ],
+      "eventos": [
+        "JAL PID 0 PC 61 ALVO 2 A0 2 A1 0 A2 0",
+        "JAL PID 0 PC 61 ALVO 2 A0 3 A1 0 A2 0",
+        "JAL PID 0 PC 61 ALVO 2 A0 4 A1 0 A2 0",
+        "JAL PID 0 PC 61 ALVO 2 A0 5 A1 0 A2 0",
+        "ENCERROU PID 0 PC 88 OP 35 SP 155 RET 1"
+      ],
+      "pc_fim": 32,
+      "instrucoes_executadas": 21261,
+      "ciclos": 28182,
+      "irqs": 0,
+      "cargas": 1,
+      "encerramentos": 1,
+      "confere": true
+    },
+    {
+      "caso": "somaAte_dez_novo",
+      "programa": "somaAte",
+      "variante": "novo",
+      "entradas": [
+        [
+          10
+        ]
+      ],
+      "esperado": [
+        [
+          55
+        ]
+      ],
+      "quantum": 512,
+      "manifesto": "hd_novo_somaAte.json",
+      "limites": {
+        "id": 9,
+        "n": 1,
+        "n0": 1,
+        "n1": 0,
+        "estatico": 20,
+        "vetor": -1,
+        "tamanho_vetor": 10,
+        "sp": 155,
+        "max_commits": 150000,
+        "max_ciclos": 480000
+      },
+      "status_modelsim": 0,
+      "motivo": "ENCERROU",
+      "processos": [
+        {
+          "inputs": 1,
+          "profundidade": 1,
+          "chamadas": 1,
+          "piso_pilha": 153,
+          "overflow_alu": 0,
+          "underflow_alu": 0,
+          "rem_executados": 0,
+          "contagem": 1,
+          "overflow_buffer": 0,
+          "saidas": [
+            55
+          ],
+          "dados_diretos": [
+            0,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "vetor": [],
+          "pilha": [
+            153,
+            154,
+            155
+          ]
+        }
+      ],
+      "eventos": [
+        "JAL PID 0 PC 40 ALVO 2 A0 10 A1 0 A2 0",
+        "ENCERROU PID 0 PC 52 OP 35 SP 155 RET 55"
+      ],
+      "pc_fim": 32,
+      "instrucoes_executadas": 181,
+      "ciclos": 263,
+      "irqs": 0,
+      "cargas": 1,
+      "encerramentos": 1,
+      "confere": true
+    },
+    {
+      "caso": "somaAte_quinhentos_novo",
+      "programa": "somaAte",
+      "variante": "novo",
+      "entradas": [
+        [
+          500
+        ]
+      ],
+      "esperado": [
+        [
+          125250
+        ]
+      ],
+      "quantum": 512,
+      "manifesto": "hd_novo_somaAte.json",
+      "limites": {
+        "id": 9,
+        "n": 1,
+        "n0": 1,
+        "n1": 0,
+        "estatico": 20,
+        "vetor": -1,
+        "tamanho_vetor": 10,
+        "sp": 155,
+        "max_commits": 150000,
+        "max_ciclos": 480000
+      },
+      "status_modelsim": 0,
+      "motivo": "ENCERROU",
+      "processos": [
+        {
+          "inputs": 1,
+          "profundidade": 1,
+          "chamadas": 1,
+          "piso_pilha": 153,
+          "overflow_alu": 0,
+          "underflow_alu": 0,
+          "rem_executados": 0,
+          "contagem": 1,
+          "overflow_buffer": 0,
+          "saidas": [
+            125250
+          ],
+          "dados_diretos": [
+            0,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "vetor": [],
+          "pilha": [
+            153,
+            154,
+            155
+          ]
+        }
+      ],
+      "eventos": [
+        "JAL PID 0 PC 40 ALVO 2 A0 500 A1 0 A2 0",
+        "ENCERROU PID 0 PC 52 OP 35 SP 155 RET 125250"
+      ],
+      "pc_fim": 32,
+      "instrucoes_executadas": 7041,
+      "ciclos": 9573,
+      "irqs": 0,
+      "cargas": 1,
+      "encerramentos": 1,
+      "confere": true
+    },
+    {
+      "caso": "sort_misto_novo",
+      "programa": "sort",
+      "variante": "novo",
+      "entradas": [
+        [
+          9,
+          3,
+          7,
+          1,
+          8,
+          2,
+          6,
+          5,
+          4,
+          0
+        ]
+      ],
+      "esperado": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ]
+      ],
+      "quantum": 512,
+      "manifesto": "hd_novo_sort.json",
+      "limites": {
+        "id": 10,
+        "n": 1,
+        "n0": 10,
+        "n1": 0,
+        "estatico": 38,
+        "vetor": 16,
+        "tamanho_vetor": 10,
+        "sp": 155,
+        "max_commits": 150000,
+        "max_ciclos": 480000
+      },
+      "status_modelsim": 0,
+      "motivo": "ENCERROU",
+      "processos": [
+        {
+          "inputs": 10,
+          "profundidade": 2,
+          "chamadas": 10,
+          "piso_pilha": 147,
+          "overflow_alu": 0,
+          "underflow_alu": 0,
+          "rem_executados": 0,
+          "contagem": 10,
+          "overflow_buffer": 0,
+          "saidas": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "dados_diretos": [
+            0,
+            1,
+            2,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38
+          ],
+          "vetor": [
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25
+          ],
+          "pilha": [
+            147,
+            148,
+            149,
+            150,
+            151,
+            152,
+            153,
+            154,
+            155
+          ]
+        }
+      ],
+      "eventos": [
+        "JAL PID 0 PC 171 ALVO 52 A0 16 A1 0 A2 10",
+        "JAL PID 0 PC 93 ALVO 2 A0 16 A1 0 A2 10",
+        "JAL PID 0 PC 93 ALVO 2 A0 16 A1 1 A2 10",
+        "JAL PID 0 PC 93 ALVO 2 A0 16 A1 2 A2 10",
+        "ENCERROU PID 0 PC 193 OP 35 SP 155 RET 8"
+      ],
+      "pc_fim": 32,
+      "instrucoes_executadas": 2126,
+      "ciclos": 3203,
+      "irqs": 0,
+      "cargas": 1,
+      "encerramentos": 1,
+      "confere": true
+    },
+    {
+      "caso": "sort_duplicatas_novo",
+      "programa": "sort",
+      "variante": "novo",
+      "entradas": [
+        [
+          7,
+          2,
+          7,
+          4,
+          2,
+          8,
+          4,
+          0,
+          8,
+          2
+        ]
+      ],
+      "esperado": [
+        [
+          0,
+          2,
+          2,
+          2,
+          4,
+          4,
+          7,
+          7,
+          8,
+          8
+        ]
+      ],
+      "quantum": 512,
+      "manifesto": "hd_novo_sort.json",
+      "limites": {
+        "id": 10,
+        "n": 1,
+        "n0": 10,
+        "n1": 0,
+        "estatico": 38,
+        "vetor": 16,
+        "tamanho_vetor": 10,
+        "sp": 155,
+        "max_commits": 150000,
+        "max_ciclos": 480000
+      },
+      "status_modelsim": 0,
+      "motivo": "ENCERROU",
+      "processos": [
+        {
+          "inputs": 10,
+          "profundidade": 2,
+          "chamadas": 10,
+          "piso_pilha": 147,
+          "overflow_alu": 0,
+          "underflow_alu": 0,
+          "rem_executados": 0,
+          "contagem": 10,
+          "overflow_buffer": 0,
+          "saidas": [
+            0,
+            2,
+            2,
+            2,
+            4,
+            4,
+            7,
+            7,
+            8,
+            8
+          ],
+          "dados_diretos": [
+            0,
+            1,
+            2,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38
+          ],
+          "vetor": [
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25
+          ],
+          "pilha": [
+            147,
+            148,
+            149,
+            150,
+            151,
+            152,
+            153,
+            154,
+            155
+          ]
+        }
+      ],
+      "eventos": [
+        "JAL PID 0 PC 171 ALVO 52 A0 16 A1 0 A2 10",
+        "JAL PID 0 PC 93 ALVO 2 A0 16 A1 0 A2 10",
+        "JAL PID 0 PC 93 ALVO 2 A0 16 A1 1 A2 10",
+        "JAL PID 0 PC 93 ALVO 2 A0 16 A1 2 A2 10",
+        "ENCERROU PID 0 PC 193 OP 35 SP 155 RET 8"
+      ],
+      "pc_fim": 32,
+      "instrucoes_executadas": 2094,
+      "ciclos": 3155,
+      "irqs": 0,
+      "cargas": 1,
+      "encerramentos": 1,
+      "confere": true
+    },
+    {
+      "caso": "retorno_padrao",
+      "programa": "retorno_padrao",
+      "variante": "sonda",
+      "entradas": [
+        []
+      ],
+      "esperado": [
+        [
+          21
+        ]
+      ],
+      "quantum": 512,
+      "manifesto": "hd_sonda_retorno_padrao.json",
+      "limites": {
+        "id": 1,
+        "n": 1,
+        "n0": 0,
+        "n1": 0,
+        "estatico": -1,
+        "vetor": -1,
+        "tamanho_vetor": 10,
+        "sp": 155,
+        "max_commits": 150000,
+        "max_ciclos": 480000
+      },
+      "status_modelsim": 0,
+      "motivo": "MAIN_REINICIOU",
+      "processos": [
+        {
+          "inputs": 0,
+          "profundidade": 0,
+          "chamadas": 0,
+          "piso_pilha": 256,
+          "overflow_alu": 0,
+          "underflow_alu": 0,
+          "rem_executados": 0,
+          "contagem": 1,
+          "overflow_buffer": 0,
+          "saidas": [
+            21
+          ],
+          "dados_diretos": [],
+          "vetor": [],
+          "pilha": []
+        }
+      ],
+      "eventos": [
+        "JUMPR_MAIN PC 5 ALVO 0"
+      ],
+      "pc_fim": 0,
+      "instrucoes_executadas": 6,
+      "ciclos": 7,
+      "irqs": 0,
+      "cargas": 1,
+      "encerramentos": 0,
+      "confere": false
+    },
+    {
+      "caso": "retorno_so",
+      "programa": "retorno_so",
+      "variante": "sonda",
+      "entradas": [
+        []
+      ],
+      "esperado": [
+        [
+          21
+        ]
+      ],
+      "quantum": 512,
+      "manifesto": "hd_sonda_retorno_so.json",
+      "limites": {
+        "id": 1,
+        "n": 1,
+        "n0": 0,
+        "n1": 0,
+        "estatico": -1,
+        "vetor": -1,
+        "tamanho_vetor": 10,
+        "sp": 155,
+        "max_commits": 150000,
+        "max_ciclos": 480000
+      },
+      "status_modelsim": 0,
+      "motivo": "ENCERROU",
+      "processos": [
+        {
+          "inputs": 0,
+          "profundidade": 0,
+          "chamadas": 0,
+          "piso_pilha": 256,
+          "overflow_alu": 0,
+          "underflow_alu": 0,
+          "rem_executados": 0,
+          "contagem": 1,
+          "overflow_buffer": 0,
+          "saidas": [
+            21
+          ],
+          "dados_diretos": [],
+          "vetor": [],
+          "pilha": []
+        }
+      ],
+      "eventos": [
+        "ENCERROU PID 0 PC 6 OP 38 SP 155 RET 7"
+      ],
+      "pc_fim": 32,
+      "instrucoes_executadas": 6,
+      "ciclos": 8,
+      "irqs": 0,
+      "cargas": 1,
+      "encerramentos": 1,
+      "confere": true
+    },
+    {
+      "caso": "queda_so",
+      "programa": "queda_so",
+      "variante": "sonda",
+      "entradas": [
+        []
+      ],
+      "esperado": [
+        [
+          22
+        ]
+      ],
+      "quantum": 512,
+      "manifesto": "hd_sonda_queda_so.json",
+      "limites": {
+        "id": 1,
+        "n": 1,
+        "n0": 0,
+        "n1": 0,
+        "estatico": -1,
+        "vetor": -1,
+        "tamanho_vetor": 10,
+        "sp": 155,
+        "max_commits": 150000,
+        "max_ciclos": 480000
+      },
+      "status_modelsim": 0,
+      "motivo": "ENCERROU",
+      "processos": [
+        {
+          "inputs": 0,
+          "profundidade": 0,
+          "chamadas": 0,
+          "piso_pilha": 256,
+          "overflow_alu": 0,
+          "underflow_alu": 0,
+          "rem_executados": 0,
+          "contagem": 1,
+          "overflow_buffer": 0,
+          "saidas": [
+            22
+          ],
+          "dados_diretos": [],
+          "vetor": [],
+          "pilha": []
+        }
+      ],
+      "eventos": [
+        "ENCERROU PID 0 PC 4 OP 38 SP 155 RET 0"
+      ],
+      "pc_fim": 32,
+      "instrucoes_executadas": 4,
+      "ciclos": 6,
+      "irqs": 0,
+      "cargas": 1,
+      "encerramentos": 1,
+      "confere": true
+    },
+    {
+      "caso": "aninhada",
+      "programa": "aninhada",
+      "variante": "sonda",
+      "entradas": [
+        []
+      ],
+      "esperado": [
+        [
+          50
+        ]
+      ],
+      "quantum": 512,
+      "manifesto": "hd_sonda_aninhada.json",
+      "limites": {
+        "id": 1,
+        "n": 1,
+        "n0": 0,
+        "n1": 0,
+        "estatico": 18,
+        "vetor": -1,
+        "tamanho_vetor": 10,
+        "sp": 155,
+        "max_commits": 150000,
+        "max_ciclos": 480000
+      },
+      "status_modelsim": 0,
+      "motivo": "ENCERROU",
+      "processos": [
+        {
+          "inputs": 0,
+          "profundidade": 1,
+          "chamadas": 2,
+          "piso_pilha": 155,
+          "overflow_alu": 0,
+          "underflow_alu": 0,
+          "rem_executados": 0,
+          "contagem": 1,
+          "overflow_buffer": 0,
+          "saidas": [
+            59
+          ],
+          "dados_diretos": [
+            0,
+            1,
+            16,
+            17,
+            18
+          ],
+          "vetor": [],
+          "pilha": [
+            155
+          ]
+        }
+      ],
+      "eventos": [
+        "JAL PID 0 PC 33 ALVO 2 A0 4 A1 9 A2 0",
+        "JAL PID 0 PC 37 ALVO 13 A0 5 A1 9 A2 0",
+        "ENCERROU PID 0 PC 41 OP 35 SP 155 RET 59"
+      ],
+      "pc_fim": 32,
+      "instrucoes_executadas": 41,
+      "ciclos": 51,
+      "irqs": 0,
+      "cargas": 1,
+      "encerramentos": 1,
+      "confere": false
+    },
+    {
+      "caso": "fib_expressao",
+      "programa": "fib_expressao",
+      "variante": "sonda",
+      "entradas": [
+        [
+          6
+        ]
+      ],
+      "esperado": [
+        [
+          8
+        ]
+      ],
+      "quantum": 512,
+      "manifesto": "hd_sonda_fib_expressao.json",
+      "limites": {
+        "id": 1,
+        "n": 1,
+        "n0": 1,
+        "n1": 0,
+        "estatico": 16,
+        "vetor": -1,
+        "tamanho_vetor": 10,
+        "sp": 155,
+        "max_commits": 150000,
+        "max_ciclos": 480000
+      },
+      "status_modelsim": 0,
+      "motivo": "ENCERROU",
+      "processos": [
+        {
+          "inputs": 1,
+          "profundidade": 6,
+          "chamadas": 25,
+          "piso_pilha": 145,
+          "overflow_alu": 0,
+          "underflow_alu": 0,
+          "rem_executados": 0,
+          "contagem": 1,
+          "overflow_buffer": 0,
+          "saidas": [
+            3
+          ],
+          "dados_diretos": [
+            0,
+            16
+          ],
+          "vetor": [],
+          "pilha": [
+            145,
+            146,
+            147,
+            148,
+            149,
+            150,
+            151,
+            152,
+            153,
+            154,
+            155
+          ]
+        }
+      ],
+      "eventos": [
+        "JAL PID 0 PC 49 ALVO 2 A0 6 A1 0 A2 0",
+        "JAL PID 0 PC 21 ALVO 2 A0 5 A1 0 A2 0",
+        "JAL PID 0 PC 21 ALVO 2 A0 4 A1 0 A2 0",
+        "JAL PID 0 PC 21 ALVO 2 A0 3 A1 0 A2 0",
+        "ENCERROU PID 0 PC 53 OP 35 SP 155 RET 3"
+      ],
+      "pc_fim": 32,
+      "instrucoes_executadas": 632,
+      "ciclos": 813,
+      "irqs": 0,
+      "cargas": 1,
+      "encerramentos": 1,
+      "confere": false
+    },
+    {
+      "caso": "literal_16384",
+      "programa": "literal_16384",
+      "variante": "sonda",
+      "entradas": [
+        []
+      ],
+      "esperado": [
+        [
+          16384
+        ]
+      ],
+      "quantum": 512,
+      "manifesto": "hd_sonda_literal_16384.json",
+      "limites": {
+        "id": 1,
+        "n": 1,
+        "n0": 0,
+        "n1": 0,
+        "estatico": -1,
+        "vetor": -1,
+        "tamanho_vetor": 10,
+        "sp": 155,
+        "max_commits": 150000,
+        "max_ciclos": 480000
+      },
+      "status_modelsim": 0,
+      "motivo": "ENCERROU",
+      "processos": [
+        {
+          "inputs": 0,
+          "profundidade": 0,
+          "chamadas": 0,
+          "piso_pilha": 256,
+          "overflow_alu": 0,
+          "underflow_alu": 0,
+          "rem_executados": 0,
+          "contagem": 1,
+          "overflow_buffer": 0,
+          "saidas": [
+            0
+          ],
+          "dados_diretos": [],
+          "vetor": [],
+          "pilha": []
+        }
+      ],
+      "eventos": [
+        "ENCERROU PID 0 PC 4 OP 35 SP 155 RET 0"
+      ],
+      "pc_fim": 32,
+      "instrucoes_executadas": 4,
+      "ciclos": 6,
+      "irqs": 0,
+      "cargas": 1,
+      "encerramentos": 1,
+      "confere": false
+    },
+    {
+      "caso": "relacional_valor",
+      "programa": "relacional_valor",
+      "variante": "sonda",
+      "entradas": [
+        []
+      ],
+      "esperado": [
+        [
+          1
+        ]
+      ],
+      "quantum": 512,
+      "manifesto": "hd_sonda_relacional_valor.json",
+      "limites": {
+        "id": 1,
+        "n": 1,
+        "n0": 0,
+        "n1": 0,
+        "estatico": 16,
+        "vetor": -1,
+        "tamanho_vetor": 10,
+        "sp": 155,
+        "max_commits": 150000,
+        "max_ciclos": 480000
+      },
+      "status_modelsim": 0,
+      "motivo": "ENCERROU",
+      "processos": [
+        {
+          "inputs": 0,
+          "profundidade": 0,
+          "chamadas": 0,
+          "piso_pilha": 256,
+          "overflow_alu": 0,
+          "underflow_alu": 0,
+          "rem_executados": 0,
+          "contagem": 1,
+          "overflow_buffer": 0,
+          "saidas": [
+            0
+          ],
+          "dados_diretos": [
+            16
+          ],
+          "vetor": [],
+          "pilha": []
+        }
+      ],
+      "eventos": [
+        "ENCERROU PID 0 PC 6 OP 35 SP 155 RET 0"
+      ],
+      "pc_fim": 32,
+      "instrucoes_executadas": 6,
+      "ciclos": 9,
+      "irqs": 0,
+      "cargas": 1,
+      "encerramentos": 1,
+      "confere": false
+    },
+    {
+      "caso": "slot_p0",
+      "programa": "slot_p0",
+      "variante": "sonda",
+      "entradas": [
+        []
+      ],
+      "esperado": [
+        [
+          21
+        ]
+      ],
+      "quantum": 512,
+      "manifesto": "hd_sonda_slot_p0.json",
+      "limites": {
+        "id": 1,
+        "n": 1,
+        "n0": 0,
+        "n1": 0,
+        "estatico": -1,
+        "vetor": -1,
+        "tamanho_vetor": 10,
+        "sp": 95,
+        "max_commits": 150000,
+        "max_ciclos": 480000
+      },
+      "status_modelsim": 0,
+      "motivo": "ENCERROU",
+      "processos": [
+        {
+          "inputs": 0,
+          "profundidade": 0,
+          "chamadas": 0,
+          "piso_pilha": 256,
+          "overflow_alu": 0,
+          "underflow_alu": 0,
+          "rem_executados": 0,
+          "contagem": 1,
+          "overflow_buffer": 0,
+          "saidas": [
+            21
+          ],
+          "dados_diretos": [],
+          "vetor": [],
+          "pilha": []
+        }
+      ],
+      "eventos": [
+        "ENCERROU PID 0 PC 6 OP 38 SP 95 RET 7"
+      ],
+      "pc_fim": 32,
+      "instrucoes_executadas": 6,
+      "ciclos": 8,
+      "irqs": 0,
+      "cargas": 1,
+      "encerramentos": 1,
+      "confere": true
+    },
+    {
+      "caso": "slot_p1",
+      "programa": "slot_p1",
+      "variante": "sonda",
+      "entradas": [
+        []
+      ],
+      "esperado": [
+        [
+          21
+        ]
+      ],
+      "quantum": 512,
+      "manifesto": "hd_sonda_slot_p1.json",
+      "limites": {
+        "id": 1,
+        "n": 1,
+        "n0": 0,
+        "n1": 0,
+        "estatico": -1,
+        "vetor": -1,
+        "tamanho_vetor": 10,
+        "sp": 191,
+        "max_commits": 150000,
+        "max_ciclos": 480000
+      },
+      "status_modelsim": 0,
+      "motivo": "ENCERROU",
+      "processos": [
+        {
+          "inputs": 0,
+          "profundidade": 0,
+          "chamadas": 0,
+          "piso_pilha": 256,
+          "overflow_alu": 0,
+          "underflow_alu": 0,
+          "rem_executados": 0,
+          "contagem": 1,
+          "overflow_buffer": 0,
+          "saidas": [
+            21
+          ],
+          "dados_diretos": [],
+          "vetor": [],
+          "pilha": []
+        }
+      ],
+      "eventos": [
+        "ENCERROU PID 0 PC 6 OP 38 SP 191 RET 7"
+      ],
+      "pc_fim": 32,
+      "instrucoes_executadas": 6,
+      "ciclos": 8,
+      "irqs": 0,
+      "cargas": 1,
+      "encerramentos": 1,
+      "confere": true
+    },
+    {
+      "caso": "sem_sinal",
+      "programa": "sem_sinal",
+      "variante": "sonda",
+      "entradas": [
+        []
+      ],
+      "esperado": [
+        [
+          2147483647,
+          1,
+          1
+        ]
+      ],
+      "quantum": 512,
+      "manifesto": "hd_sonda_sem_sinal.json",
+      "limites": {
+        "id": 1,
+        "n": 1,
+        "n0": 0,
+        "n1": 0,
+        "estatico": 16,
+        "vetor": -1,
+        "tamanho_vetor": 10,
+        "sp": 155,
+        "max_commits": 150000,
+        "max_ciclos": 480000
+      },
+      "status_modelsim": 0,
+      "motivo": "ENCERROU",
+      "processos": [
+        {
+          "inputs": 0,
+          "profundidade": 0,
+          "chamadas": 0,
+          "piso_pilha": 256,
+          "overflow_alu": 0,
+          "underflow_alu": 1,
+          "rem_executados": 1,
+          "contagem": 3,
+          "overflow_buffer": 0,
+          "saidas": [
+            2147483647,
+            1,
+            1
+          ],
+          "dados_diretos": [
+            16
+          ],
+          "vetor": [],
+          "pilha": []
+        }
+      ],
+      "eventos": [
+        "ALU_UNDER PC 4 OP 1 A 0 B 1 MOD32 4294967295",
+        "ENCERROU PID 0 PC 26 OP 35 SP 155 RET 0"
+      ],
+      "pc_fim": 32,
+      "instrucoes_executadas": 23,
+      "ciclos": 30,
+      "irqs": 0,
+      "cargas": 1,
+      "encerramentos": 1,
+      "confere": true
+    },
+    {
+      "caso": "somaAte_dois_pids_novo",
+      "programa": "somaAte",
+      "variante": "novo",
+      "entradas": [
+        [
+          500
+        ],
+        [
+          10
+        ]
+      ],
+      "esperado": [
+        [
+          125250
+        ],
+        [
+          55
+        ]
+      ],
+      "quantum": 4,
+      "manifesto": "hd_novo_somaAte.json",
+      "limites": {
+        "id": 9,
+        "n": 2,
+        "n0": 1,
+        "n1": 1,
+        "estatico": 20,
+        "vetor": -1,
+        "tamanho_vetor": 10,
+        "sp": 155,
+        "max_commits": 150000,
+        "max_ciclos": 480000
+      },
+      "status_modelsim": 0,
+      "motivo": "ENCERROU",
+      "processos": [
+        {
+          "inputs": 1,
+          "profundidade": 1,
+          "chamadas": 1,
+          "piso_pilha": 153,
+          "overflow_alu": 0,
+          "underflow_alu": 0,
+          "rem_executados": 0,
+          "contagem": 1,
+          "overflow_buffer": 0,
+          "saidas": [
+            125250
+          ],
+          "dados_diretos": [
+            0,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "vetor": [],
+          "pilha": [
+            153,
+            154,
+            155
+          ]
+        },
+        {
+          "inputs": 1,
+          "profundidade": 1,
+          "chamadas": 1,
+          "piso_pilha": 153,
+          "overflow_alu": 0,
+          "underflow_alu": 0,
+          "rem_executados": 0,
+          "contagem": 1,
+          "overflow_buffer": 0,
+          "saidas": [
+            55
+          ],
+          "dados_diretos": [
+            0,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "vetor": [],
+          "pilha": [
+            153,
+            154,
+            155
+          ]
+        }
+      ],
+      "eventos": [
+        "JAL PID 0 PC 40 ALVO 2 A0 500 A1 0 A2 0",
+        "JAL PID 1 PC 40 ALVO 2 A0 10 A1 0 A2 0",
+        "ENCERROU PID 1 PC 52 OP 35 SP 155 RET 55",
+        "ENCERROU PID 0 PC 52 OP 35 SP 155 RET 125250"
+      ],
+      "pc_fim": 32,
+      "instrucoes_executadas": 7222,
+      "ciclos": 28564,
+      "irqs": 91,
+      "cargas": 1,
+      "encerramentos": 2,
+      "confere": true
+    }
+  ]
+}

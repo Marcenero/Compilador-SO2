@@ -1,0 +1,20 @@
+{
+  "capacidade_hd": 8192,
+  "catalogo_reservado": [
+    0,
+    63
+  ],
+  "palavras_por_registro": 5,
+  "kernel": {
+    "id": 0,
+    "nome": "kernel",
+    "origem_hd": 128,
+    "fim_exclusivo": 238,
+    "tamanho": 110,
+    "entrada_logica": 0,
+    "sha256_binario": null,
+    "sha256_palavras": "8b9fdda50ce688cf7870ed3966670479342ad7a2f9737543c065164feece01c2"
+  },
+  "programas": [],
+  "sha256_imagem": "6b807325dd2e1e2a24345120d6391ba4ceb8a68d76dbab3493697f0040d12551"
+}

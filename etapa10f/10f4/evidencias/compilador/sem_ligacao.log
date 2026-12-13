@@ -1,0 +1,2 @@
+C:\Users\ohnom\AppData\Local\Temp\FPGA_10F4C__flpkl8z\cminus.exe --profile kernel-so C:\Users\ohnom\AppData\Local\Temp\FPGA_10F4C__flpkl8z\sem_ligacao\teste.cm
+Erro: --kernel-link e obrigatorio e exclusivo do perfil kernel-so.

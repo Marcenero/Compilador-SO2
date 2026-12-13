@@ -1,0 +1,1552 @@
+{
+  "entradas_build": {
+    "lex.yy.c": "502ed38afa59cae059bf4a5f9ee5a2bee4263c51b6be392bfc6b5c1e75036c21",
+    "cminus.tab.c": "575fa0e224fd9c74b7563fc199821a1942be412aa99bbbc991b4bd797f1b11a9",
+    "parser_context.c": "55bd49dc86dcf12ef8808c3500c6e4dff34b383b73df6fceedd025fcc4a70f7f",
+    "code_generator.c": "2a108032e4ba839f42d0d8e748cd5ff82bff0b59f9169881a1ab970f9f8ccb9f",
+    "geradorAssembly.c": "4a6d5b3099648c20def6edcc279f3733664f21b445718ce9821d5a0786d951c4",
+    "geradorBinario.c": "8d5206132c59fbd1fe8020398bfbe1064fed061672a05e68ec0fc8b661235a92",
+    "cminusLex.l": "ebe0ff058912e296f03e0ebd83a3eaa0730652cc0e76df69da9ae6c8fcf76c4b",
+    "cminusSintSem.y": "b54f421e3a46daaa76b9e223193dd9fcc3b078e036af6668a29d335239f5efed",
+    "cminus.tab.h": "cb062b3f872f44787e838095ca186d5a6e29bfeb76d8b157593f31d95bbf2b56",
+    "parser_context.h": "2ea958df31317be1e1a9fedbb040dc8777617bc383e72ba413f2382eb7c6db1c",
+    "code_generator.h": "a35da2c07af83aa24c4a3f7692ca3d360f9160f040864f3b850c64ecdb86bd94",
+    "geradorAssembly.h": "c85a578e671f22f41a7acb839604281cdc292a8c38deb7b07cabecd206a7e0a8",
+    "geradorBinario.h": "ddc544b154d21e917ed3976aba80d12f6838df705100bd84b5fe295509c079d9"
+  },
+  "programas": {
+    "busca": {
+      "instrucoes": 106,
+      "sp_inicial": 255,
+      "diretos": [
+        0,
+        1,
+        2,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32
+      ],
+      "saltos": [
+        {
+          "pc": 1,
+          "alvo": 44,
+          "opcode": 31
+        },
+        {
+          "pc": 3,
+          "alvo": 101,
+          "opcode": 27
+        },
+        {
+          "pc": 5,
+          "alvo": 101,
+          "opcode": 29
+        },
+        {
+          "pc": 18,
+          "alvo": 20,
+          "opcode": 29
+        },
+        {
+          "pc": 19,
+          "alvo": 37,
+          "opcode": 31
+        },
+        {
+          "pc": 26,
+          "alvo": 31,
+          "opcode": 26
+        },
+        {
+          "pc": 36,
+          "alvo": 16,
+          "opcode": 31
+        },
+        {
+          "pc": 48,
+          "alvo": 50,
+          "opcode": 29
+        },
+        {
+          "pc": 49,
+          "alvo": 62,
+          "opcode": 31
+        },
+        {
+          "pc": 61,
+          "alvo": 46,
+          "opcode": 31
+        },
+        {
+          "pc": 66,
+          "alvo": 101,
+          "opcode": 27
+        },
+        {
+          "pc": 68,
+          "alvo": 101,
+          "opcode": 29
+        },
+        {
+          "pc": 84,
+          "alvo": 2,
+          "opcode": 33
+        }
+      ],
+      "jal": [
+        {
+          "pc": 84,
+          "alvo": 2
+        }
+      ],
+      "rem": [],
+      "syscall4": [
+        100,
+        105
+      ],
+      "halt": [],
+      "fonte": "etapa10f\\10f2\\fontes\\busca.cm",
+      "sha256_fonte": "8e5ac94ca461396f09e6a9473ce68444cdfc7240ad1675cd8175a344e457e50a",
+      "opcoes": [
+        "--profile",
+        "user-so"
+      ],
+      "sha256_binario": "ab88c510455c4f50fd95f5e7329b6eb1ac4506411aa6c3fb40ea1e448f68917f",
+      "sha256_assembly": "9f9fb46518dda615595827818c74a41bd12d21b4c608442bac5b84840b372c22",
+      "ultimo_estatico": 32,
+      "reservas": [
+        {
+          "tipo": "entrada",
+          "funcao": "busca",
+          "palavras": 1
+        },
+        {
+          "tipo": "entrada",
+          "funcao": "main",
+          "palavras": 0
+        },
+        {
+          "tipo": "chamada",
+          "funcao": "main",
+          "palavras": 3
+        }
+      ],
+      "pc_guarda": 105,
+      "encerramento": "SYSCALL 4",
+      "sha256_binario_10f2": "df2c10ae8383a2197f2495df8b9a2feeaa80aea769229bf2337efb4d0653b738",
+      "palavras_10f2": 89
+    },
+    "fat": {
+      "instrucoes": 92,
+      "sp_inicial": 255,
+      "diretos": [
+        0,
+        16,
+        17,
+        18
+      ],
+      "saltos": [
+        {
+          "pc": 1,
+          "alvo": 45,
+          "opcode": 31
+        },
+        {
+          "pc": 3,
+          "alvo": 87,
+          "opcode": 27
+        },
+        {
+          "pc": 5,
+          "alvo": 87,
+          "opcode": 29
+        },
+        {
+          "pc": 12,
+          "alvo": 14,
+          "opcode": 30
+        },
+        {
+          "pc": 13,
+          "alvo": 18,
+          "opcode": 31
+        },
+        {
+          "pc": 22,
+          "alvo": 87,
+          "opcode": 27
+        },
+        {
+          "pc": 24,
+          "alvo": 87,
+          "opcode": 29
+        },
+        {
+          "pc": 30,
+          "alvo": 2,
+          "opcode": 33
+        },
+        {
+          "pc": 50,
+          "alvo": 52,
+          "opcode": 30
+        },
+        {
+          "pc": 51,
+          "alvo": 77,
+          "opcode": 31
+        },
+        {
+          "pc": 53,
+          "alvo": 87,
+          "opcode": 27
+        },
+        {
+          "pc": 55,
+          "alvo": 87,
+          "opcode": 29
+        },
+        {
+          "pc": 64,
+          "alvo": 2,
+          "opcode": 33
+        },
+        {
+          "pc": 76,
+          "alvo": 85,
+          "opcode": 31
+        }
+      ],
+      "jal": [
+        {
+          "pc": 30,
+          "alvo": 2
+        },
+        {
+          "pc": 64,
+          "alvo": 2
+        }
+      ],
+      "rem": [],
+      "syscall4": [
+        86,
+        91
+      ],
+      "halt": [],
+      "fonte": "etapa10f\\10f2\\fontes\\fat.cm",
+      "sha256_fonte": "9d7e1df1f2d7cae88f5bcd95b595808c8382edce3b04fee698f6a19a9fa15dcf",
+      "opcoes": [
+        "--profile",
+        "user-so"
+      ],
+      "sha256_binario": "f201f1818a2d872e72c5107b43f430327d6f79100715a4106aeac3203c99e48a",
+      "sha256_assembly": "d89b596c3b049b94a54bd34fc79ee2c02758bc05b12ae47621bb2bffa4ee4565",
+      "ultimo_estatico": 18,
+      "reservas": [
+        {
+          "tipo": "entrada",
+          "funcao": "fatorial",
+          "palavras": 1
+        },
+        {
+          "tipo": "chamada",
+          "funcao": "fatorial",
+          "palavras": 1
+        },
+        {
+          "tipo": "entrada",
+          "funcao": "main",
+          "palavras": 0
+        },
+        {
+          "tipo": "chamada",
+          "funcao": "main",
+          "palavras": 2
+        }
+      ],
+      "pc_guarda": 91,
+      "encerramento": "SYSCALL 4",
+      "sha256_binario_10f2": "f0b7fe03e153d7f1f2fd37e22fc81173191655913e27e8090e04c592dbf71bb9",
+      "palavras_10f2": 71
+    },
+    "fib": {
+      "instrucoes": 136,
+      "sp_inicial": 255,
+      "diretos": [
+        0,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "saltos": [
+        {
+          "pc": 1,
+          "alvo": 89,
+          "opcode": 31
+        },
+        {
+          "pc": 3,
+          "alvo": 131,
+          "opcode": 27
+        },
+        {
+          "pc": 5,
+          "alvo": 131,
+          "opcode": 29
+        },
+        {
+          "pc": 12,
+          "alvo": 17,
+          "opcode": 27
+        },
+        {
+          "pc": 21,
+          "alvo": 131,
+          "opcode": 27
+        },
+        {
+          "pc": 23,
+          "alvo": 131,
+          "opcode": 29
+        },
+        {
+          "pc": 35,
+          "alvo": 2,
+          "opcode": 33
+        },
+        {
+          "pc": 52,
+          "alvo": 131,
+          "opcode": 27
+        },
+        {
+          "pc": 54,
+          "alvo": 131,
+          "opcode": 29
+        },
+        {
+          "pc": 66,
+          "alvo": 2,
+          "opcode": 33
+        },
+        {
+          "pc": 94,
+          "alvo": 96,
+          "opcode": 30
+        },
+        {
+          "pc": 95,
+          "alvo": 121,
+          "opcode": 31
+        },
+        {
+          "pc": 97,
+          "alvo": 131,
+          "opcode": 27
+        },
+        {
+          "pc": 99,
+          "alvo": 131,
+          "opcode": 29
+        },
+        {
+          "pc": 108,
+          "alvo": 2,
+          "opcode": 33
+        },
+        {
+          "pc": 120,
+          "alvo": 129,
+          "opcode": 31
+        }
+      ],
+      "jal": [
+        {
+          "pc": 35,
+          "alvo": 2
+        },
+        {
+          "pc": 66,
+          "alvo": 2
+        },
+        {
+          "pc": 108,
+          "alvo": 2
+        }
+      ],
+      "rem": [],
+      "syscall4": [
+        130,
+        135
+      ],
+      "halt": [],
+      "fonte": "etapa10f\\10f2\\fontes\\fib.cm",
+      "sha256_fonte": "3c04e95457a3b9267983fbb6cfedf2d3ae3cde642501dfb12d843df96a35d96c",
+      "opcoes": [
+        "--profile",
+        "user-so"
+      ],
+      "sha256_binario": "1b622dfed4ab991c47df6c4c165b61c19d7176730c6cfeffce33b96e3b1316a6",
+      "sha256_assembly": "99ccf15189dfea60676a2bf343b7ab7dc1c71980360c6f1603020b484bd720cf",
+      "ultimo_estatico": 20,
+      "reservas": [
+        {
+          "tipo": "entrada",
+          "funcao": "fib",
+          "palavras": 1
+        },
+        {
+          "tipo": "chamada",
+          "funcao": "fib",
+          "palavras": 3
+        },
+        {
+          "tipo": "chamada",
+          "funcao": "fib",
+          "palavras": 3
+        },
+        {
+          "tipo": "entrada",
+          "funcao": "main",
+          "palavras": 0
+        },
+        {
+          "tipo": "chamada",
+          "funcao": "main",
+          "palavras": 2
+        }
+      ],
+      "pc_guarda": 135,
+      "encerramento": "SYSCALL 4",
+      "sha256_binario_10f2": "409ca0ac885c7b35e2f305ac51102ce4a984dd3a8ec3c4c7eaa7d977c8e6b147",
+      "palavras_10f2": 111
+    },
+    "gcd": {
+      "instrucoes": 95,
+      "sp_inicial": 255,
+      "diretos": [
+        0,
+        1,
+        16,
+        17,
+        18,
+        19
+      ],
+      "saltos": [
+        {
+          "pc": 1,
+          "alvo": 58,
+          "opcode": 31
+        },
+        {
+          "pc": 3,
+          "alvo": 90,
+          "opcode": 27
+        },
+        {
+          "pc": 5,
+          "alvo": 90,
+          "opcode": 29
+        },
+        {
+          "pc": 14,
+          "alvo": 16,
+          "opcode": 25
+        },
+        {
+          "pc": 15,
+          "alvo": 20,
+          "opcode": 31
+        },
+        {
+          "pc": 30,
+          "alvo": 90,
+          "opcode": 27
+        },
+        {
+          "pc": 32,
+          "alvo": 90,
+          "opcode": 29
+        },
+        {
+          "pc": 43,
+          "alvo": 2,
+          "opcode": 33
+        },
+        {
+          "pc": 65,
+          "alvo": 90,
+          "opcode": 27
+        },
+        {
+          "pc": 67,
+          "alvo": 90,
+          "opcode": 29
+        },
+        {
+          "pc": 78,
+          "alvo": 2,
+          "opcode": 33
+        }
+      ],
+      "jal": [
+        {
+          "pc": 43,
+          "alvo": 2
+        },
+        {
+          "pc": 78,
+          "alvo": 2
+        }
+      ],
+      "rem": [],
+      "syscall4": [
+        89,
+        94
+      ],
+      "halt": [],
+      "fonte": "etapa10f\\10f2\\fontes\\gcd.cm",
+      "sha256_fonte": "7160b5d974fa665161f1da921ee1b4bf00fd1fe19a15d19184d4f539fbd80c79",
+      "opcoes": [
+        "--profile",
+        "user-so"
+      ],
+      "sha256_binario": "734b71bb5052c12be852bd329f223be03733f8a062b8d3e096b0b3a94c3c2036",
+      "sha256_assembly": "114190c56d221de187663b3ebcf2fbb635edefbda8106188a94ea60b8bc2299d",
+      "ultimo_estatico": 19,
+      "reservas": [
+        {
+          "tipo": "entrada",
+          "funcao": "gcd",
+          "palavras": 1
+        },
+        {
+          "tipo": "chamada",
+          "funcao": "gcd",
+          "palavras": 2
+        },
+        {
+          "tipo": "entrada",
+          "funcao": "main",
+          "palavras": 0
+        },
+        {
+          "tipo": "chamada",
+          "funcao": "main",
+          "palavras": 2
+        }
+      ],
+      "pc_guarda": 94,
+      "encerramento": "SYSCALL 4",
+      "sha256_binario_10f2": "294145d4d3d849f23ecb8264afb9cf292b0cac6944f1bb690dfa622ae84286db",
+      "palavras_10f2": 74
+    },
+    "minmax": {
+      "instrucoes": 105,
+      "sp_inicial": 255,
+      "diretos": [
+        0,
+        1,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31
+      ],
+      "saltos": [
+        {
+          "pc": 1,
+          "alvo": 65,
+          "opcode": 31
+        },
+        {
+          "pc": 3,
+          "alvo": 100,
+          "opcode": 27
+        },
+        {
+          "pc": 5,
+          "alvo": 100,
+          "opcode": 29
+        },
+        {
+          "pc": 24,
+          "alvo": 26,
+          "opcode": 29
+        },
+        {
+          "pc": 25,
+          "alvo": 58,
+          "opcode": 31
+        },
+        {
+          "pc": 32,
+          "alvo": 39,
+          "opcode": 28
+        },
+        {
+          "pc": 45,
+          "alvo": 52,
+          "opcode": 30
+        },
+        {
+          "pc": 57,
+          "alvo": 22,
+          "opcode": 31
+        },
+        {
+          "pc": 69,
+          "alvo": 71,
+          "opcode": 29
+        },
+        {
+          "pc": 70,
+          "alvo": 83,
+          "opcode": 31
+        },
+        {
+          "pc": 82,
+          "alvo": 67,
+          "opcode": 31
+        },
+        {
+          "pc": 84,
+          "alvo": 100,
+          "opcode": 27
+        },
+        {
+          "pc": 86,
+          "alvo": 100,
+          "opcode": 29
+        },
+        {
+          "pc": 94,
+          "alvo": 2,
+          "opcode": 33
+        }
+      ],
+      "jal": [
+        {
+          "pc": 94,
+          "alvo": 2
+        }
+      ],
+      "rem": [],
+      "syscall4": [
+        99,
+        104
+      ],
+      "halt": [],
+      "fonte": "etapa10f\\10f2\\fontes\\minmax.cm",
+      "sha256_fonte": "b0727a5303ff3bab249152d91a85ce2c901cb031c428a3df1e39786e1cc696c7",
+      "opcoes": [
+        "--profile",
+        "user-so"
+      ],
+      "sha256_binario": "82b1b74ef618507222bdaa23877c39aac898411c3d58c75fd63fe35954cea2f3",
+      "sha256_assembly": "2a98b034ca64332875120d17ca3a37347661c2f4bac81fffd6528b7f800e1407",
+      "ultimo_estatico": 31,
+      "reservas": [
+        {
+          "tipo": "entrada",
+          "funcao": "minmax",
+          "palavras": 1
+        },
+        {
+          "tipo": "entrada",
+          "funcao": "main",
+          "palavras": 0
+        },
+        {
+          "tipo": "chamada",
+          "funcao": "main",
+          "palavras": 1
+        }
+      ],
+      "pc_guarda": 104,
+      "encerramento": "SYSCALL 4",
+      "sha256_binario_10f2": "9c51808b598b410d0c3cf2f0090980c3186c9766a73ee0d1401a838afa222800",
+      "palavras_10f2": 91
+    },
+    "pascal": {
+      "instrucoes": 143,
+      "sp_inicial": 255,
+      "diretos": [
+        0,
+        26,
+        27,
+        28,
+        29
+      ],
+      "saltos": [
+        {
+          "pc": 1,
+          "alvo": 94,
+          "opcode": 31
+        },
+        {
+          "pc": 3,
+          "alvo": 138,
+          "opcode": 27
+        },
+        {
+          "pc": 5,
+          "alvo": 138,
+          "opcode": 29
+        },
+        {
+          "pc": 14,
+          "alvo": 16,
+          "opcode": 29
+        },
+        {
+          "pc": 15,
+          "alvo": 27,
+          "opcode": 31
+        },
+        {
+          "pc": 26,
+          "alvo": 12,
+          "opcode": 31
+        },
+        {
+          "pc": 34,
+          "alvo": 36,
+          "opcode": 29
+        },
+        {
+          "pc": 35,
+          "alvo": 91,
+          "opcode": 31
+        },
+        {
+          "pc": 40,
+          "alvo": 42,
+          "opcode": 27
+        },
+        {
+          "pc": 41,
+          "alvo": 67,
+          "opcode": 31
+        },
+        {
+          "pc": 66,
+          "alvo": 38,
+          "opcode": 31
+        },
+        {
+          "pc": 71,
+          "alvo": 73,
+          "opcode": 30
+        },
+        {
+          "pc": 72,
+          "alvo": 85,
+          "opcode": 31
+        },
+        {
+          "pc": 84,
+          "alvo": 69,
+          "opcode": 31
+        },
+        {
+          "pc": 90,
+          "alvo": 32,
+          "opcode": 31
+        },
+        {
+          "pc": 99,
+          "alvo": 101,
+          "opcode": 25
+        },
+        {
+          "pc": 100,
+          "alvo": 110,
+          "opcode": 31
+        },
+        {
+          "pc": 109,
+          "alvo": 136,
+          "opcode": 31
+        },
+        {
+          "pc": 112,
+          "alvo": 114,
+          "opcode": 30
+        },
+        {
+          "pc": 113,
+          "alvo": 128,
+          "opcode": 31
+        },
+        {
+          "pc": 115,
+          "alvo": 138,
+          "opcode": 27
+        },
+        {
+          "pc": 117,
+          "alvo": 138,
+          "opcode": 29
+        },
+        {
+          "pc": 123,
+          "alvo": 2,
+          "opcode": 33
+        },
+        {
+          "pc": 127,
+          "alvo": 136,
+          "opcode": 31
+        }
+      ],
+      "jal": [
+        {
+          "pc": 123,
+          "alvo": 2
+        }
+      ],
+      "rem": [],
+      "syscall4": [
+        137,
+        142
+      ],
+      "halt": [],
+      "fonte": "etapa10f\\10f2\\fontes\\pascal.cm",
+      "sha256_fonte": "efb4a7fa288ec557cb99e44706eead2d8d398bf96504a0f98b709f6e5d81e44a",
+      "opcoes": [
+        "--profile",
+        "user-so"
+      ],
+      "sha256_binario": "791445efcb70d83b4c690639e2c1e3f366583f25c0d078abd53fb90a94e3a5fd",
+      "sha256_assembly": "0a572ef6405ac8baded87c643ea2dad48a35b488b8f5022d3c0c361a72dcabe0",
+      "ultimo_estatico": 29,
+      "reservas": [
+        {
+          "tipo": "entrada",
+          "funcao": "pascal",
+          "palavras": 1
+        },
+        {
+          "tipo": "entrada",
+          "funcao": "main",
+          "palavras": 0
+        },
+        {
+          "tipo": "chamada",
+          "funcao": "main",
+          "palavras": 1
+        }
+      ],
+      "pc_guarda": 142,
+      "encerramento": "SYSCALL 4",
+      "sha256_binario_10f2": "90dd58bbffe70eff9d2a61083b82d7b08ebd7f92d2c9b7f14c61b1d0766bff81",
+      "palavras_10f2": 129
+    },
+    "potencia": {
+      "instrucoes": 132,
+      "sp_inicial": 255,
+      "diretos": [
+        0,
+        1,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "saltos": [
+        {
+          "pc": 1,
+          "alvo": 87,
+          "opcode": 31
+        },
+        {
+          "pc": 3,
+          "alvo": 127,
+          "opcode": 27
+        },
+        {
+          "pc": 5,
+          "alvo": 127,
+          "opcode": 29
+        },
+        {
+          "pc": 16,
+          "alvo": 80,
+          "opcode": 30
+        },
+        {
+          "pc": 19,
+          "alvo": 21,
+          "opcode": 25
+        },
+        {
+          "pc": 20,
+          "alvo": 24,
+          "opcode": 31
+        },
+        {
+          "pc": 23,
+          "alvo": 80,
+          "opcode": 31
+        },
+        {
+          "pc": 26,
+          "alvo": 80,
+          "opcode": 30
+        },
+        {
+          "pc": 52,
+          "alvo": 54,
+          "opcode": 29
+        },
+        {
+          "pc": 53,
+          "alvo": 80,
+          "opcode": 31
+        },
+        {
+          "pc": 56,
+          "alvo": 58,
+          "opcode": 27
+        },
+        {
+          "pc": 57,
+          "alvo": 69,
+          "opcode": 31
+        },
+        {
+          "pc": 68,
+          "alvo": 79,
+          "opcode": 31
+        },
+        {
+          "pc": 79,
+          "alvo": 50,
+          "opcode": 31
+        },
+        {
+          "pc": 94,
+          "alvo": 127,
+          "opcode": 27
+        },
+        {
+          "pc": 96,
+          "alvo": 127,
+          "opcode": 29
+        },
+        {
+          "pc": 110,
+          "alvo": 2,
+          "opcode": 33
+        }
+      ],
+      "jal": [
+        {
+          "pc": 110,
+          "alvo": 2
+        }
+      ],
+      "rem": [],
+      "syscall4": [
+        126,
+        131
+      ],
+      "halt": [],
+      "fonte": "etapa10f\\10f2\\fontes\\potencia.cm",
+      "sha256_fonte": "1e2df34073dc7a59911596f710d07dae769900dd373662e6516548450ed005ff",
+      "opcoes": [
+        "--profile",
+        "user-so"
+      ],
+      "sha256_binario": "5d01d12947417d1d8f8c4a695b9f6e8298b3175c60214ce655611fbcbe1dcf03",
+      "sha256_assembly": "8f11a6810d0feae2dbf8017095937f8056760de78ca3e1365784de2d6869f958",
+      "ultimo_estatico": 23,
+      "reservas": [
+        {
+          "tipo": "entrada",
+          "funcao": "potencia",
+          "palavras": 1
+        },
+        {
+          "tipo": "entrada",
+          "funcao": "main",
+          "palavras": 0
+        },
+        {
+          "tipo": "chamada",
+          "funcao": "main",
+          "palavras": 3
+        }
+      ],
+      "pc_guarda": 131,
+      "encerramento": "SYSCALL 4",
+      "sha256_binario_10f2": "9ab510dc03afb27e91901c88254f794253d6da25609d2e5d2e656f8f2256e4d0",
+      "palavras_10f2": 115
+    },
+    "primos": {
+      "instrucoes": 119,
+      "sp_inicial": 255,
+      "diretos": [
+        0,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "saltos": [
+        {
+          "pc": 1,
+          "alvo": 46,
+          "opcode": 31
+        },
+        {
+          "pc": 3,
+          "alvo": 114,
+          "opcode": 27
+        },
+        {
+          "pc": 5,
+          "alvo": 114,
+          "opcode": 29
+        },
+        {
+          "pc": 12,
+          "alvo": 17,
+          "opcode": 28
+        },
+        {
+          "pc": 21,
+          "alvo": 23,
+          "opcode": 29
+        },
+        {
+          "pc": 22,
+          "alvo": 39,
+          "opcode": 31
+        },
+        {
+          "pc": 28,
+          "alvo": 33,
+          "opcode": 26
+        },
+        {
+          "pc": 38,
+          "alvo": 19,
+          "opcode": 31
+        },
+        {
+          "pc": 51,
+          "alvo": 53,
+          "opcode": 30
+        },
+        {
+          "pc": 52,
+          "alvo": 104,
+          "opcode": 31
+        },
+        {
+          "pc": 59,
+          "alvo": 61,
+          "opcode": 30
+        },
+        {
+          "pc": 60,
+          "alvo": 101,
+          "opcode": 31
+        },
+        {
+          "pc": 62,
+          "alvo": 114,
+          "opcode": 27
+        },
+        {
+          "pc": 64,
+          "alvo": 114,
+          "opcode": 29
+        },
+        {
+          "pc": 76,
+          "alvo": 2,
+          "opcode": 33
+        },
+        {
+          "pc": 89,
+          "alvo": 95,
+          "opcode": 26
+        },
+        {
+          "pc": 100,
+          "alvo": 57,
+          "opcode": 31
+        },
+        {
+          "pc": 103,
+          "alvo": 112,
+          "opcode": 31
+        }
+      ],
+      "jal": [
+        {
+          "pc": 76,
+          "alvo": 2
+        }
+      ],
+      "rem": [
+        25
+      ],
+      "syscall4": [
+        113,
+        118
+      ],
+      "halt": [],
+      "fonte": "etapa10f\\10f2\\fontes\\primos.cm",
+      "sha256_fonte": "d705f092da7070f8fc1a02c005b5b6ebe1dbc8e886006a0908cbc9d6a6f14036",
+      "opcoes": [
+        "--profile",
+        "user-so"
+      ],
+      "sha256_binario": "6f5a21146ef5d1f632e7eb9cf051b27c473127715b5bd1ea264209481e25dc03",
+      "sha256_assembly": "fc833cf20c5c6eaae1ba602c506efa9c3d09b29fb463cb18ce0a0fd246e23d9a",
+      "ultimo_estatico": 20,
+      "reservas": [
+        {
+          "tipo": "entrada",
+          "funcao": "ehPrimo",
+          "palavras": 1
+        },
+        {
+          "tipo": "entrada",
+          "funcao": "main",
+          "palavras": 0
+        },
+        {
+          "tipo": "chamada",
+          "funcao": "main",
+          "palavras": 3
+        }
+      ],
+      "pc_guarda": 118,
+      "encerramento": "SYSCALL 4",
+      "sha256_binario_10f2": "c4e45c43b127fb98128d0afb2bdd2297600ac1aa3e99cc8f5795b19f0f0bc914",
+      "palavras_10f2": 102
+    },
+    "somaAte": {
+      "instrucoes": 70,
+      "sp_inicial": 255,
+      "diretos": [
+        0,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "saltos": [
+        {
+          "pc": 1,
+          "alvo": 36,
+          "opcode": 31
+        },
+        {
+          "pc": 3,
+          "alvo": 65,
+          "opcode": 27
+        },
+        {
+          "pc": 5,
+          "alvo": 65,
+          "opcode": 29
+        },
+        {
+          "pc": 16,
+          "alvo": 18,
+          "opcode": 30
+        },
+        {
+          "pc": 17,
+          "alvo": 29,
+          "opcode": 31
+        },
+        {
+          "pc": 28,
+          "alvo": 14,
+          "opcode": 31
+        },
+        {
+          "pc": 40,
+          "alvo": 65,
+          "opcode": 27
+        },
+        {
+          "pc": 42,
+          "alvo": 65,
+          "opcode": 29
+        },
+        {
+          "pc": 51,
+          "alvo": 2,
+          "opcode": 33
+        }
+      ],
+      "jal": [
+        {
+          "pc": 51,
+          "alvo": 2
+        }
+      ],
+      "rem": [],
+      "syscall4": [
+        64,
+        69
+      ],
+      "halt": [],
+      "fonte": "etapa10f\\10f2\\fontes\\somaAte.cm",
+      "sha256_fonte": "a1d46bee0ad989fc075fe9bea945a0351addc685832717a61ce0a2237db0be47",
+      "opcoes": [
+        "--profile",
+        "user-so"
+      ],
+      "sha256_binario": "eb3b8a73889f75ebf504c0219f23368dba93dd20bf990eb76103c2ec21baec99",
+      "sha256_assembly": "16ef041f5865c43c2fb0b89072b4d5f8ef45c49007974f81251a00e3303fd277",
+      "ultimo_estatico": 20,
+      "reservas": [
+        {
+          "tipo": "entrada",
+          "funcao": "somaAte",
+          "palavras": 1
+        },
+        {
+          "tipo": "entrada",
+          "funcao": "main",
+          "palavras": 0
+        },
+        {
+          "tipo": "chamada",
+          "funcao": "main",
+          "palavras": 2
+        }
+      ],
+      "pc_guarda": 69,
+      "encerramento": "SYSCALL 4",
+      "sha256_binario_10f2": "59af46ec8aaefb90abd3c95fbc96ddd7c791c02a2b3395e516d2c1d12a3379dd",
+      "palavras_10f2": 53
+    },
+    "sort": {
+      "instrucoes": 219,
+      "sp_inicial": 255,
+      "diretos": [
+        0,
+        1,
+        2,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38
+      ],
+      "saltos": [
+        {
+          "pc": 1,
+          "alvo": 159,
+          "opcode": 31
+        },
+        {
+          "pc": 3,
+          "alvo": 214,
+          "opcode": 27
+        },
+        {
+          "pc": 5,
+          "alvo": 214,
+          "opcode": 29
+        },
+        {
+          "pc": 29,
+          "alvo": 31,
+          "opcode": 29
+        },
+        {
+          "pc": 30,
+          "alvo": 52,
+          "opcode": 31
+        },
+        {
+          "pc": 37,
+          "alvo": 46,
+          "opcode": 28
+        },
+        {
+          "pc": 51,
+          "alvo": 27,
+          "opcode": 31
+        },
+        {
+          "pc": 60,
+          "alvo": 214,
+          "opcode": 27
+        },
+        {
+          "pc": 62,
+          "alvo": 214,
+          "opcode": 29
+        },
+        {
+          "pc": 78,
+          "alvo": 80,
+          "opcode": 29
+        },
+        {
+          "pc": 79,
+          "alvo": 156,
+          "opcode": 31
+        },
+        {
+          "pc": 81,
+          "alvo": 214,
+          "opcode": 27
+        },
+        {
+          "pc": 83,
+          "alvo": 214,
+          "opcode": 29
+        },
+        {
+          "pc": 108,
+          "alvo": 2,
+          "opcode": 33
+        },
+        {
+          "pc": 155,
+          "alvo": 73,
+          "opcode": 31
+        },
+        {
+          "pc": 163,
+          "alvo": 165,
+          "opcode": 29
+        },
+        {
+          "pc": 164,
+          "alvo": 177,
+          "opcode": 31
+        },
+        {
+          "pc": 176,
+          "alvo": 161,
+          "opcode": 31
+        },
+        {
+          "pc": 178,
+          "alvo": 214,
+          "opcode": 27
+        },
+        {
+          "pc": 180,
+          "alvo": 214,
+          "opcode": 29
+        },
+        {
+          "pc": 190,
+          "alvo": 59,
+          "opcode": 33
+        },
+        {
+          "pc": 198,
+          "alvo": 200,
+          "opcode": 29
+        },
+        {
+          "pc": 199,
+          "alvo": 212,
+          "opcode": 31
+        },
+        {
+          "pc": 211,
+          "alvo": 196,
+          "opcode": 31
+        }
+      ],
+      "jal": [
+        {
+          "pc": 108,
+          "alvo": 2
+        },
+        {
+          "pc": 190,
+          "alvo": 59
+        }
+      ],
+      "rem": [],
+      "syscall4": [
+        213,
+        218
+      ],
+      "halt": [],
+      "fonte": "etapa10f\\10f2\\fontes\\sort.cm",
+      "sha256_fonte": "2b0ac158e3d3994597dd523f90fd96c590c68c9c8670f2ea4825252fee94e182",
+      "opcoes": [
+        "--profile",
+        "user-so"
+      ],
+      "sha256_binario": "5c5b6bc3a148e114c4e9543729d6b871fbc47bb903a650d23fc1f27c1b42f7d6",
+      "sha256_assembly": "7fffa3afe8c42e35cbfbcf11003b7fbac1ced9b424735488993d1b89584fdaed",
+      "ultimo_estatico": 38,
+      "reservas": [
+        {
+          "tipo": "entrada",
+          "funcao": "minloc",
+          "palavras": 1
+        },
+        {
+          "tipo": "entrada",
+          "funcao": "sort",
+          "palavras": 1
+        },
+        {
+          "tipo": "chamada",
+          "funcao": "sort",
+          "palavras": 6
+        },
+        {
+          "tipo": "entrada",
+          "funcao": "main",
+          "palavras": 0
+        },
+        {
+          "tipo": "chamada",
+          "funcao": "main",
+          "palavras": 1
+        }
+      ],
+      "pc_guarda": 218,
+      "encerramento": "SYSCALL 4",
+      "sha256_binario_10f2": "1300f623434d822c708217912339efa6a5ae4a4d5045e2496811a06adf1b2468",
+      "palavras_10f2": 194
+    },
+    "guarda": {
+      "instrucoes": 65,
+      "sp_inicial": 255,
+      "diretos": [
+        0,
+        244
+      ],
+      "saltos": [
+        {
+          "pc": 1,
+          "alvo": 46,
+          "opcode": 31
+        },
+        {
+          "pc": 3,
+          "alvo": 60,
+          "opcode": 27
+        },
+        {
+          "pc": 5,
+          "alvo": 60,
+          "opcode": 29
+        },
+        {
+          "pc": 12,
+          "alvo": 19,
+          "opcode": 26
+        },
+        {
+          "pc": 23,
+          "alvo": 60,
+          "opcode": 27
+        },
+        {
+          "pc": 25,
+          "alvo": 60,
+          "opcode": 29
+        },
+        {
+          "pc": 31,
+          "alvo": 2,
+          "opcode": 33
+        },
+        {
+          "pc": 52,
+          "alvo": 2,
+          "opcode": 33
+        },
+        {
+          "pc": 57,
+          "alvo": 59,
+          "opcode": 31
+        }
+      ],
+      "jal": [
+        {
+          "pc": 31,
+          "alvo": 2
+        },
+        {
+          "pc": 52,
+          "alvo": 2
+        }
+      ],
+      "rem": [],
+      "syscall4": [
+        59,
+        64
+      ],
+      "halt": [],
+      "fonte": "etapa10f\\10f3\\testes\\sondas\\guarda.cm",
+      "sha256_fonte": "b8016b8cc2a68c014c3a5362d09d560e0d7775255a79e2c02055c5cccbd1a802",
+      "opcoes": [
+        "--profile",
+        "user-so"
+      ],
+      "sha256_binario": "51a95367b0569cbb91ff826ea99a9e6aa318e6840aeac4bd5a3bf3f425322228",
+      "sha256_assembly": "f71e0ab6360af2857fb98686926868a45cf6a0fcc672dd0b43ff4ac36d6a0250",
+      "ultimo_estatico": 244,
+      "reservas": [
+        {
+          "tipo": "entrada",
+          "funcao": "contagem",
+          "palavras": 1
+        },
+        {
+          "tipo": "chamada",
+          "funcao": "contagem",
+          "palavras": 1
+        },
+        {
+          "tipo": "entrada",
+          "funcao": "main",
+          "palavras": 0
+        },
+        {
+          "tipo": "chamada",
+          "funcao": "main",
+          "palavras": 0
+        }
+      ],
+      "pc_guarda": 64,
+      "encerramento": "SYSCALL 4"
+    }
+  }
+}

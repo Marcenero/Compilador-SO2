@@ -1,0 +1,31 @@
+{
+  "capacidade_hd": 8192,
+  "catalogo_reservado": [
+    0,
+    63
+  ],
+  "palavras_por_registro": 5,
+  "kernel": {
+    "id": 0,
+    "nome": "kernel",
+    "origem_hd": 128,
+    "fim_exclusivo": 362,
+    "tamanho": 234,
+    "entrada_logica": 0,
+    "sha256_binario": null,
+    "sha256_palavras": "ee2c1047c12cf6ab7829718900c73331507eb03c6dcfe63e0ac7b84457cf6817"
+  },
+  "programas": [
+    {
+      "id": 1,
+      "nome": "queda_so",
+      "origem_hd": 362,
+      "fim_exclusivo": 368,
+      "tamanho": 6,
+      "entrada_logica": 0,
+      "sha256_binario": "c56a3c83b26f21f494b73950ed21ac964463d035838c89fb8e503d4553d6a50a",
+      "sha256_palavras": "58511f39f3c5ba7d30f11f10f4f6330221b4cbc26619231a95aee2646609726a"
+    }
+  ],
+  "sha256_imagem": "cf7ba6c307581fb4d7db2856ccf4cf290566f02ea1863be7b5dd3e71c003ad6f"
+}

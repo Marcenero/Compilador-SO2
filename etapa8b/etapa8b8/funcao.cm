@@ -1,0 +1,2 @@
+int dobro(int n) { return n + n; }
+int main(void) { return dobro(6); }

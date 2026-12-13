@@ -1,0 +1,71 @@
+cwd: C:\Users\ohnom\AppData\Local\Temp\FPGA_10F1_CONTROLE_0c89c069\etapa10e\nominal_512
+command: C:\intelFPGA_lite\19.1\modelsim_ase\win32aloem\vsim.exe -c -voptargs=+acc -gQUANTUM=512 -gFIXTURE=0 -gRODADAS=5 tb_shell10e -do "run -all; quit -f"
+Reading C:/intelFPGA_lite/19.1/modelsim_ase/tcl/vsim/pref.tcl
+
+# 10.5b
+
+# vsim -c -voptargs="+acc" tb_shell10e -do "run -all; quit -f" -gRODADAS=5 -gFIXTURE=0 -gQUANTUM=512 
+# Start time: 16:44:30 on Nov 30,2026
+# Loading sv_std.std
+# Loading work.tb_shell10e
+# Loading work.ProcessadorVerilog_Etapa10E
+# Loading work.ProcessadorVerilog
+# Loading work.recarga_catalogo10e
+# Loading work.divisorDeFrequencia
+# Loading work.TemporizadorQuantum
+# Loading work.moduloPC_janela_recarga
+# Loading work.somador1
+# Loading work.memoriaInstrucoes
+# Loading work.ControladorBoot
+# Loading work.HDSimulado
+# Loading work.carregadorProgramas
+# Loading work.BiosROM
+# Loading work.SeletorInstrucoes
+# Loading work.moduloDebounce
+# Loading work.unidadeDeControle
+# Loading work.controleEncerramento
+# Loading work.moduloEntrada
+# Loading work.extensorDeSinal
+# Loading work.MUXReg
+# Loading work.bancoDeRegistradores
+# Loading work.DecodificadorBCD
+# Loading work.MUX
+# Loading work.MUX0
+# Loading work.ula
+# Loading work.somadorBranch
+# Loading work.MemoriaDados10D
+# Loading work.controladorLCD9D
+# Loading work.escalonadorRR10
+# Loading work.gerenciadorContextos10
+# Loading work.memoriaContextos
+# Loading work.contexto_sync
+# run -all
+# HALT q=512 n=1 pid=0
+# MEDIDA q=512 n=1 instrucoes=148 irq=0 trocas=0 recargas=1 ciclos=207 escalonador=0 espera=20
+# HALT q=512 n=2 pid=0
+# HALT q=512 n=2 pid=1
+# MEDIDA q=512 n=2 instrucoes=288 irq=0 trocas=1 recargas=2 ciclos=785 escalonador=280 espera=124
+# HALT q=512 n=5 pid=0
+# HALT q=512 n=5 pid=3
+# HALT q=512 n=5 pid=1
+# HALT q=512 n=5 pid=2
+# HALT q=512 n=5 pid=4
+# MEDIDA q=512 n=5 instrucoes=7640 irq=12 trocas=16 recargas=13 ciclos=18544 escalonador=7787 espera=586
+# HALT q=512 n=10 pid=0
+# HALT q=512 n=10 pid=3
+# HALT q=512 n=10 pid=5
+# HALT q=512 n=10 pid=6
+# HALT q=512 n=10 pid=7
+# HALT q=512 n=10 pid=8
+# HALT q=512 n=10 pid=9
+# HALT q=512 n=10 pid=1
+# HALT q=512 n=10 pid=2
+# HALT q=512 n=10 pid=4
+# MEDIDA q=512 n=10 instrucoes=8672 irq=12 trocas=21 recargas=18 ciclos=21777 escalonador=9218 espera=1013
+# HALT q=512 n=1 pid=0
+# MEDIDA q=512 n=1 instrucoes=181 irq=0 trocas=0 recargas=1 ciclos=264 escalonador=0 espera=20
+# PASS shell quantum=        512 fixture=          0
+# ** Note: $finish    : C:/Users/ohnom/AppData/Local/Temp/FPGA_10F1_CONTROLE_0c89c069/etapa10e/tb_shell10e.v(250)
+#    Time: 67083752 ns  Iteration: 0  Instance: /tb_shell10e
+# End time: 16:44:34 on Nov 30,2026, Elapsed time: 0:00:04
+# Errors: 0, Warnings: 0

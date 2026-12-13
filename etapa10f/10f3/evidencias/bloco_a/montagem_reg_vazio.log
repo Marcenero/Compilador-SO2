@@ -1,0 +1,2 @@
+C:\Users\ohnom\AppData\Local\Temp\FPGA_10F3A_998y40ky\montar.exe C:\Users\ohnom\OneDrive\Desktop\ProjetoCompiladoresAtualizado\etapa10f\10f3\evidencias\bloco_a\montagem_reg_vazio.asm C:\Users\ohnom\AppData\Local\Temp\FPGA_10F3A_998y40ky\reg_vazio.bin
+ERRO MONTAGEM: C:\Users\ohnom\OneDrive\Desktop\ProjetoCompiladoresAtualizado\etapa10f\10f3\evidencias\bloco_a\montagem_reg_vazio.asm:1: registrador fora de t0..t63 't'.

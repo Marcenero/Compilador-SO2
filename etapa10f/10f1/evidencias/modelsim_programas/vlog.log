@@ -1,0 +1,42 @@
+C:\intelFPGA_lite\19.1\modelsim_ase\win32aloem\vlog.exe -sv +define+SIMULATION C:\Users\ohnom\AppData\Local\Temp\FPGA_10F1_PROGRAMAS_o0dqmbum\fontes\etapa10a2\escalonadorRR10.v C:\Users\ohnom\AppData\Local\Temp\FPGA_10F1_PROGRAMAS_o0dqmbum\fontes\etapa10a13\memoriaContextos.v C:\Users\ohnom\AppData\Local\Temp\FPGA_10F1_PROGRAMAS_o0dqmbum\fontes\etapa10a2\gerenciadorContextos10.v C:\Users\ohnom\AppData\Local\Temp\FPGA_10F1_PROGRAMAS_o0dqmbum\fontes\TemporizadorQuantumVerilog\TemporizadorQuantum.v C:\Users\ohnom\AppData\Local\Temp\FPGA_10F1_PROGRAMAS_o0dqmbum\fontes\SeletorInstrucoesVerilog\SeletorInstrucoes.v C:\Users\ohnom\AppData\Local\Temp\FPGA_10F1_PROGRAMAS_o0dqmbum\fontes\BIOSVerilog\BiosROM.v C:\Users\ohnom\AppData\Local\Temp\FPGA_10F1_PROGRAMAS_o0dqmbum\fontes\HDSimuladoVerilog\HDSimulado.v C:\Users\ohnom\AppData\Local\Temp\FPGA_10F1_PROGRAMAS_o0dqmbum\fontes\CarregadorProgramasVerilog\carregadorProgramas.v C:\Users\ohnom\AppData\Local\Temp\FPGA_10F1_PROGRAMAS_o0dqmbum\fontes\ControladorBootVerilog\ControladorBoot.v C:\Users\ohnom\AppData\Local\Temp\FPGA_10F1_PROGRAMAS_o0dqmbum\fontes\ControleEncerramentoVerilog\controleEncerramento.v C:\Users\ohnom\AppData\Local\Temp\FPGA_10F1_PROGRAMAS_o0dqmbum\fontes\ModuloDebounce\moduloDebounce.v C:\Users\ohnom\AppData\Local\Temp\FPGA_10F1_PROGRAMAS_o0dqmbum\fontes\DivisorDeFrequenciaVerilog\divisorDeFrequencia.v C:\Users\ohnom\AppData\Local\Temp\FPGA_10F1_PROGRAMAS_o0dqmbum\fontes\ModuloEntrada\moduloEntrada.v C:\Users\ohnom\AppData\Local\Temp\FPGA_10F1_PROGRAMAS_o0dqmbum\fontes\ModuloSaida\moduloSaida.v C:\Users\ohnom\AppData\Local\Temp\FPGA_10F1_PROGRAMAS_o0dqmbum\fontes\DecodificadorBCDVerilog\DecodificadorBCD.v C:\Users\ohnom\AppData\Local\Temp\FPGA_10F1_PROGRAMAS_o0dqmbum\fontes\MUXReg\MUXReg.v C:\Users\ohnom\AppData\Local\Temp\FPGA_10F1_PROGRAMAS_o0dqmbum\fontes\MUX0Processador\MUX0.v C:\Users\ohnom\AppData\Local\Temp\FPGA_10F1_PROGRAMAS_o0dqmbum\fontes\UnidadeDeControle\unidadeDeControle.v C:\Users\ohnom\AppData\Local\Temp\FPGA_10F1_PROGRAMAS_o0dqmbum\fontes\ExtensorDeSinal\extensorDeSinal.v C:\Users\ohnom\AppData\Local\Temp\FPGA_10F1_PROGRAMAS_o0dqmbum\fontes\SomadorBranchVerilog\somadorBranch.v C:\Users\ohnom\AppData\Local\Temp\FPGA_10F1_PROGRAMAS_o0dqmbum\fontes\Somador1Verilog\somador1.v C:\Users\ohnom\AppData\Local\Temp\FPGA_10F1_PROGRAMAS_o0dqmbum\fontes\etapa10a13\moduloPC_janela_recarga.v C:\Users\ohnom\AppData\Local\Temp\FPGA_10F1_PROGRAMAS_o0dqmbum\fontes\MUXProcessador\MUX.v C:\Users\ohnom\AppData\Local\Temp\FPGA_10F1_PROGRAMAS_o0dqmbum\fontes\MemoriaInstrucoes\memoriaInstrucoes.v C:\Users\ohnom\AppData\Local\Temp\FPGA_10F1_PROGRAMAS_o0dqmbum\fontes\etapa10d\MemoriaDados10D.v C:\Users\ohnom\AppData\Local\Temp\FPGA_10F1_PROGRAMAS_o0dqmbum\fontes\etapa10a13\bancoDeRegistradores.v C:\Users\ohnom\AppData\Local\Temp\FPGA_10F1_PROGRAMAS_o0dqmbum\fontes\ULAVerilog\ula.v C:\Users\ohnom\AppData\Local\Temp\FPGA_10F1_PROGRAMAS_o0dqmbum\fontes\etapa10e\ProcessadorVerilog10E.v C:\Users\ohnom\AppData\Local\Temp\FPGA_10F1_PROGRAMAS_o0dqmbum\fontes\etapa10e\ProcessadorVerilog_Etapa10E.v C:\Users\ohnom\AppData\Local\Temp\FPGA_10F1_PROGRAMAS_o0dqmbum\fontes\etapa9d\controladorLCD9D.v C:\Users\ohnom\AppData\Local\Temp\FPGA_10F1_PROGRAMAS_o0dqmbum\fontes\etapa10a13\contexto_sync.v C:\Users\ohnom\AppData\Local\Temp\FPGA_10F1_PROGRAMAS_o0dqmbum\fontes\etapa10e\recarga_catalogo10e.v C:\Users\ohnom\AppData\Local\Temp\FPGA_10F1_PROGRAMAS_o0dqmbum\tb_programa10f1.v
+Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+Start time: 17:01:50 on Nov 30,2026
+vlog -sv "+define+SIMULATION" C:\Users\ohnom\AppData\Local\Temp\FPGA_10F1_PROGRAMAS_o0dqmbum\fontes\etapa10a2\escalonadorRR10.v C:\Users\ohnom\AppData\Local\Temp\FPGA_10F1_PROGRAMAS_o0dqmbum\fontes\etapa10a13\memoriaContextos.v C:\Users\ohnom\AppData\Local\Temp\FPGA_10F1_PROGRAMAS_o0dqmbum\fontes\etapa10a2\gerenciadorContextos10.v C:\Users\ohnom\AppData\Local\Temp\FPGA_10F1_PROGRAMAS_o0dqmbum\fontes\TemporizadorQuantumVerilog\TemporizadorQuantum.v C:\Users\ohnom\AppData\Local\Temp\FPGA_10F1_PROGRAMAS_o0dqmbum\fontes\SeletorInstrucoesVerilog\SeletorInstrucoes.v C:\Users\ohnom\AppData\Local\Temp\FPGA_10F1_PROGRAMAS_o0dqmbum\fontes\BIOSVerilog\BiosROM.v C:\Users\ohnom\AppData\Local\Temp\FPGA_10F1_PROGRAMAS_o0dqmbum\fontes\HDSimuladoVerilog\HDSimulado.v C:\Users\ohnom\AppData\Local\Temp\FPGA_10F1_PROGRAMAS_o0dqmbum\fontes\CarregadorProgramasVerilog\carregadorProgramas.v C:\Users\ohnom\AppData\Local\Temp\FPGA_10F1_PROGRAMAS_o0dqmbum\fontes\ControladorBootVerilog\ControladorBoot.v C:\Users\ohnom\AppData\Local\Temp\FPGA_10F1_PROGRAMAS_o0dqmbum\fontes\ControleEncerramentoVerilog\controleEncerramento.v C:\Users\ohnom\AppData\Local\Temp\FPGA_10F1_PROGRAMAS_o0dqmbum\fontes\ModuloDebounce\moduloDebounce.v C:\Users\ohnom\AppData\Local\Temp\FPGA_10F1_PROGRAMAS_o0dqmbum\fontes\DivisorDeFrequenciaVerilog\divisorDeFrequencia.v C:\Users\ohnom\AppData\Local\Temp\FPGA_10F1_PROGRAMAS_o0dqmbum\fontes\ModuloEntrada\moduloEntrada.v C:\Users\ohnom\AppData\Local\Temp\FPGA_10F1_PROGRAMAS_o0dqmbum\fontes\ModuloSaida\moduloSaida.v C:\Users\ohnom\AppData\Local\Temp\FPGA_10F1_PROGRAMAS_o0dqmbum\fontes\DecodificadorBCDVerilog\DecodificadorBCD.v C:\Users\ohnom\AppData\Local\Temp\FPGA_10F1_PROGRAMAS_o0dqmbum\fontes\MUXReg\MUXReg.v C:\Users\ohnom\AppData\Local\Temp\FPGA_10F1_PROGRAMAS_o0dqmbum\fontes\MUX0Processador\MUX0.v C:\Users\ohnom\AppData\Local\Temp\FPGA_10F1_PROGRAMAS_o0dqmbum\fontes\UnidadeDeControle\unidadeDeControle.v C:\Users\ohnom\AppData\Local\Temp\FPGA_10F1_PROGRAMAS_o0dqmbum\fontes\ExtensorDeSinal\extensorDeSinal.v C:\Users\ohnom\AppData\Local\Temp\FPGA_10F1_PROGRAMAS_o0dqmbum\fontes\SomadorBranchVerilog\somadorBranch.v C:\Users\ohnom\AppData\Local\Temp\FPGA_10F1_PROGRAMAS_o0dqmbum\fontes\Somador1Verilog\somador1.v C:\Users\ohnom\AppData\Local\Temp\FPGA_10F1_PROGRAMAS_o0dqmbum\fontes\etapa10a13\moduloPC_janela_recarga.v C:\Users\ohnom\AppData\Local\Temp\FPGA_10F1_PROGRAMAS_o0dqmbum\fontes\MUXProcessador\MUX.v C:\Users\ohnom\AppData\Local\Temp\FPGA_10F1_PROGRAMAS_o0dqmbum\fontes\MemoriaInstrucoes\memoriaInstrucoes.v C:\Users\ohnom\AppData\Local\Temp\FPGA_10F1_PROGRAMAS_o0dqmbum\fontes\etapa10d\MemoriaDados10D.v C:\Users\ohnom\AppData\Local\Temp\FPGA_10F1_PROGRAMAS_o0dqmbum\fontes\etapa10a13\bancoDeRegistradores.v C:\Users\ohnom\AppData\Local\Temp\FPGA_10F1_PROGRAMAS_o0dqmbum\fontes\ULAVerilog\ula.v C:\Users\ohnom\AppData\Local\Temp\FPGA_10F1_PROGRAMAS_o0dqmbum\fontes\etapa10e\ProcessadorVerilog10E.v C:\Users\ohnom\AppData\Local\Temp\FPGA_10F1_PROGRAMAS_o0dqmbum\fontes\etapa10e\ProcessadorVerilog_Etapa10E.v C:\Users\ohnom\AppData\Local\Temp\FPGA_10F1_PROGRAMAS_o0dqmbum\fontes\etapa9d\controladorLCD9D.v C:\Users\ohnom\AppData\Local\Temp\FPGA_10F1_PROGRAMAS_o0dqmbum\fontes\etapa10a13\contexto_sync.v C:\Users\ohnom\AppData\Local\Temp\FPGA_10F1_PROGRAMAS_o0dqmbum\fontes\etapa10e\recarga_catalogo10e.v C:\Users\ohnom\AppData\Local\Temp\FPGA_10F1_PROGRAMAS_o0dqmbum\tb_programa10f1.v 
+-- Compiling module escalonadorRR10
+-- Compiling module memoriaContextos
+-- Compiling module gerenciadorContextos10
+-- Compiling module TemporizadorQuantum
+-- Compiling module SeletorInstrucoes
+-- Compiling module BiosROM
+-- Compiling module HDSimulado
+-- Compiling module carregadorProgramas
+-- Compiling module ControladorBoot
+-- Compiling module controleEncerramento
+-- Compiling module moduloDebounce
+-- Compiling module divisorDeFrequencia
+-- Compiling module moduloEntrada
+-- Compiling module moduloSaida
+-- Compiling module DecodificadorBCD
+-- Compiling module MUXReg
+-- Compiling module MUX0
+-- Compiling module unidadeDeControle
+-- Compiling module extensorDeSinal
+-- Compiling module somadorBranch
+-- Compiling module somador1
+-- Compiling module moduloPC_janela_recarga
+-- Compiling module MUX
+-- Compiling module memoriaInstrucoes
+-- Compiling module MemoriaDados10D
+-- Compiling module bancoDeRegistradores
+-- Compiling module ula
+-- Compiling module ProcessadorVerilog
+-- Compiling module ProcessadorVerilog_Etapa10E
+-- Compiling module controladorLCD9D
+-- Compiling module contexto_sync
+-- Compiling module recarga_catalogo10e
+-- Compiling module tb_programa10f1
+
+Top level modules:
+	tb_programa10f1
+End time: 17:01:51 on Nov 30,2026, Elapsed time: 0:00:01
+Errors: 0, Warnings: 0

@@ -1,0 +1,83 @@
+C:\Users\ohnom\AppData\Local\Temp\FPGA_10F4C__flpkl8z\cminus.exe --profile user-so C:\Users\ohnom\OneDrive\Desktop\ProjetoCompiladoresAtualizado\etapa10f\10f2\fontes\somaAte.cm
+Analise sintatica concluida com sucesso!
+Analise semantica: Nenhum erro encontrado.
+
+--------------------------------------------------------------------------------------------------------------------------
+|                                      TABELA DE SIMBOLOS DO COMPILADOR C-MINUS                                          |
+--------------------------------------------------------------------------------------------------------------------------
+NOME                 | TIPO       | CATEGORIA      | ESCOPO       | END      | TAM_MEM  | ARRAY   | PARAM   | LINHA 
+--------------------------------------------------------------------------------------------------------------------------
+main                 | void       | FUNC           | global       | -        | 0        | nao     | nao     | 16    
+somaAte              | int        | FUNC           | global       | -        | 0        | nao     | nao     | 1     
+output               | void       | FUNC           | global       | -        | 0        | nao     | nao     | 0     
+input                | int        | FUNC           | global       | -        | 0        | nao     | nao     | 0     
+soma                 | int        | VAR_LOCAL      | somaAte      | 18       | 1        | nao     | nao     | 3     
+i                    | int        | VAR_LOCAL      | somaAte      | 17       | 1        | nao     | nao     | 2     
+n                    | int        | PARAM          | somaAte      | 16       | 1        | nao     | sim     | 1     
+resultado            | int        | VAR_LOCAL      | main         | 20       | 1        | nao     | nao     | 18    
+n                    | int        | VAR_LOCAL      | main         | 19       | 1        | nao     | nao     | 17    
+--------------------------------------------------------------------------------------------------------------------------
+Proxima posicao livre para variaveis: mem[21]
+--------------------------------------------------------------------------------------------------------------------------
+
+
+================================================================================
+                      ARVORE SINTATICA ABSTRATA (AST)
+================================================================================
+[int] Function
+  [somaAte] (function)
+    [int] Var
+      [n] (declaration)
+    Compound Statement
+      [int] Var
+        [i] (declaration)
+      [int] Var
+        [soma] (declaration)
+      Assign (=)
+        [i] (access)
+        Const: 1
+      Assign (=)
+        [soma] (access)
+        Const: 0
+      While
+        Op: <=
+          [i] (access)
+          [n] (access)
+        Compound Statement
+          Assign (=)
+            [soma] (access)
+            Op: +
+              [soma] (access)
+              [i] (access)
+          Assign (=)
+            [i] (access)
+            Op: +
+              [i] (access)
+              Const: 1
+      Return
+        [soma] (access)
+[void] Function
+  [main] (function)
+    Compound Statement
+      [int] Var
+        [n] (declaration)
+      [int] Var
+        [resultado] (declaration)
+      Assign (=)
+        [n] (access)
+        Call: input()
+      Assign (=)
+        [resultado] (access)
+        Call: somaAte()
+          [n] (access)
+      Call: output()
+        [resultado] (access)
+================================================================================
+
+Arquivo GraphViz gerado: ast.dot
+Para gerar a imagem, execute:
+   dot -Tpng ast.dot -o ast.png
+   dot -Tsvg ast.dot -o ast.svg (recomendado)
+
+Código Assembly gerado com sucesso: assembly_customizado.txt
+Binario gerado com sucesso: codigo_binario.txt

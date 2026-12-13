@@ -1,0 +1,12 @@
+void main(void) {
+    output(0);
+    output(1);
+    output(16383);
+    output(16384);
+    output(32767);
+    output(65537);
+    output(99999999);
+    output(2147483647);
+    output(2147483648);
+    output(4294967295);
+}

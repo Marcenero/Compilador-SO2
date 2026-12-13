@@ -1,0 +1,36 @@
+int vet[10];
+
+int busca(int a[], int tamanho, int valor) {
+    int i;
+
+    i = 0;
+
+    while (i < tamanho) {
+        if (a[i] == valor) {
+            return i;
+        }
+
+        i = i + 1;
+    }
+
+    return 11;
+}
+
+void main(void) {
+    int i;
+    int valor;
+    int posicao;
+
+    i = 0;
+
+    while (i < 10) {
+        vet[i] = input();
+        i = i + 1;
+    }
+
+    valor = input();
+
+    posicao = busca(vet, 10, valor);
+
+    output(posicao);
+}

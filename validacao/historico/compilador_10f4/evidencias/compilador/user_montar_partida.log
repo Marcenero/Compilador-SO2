@@ -1,0 +1,2 @@
+C:\Users\ohnom\AppData\Local\Temp\FPGA_10F4C_6gyq3uah\montar_perfil.exe user-so C:\Users\ohnom\AppData\Local\Temp\FPGA_10F4C_6gyq3uah\user_montar_partida.asm C:\Users\ohnom\AppData\Local\Temp\FPGA_10F4C_6gyq3uah\user_montar_partida.bin
+ERRO MONTAGEM: C:\Users\ohnom\AppData\Local\Temp\FPGA_10F4C_6gyq3uah\user_montar_partida.asm:1: instrucao privilegiada em user-so 'iniciar_usuario'.

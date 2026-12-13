@@ -1,0 +1,2 @@
+C:\Users\ohnom\AppData\Local\Temp\FPGA_10F3A_998y40ky\montar.exe C:\Users\ohnom\OneDrive\Desktop\ProjetoCompiladoresAtualizado\etapa10f\10f3\evidencias\bloco_a\montagem_rotulo_fim.asm C:\Users\ohnom\AppData\Local\Temp\FPGA_10F3A_998y40ky\rotulo_fim.bin
+ERRO MONTAGEM: C:\Users\ohnom\OneDrive\Desktop\ProjetoCompiladoresAtualizado\etapa10f\10f3\evidencias\bloco_a\montagem_rotulo_fim.asm:1: alvo de salto fora do codigo 'fim'.

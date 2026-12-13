@@ -1,0 +1,2 @@
+C:\Users\ohnom\AppData\Local\Temp\FPGA_10F4C__flpkl8z\montar_perfil.exe kernel-so C:\Users\ohnom\AppData\Local\Temp\FPGA_10F4C__flpkl8z\syscall_kernel.asm C:\Users\ohnom\AppData\Local\Temp\FPGA_10F4C__flpkl8z\syscall_kernel.bin
+ERRO MONTAGEM: C:\Users\ohnom\AppData\Local\Temp\FPGA_10F4C__flpkl8z\syscall_kernel.asm:408: instrucao fora do contrato kernel-so 'syscall'.

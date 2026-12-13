@@ -1,0 +1,1 @@
+gcc -std=gnu11 -Wall -Wno-unused-function -o C:\Users\ohnom\AppData\Local\Temp\FPGA_10F3A_998y40ky\cminus.exe lex.yy.c cminus.tab.c parser_context.c code_generator.c geradorAssembly.c geradorBinario.c

@@ -1,0 +1,64 @@
+C:\Users\ohnom\AppData\Local\Temp\FPGA_10F3B_n2zyiein\cminus.exe C:\Users\ohnom\OneDrive\Desktop\ProjetoCompiladoresAtualizado\etapa10f\10f1\testes\sondas\aninhada.cm
+Analise sintatica concluida com sucesso!
+Analise semantica: Nenhum erro encontrado.
+
+--------------------------------------------------------------------------------------------------------------------------
+|                                      TABELA DE SIMBOLOS DO COMPILADOR C-MINUS                                          |
+--------------------------------------------------------------------------------------------------------------------------
+NOME                 | TIPO       | CATEGORIA      | ESCOPO       | END      | TAM_MEM  | ARRAY   | PARAM   | LINHA 
+--------------------------------------------------------------------------------------------------------------------------
+main                 | void       | FUNC           | global       | -        | 0        | nao     | nao     | 9     
+par                  | int        | FUNC           | global       | -        | 0        | nao     | nao     | 5     
+id                   | int        | FUNC           | global       | -        | 0        | nao     | nao     | 1     
+output               | void       | FUNC           | global       | -        | 0        | nao     | nao     | 0     
+input                | int        | FUNC           | global       | -        | 0        | nao     | nao     | 0     
+n                    | int        | PARAM          | id           | 16       | 1        | nao     | sim     | 1     
+b                    | int        | PARAM          | par          | 18       | 1        | nao     | sim     | 5     
+a                    | int        | PARAM          | par          | 17       | 1        | nao     | sim     | 5     
+--------------------------------------------------------------------------------------------------------------------------
+Proxima posicao livre para variaveis: mem[19]
+--------------------------------------------------------------------------------------------------------------------------
+
+
+================================================================================
+                      ARVORE SINTATICA ABSTRATA (AST)
+================================================================================
+[int] Function
+  [id] (function)
+    [int] Var
+      [n] (declaration)
+    Compound Statement
+      Return
+        Op: +
+          [n] (access)
+          Const: 1
+[int] Function
+  [par] (function)
+    [int] Var
+      [a] (declaration)
+    [int] Var
+      [b] (declaration)
+    Compound Statement
+      Return
+        Op: +
+          Op: *
+            [a] (access)
+            Const: 10
+          [b] (access)
+[void] Function
+  [main] (function)
+    Compound Statement
+      Call: output()
+        Call: par()
+          Const: 4
+          Call: id()
+            Const: 9
+================================================================================
+
+Arquivo GraphViz gerado: ast.dot
+Para gerar a imagem, execute:
+   dot -Tpng ast.dot -o ast.png
+   dot -Tsvg ast.dot -o ast.svg (recomendado)
+
+Código Assembly gerado com sucesso: assembly_customizado.txt
+Binario gerado com sucesso: codigo_binario.txt

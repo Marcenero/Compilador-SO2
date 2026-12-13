@@ -1,0 +1,100 @@
+int mascara;
+int ids[10];
+
+int quantidade(void) {
+    int valor;
+    while (1) {
+        kfase(1, 0);
+        valor = input();
+        if (valor >= 1)
+            if (valor <= 10)
+                return valor;
+        kfase(3, 0);
+        input();
+    }
+    return 0;
+}
+
+void selecionar(int total) {
+    int pid;
+    int id;
+    int bit;
+
+    mascara = 0;
+    pid = 0;
+    bit = 1;
+    while (pid < total) {
+        kfase(2, pid);
+        id = input();
+        if (id < 1) {
+            kfase(3, 0);
+            input();
+        } else {
+            if (id > 10) {
+                kfase(3, 0);
+                input();
+            } else {
+                ids[pid] = id;
+                kpreparar(16 * pid + id);
+                mascara = mascara + bit;
+                bit = bit * 2;
+                pid = pid + 1;
+            }
+        }
+    }
+}
+
+void apresentar(int pid) {
+    int meta;
+    int contagem;
+    int dados;
+    int indice;
+    int endereco;
+
+    meta = kler(896 + pid);
+    contagem = meta % 128;
+    dados = 16 * ids[pid] + pid;
+    if (contagem == 0) {
+        kfase(6, dados);
+        input();
+    } else {
+        if (meta >= 128) {
+            kfase(7, dados);
+            input();
+        }
+        dados = dados + 256 * contagem;
+        indice = 0;
+        endereco = 256 + 64 * pid;
+        while (indice < contagem) {
+            kfase(5, dados + 32768 * indice);
+            output(kler(endereco));
+            indice = indice + 1;
+            endereco = endereco + 1;
+        }
+    }
+}
+
+void retomar(void) {
+    int restantes;
+    int pid;
+
+    restantes = mascara;
+    pid = 0;
+    while (restantes != 0) {
+        if (restantes % 2 == 1)
+            apresentar(pid);
+        restantes = restantes / 2;
+        pid = pid + 1;
+    }
+    kfase(8, 0);
+    input();
+}
+
+void main(void) {
+    while (1) {
+        selecionar(quantidade());
+        kfase(4, 0);
+        kpublicar(mascara);
+        kiniciar();
+    }
+}

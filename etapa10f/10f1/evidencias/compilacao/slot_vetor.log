@@ -1,0 +1,26 @@
+C:\Users\ohnom\AppData\Local\Temp\comp_10f1_8d22jwm2\cminus.exe --data-slot p0 C:\Users\ohnom\OneDrive\Desktop\ProjetoCompiladoresAtualizado\algoritmos\busca.cm
+Analise sintatica concluida com sucesso!
+
+--------------------------------------------------------------------------------------------------------------------------
+|                                      TABELA DE SIMBOLOS DO COMPILADOR C-MINUS                                          |
+--------------------------------------------------------------------------------------------------------------------------
+NOME                 | TIPO       | CATEGORIA      | ESCOPO       | END      | TAM_MEM  | ARRAY   | PARAM   | LINHA 
+--------------------------------------------------------------------------------------------------------------------------
+main                 | void       | FUNC           | global       | -        | 0        | nao     | nao     | 19    
+busca                | int        | FUNC           | global       | -        | 0        | nao     | nao     | 3     
+vet                  | int[]      | ARRAY_GLOBAL   | global       | -        | 10       | sim     | nao     | 1     
+output               | void       | FUNC           | global       | -        | 0        | nao     | nao     | 0     
+input                | int        | FUNC           | global       | -        | 0        | nao     | nao     | 0     
+i                    | int        | VAR_LOCAL      | busca        | 10       | 1        | nao     | nao     | 4     
+valor                | int        | PARAM          | busca        | 9        | 1        | nao     | sim     | 3     
+tamanho              | int        | PARAM          | busca        | 8        | 1        | nao     | sim     | 3     
+a                    | int[]      | PARAM_ARRAY    | busca        | -        | 1        | sim     | sim     | 3     
+posicao              | int        | VAR_LOCAL      | main         | 13       | 1        | nao     | nao     | 22    
+valor                | int        | VAR_LOCAL      | main         | 12       | 1        | nao     | nao     | 21    
+i                    | int        | VAR_LOCAL      | main         | 11       | 1        | nao     | nao     | 20    
+--------------------------------------------------------------------------------------------------------------------------
+Proxima posicao livre para variaveis: mem[14]
+--------------------------------------------------------------------------------------------------------------------------
+
+Erro: vetores nao sao suportados com --data-slot.
+Erro: vetores nao sao suportados com --data-slot.

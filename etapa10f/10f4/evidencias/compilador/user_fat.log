@@ -1,0 +1,79 @@
+C:\Users\ohnom\AppData\Local\Temp\FPGA_10F4C__flpkl8z\cminus.exe --profile user-so C:\Users\ohnom\OneDrive\Desktop\ProjetoCompiladoresAtualizado\etapa10f\10f2\fontes\fat.cm
+Analise sintatica concluida com sucesso!
+Analise semantica: Nenhum erro encontrado.
+
+--------------------------------------------------------------------------------------------------------------------------
+|                                      TABELA DE SIMBOLOS DO COMPILADOR C-MINUS                                          |
+--------------------------------------------------------------------------------------------------------------------------
+NOME                 | TIPO       | CATEGORIA      | ESCOPO       | END      | TAM_MEM  | ARRAY   | PARAM   | LINHA 
+--------------------------------------------------------------------------------------------------------------------------
+main                 | int        | FUNC           | global       | -        | 0        | nao     | nao     | 11    
+fatorial             | int        | FUNC           | global       | -        | 0        | nao     | nao     | 1     
+output               | void       | FUNC           | global       | -        | 0        | nao     | nao     | 0     
+input                | int        | FUNC           | global       | -        | 0        | nao     | nao     | 0     
+n                    | int        | PARAM          | fatorial     | 16       | 1        | nao     | sim     | 1     
+fat                  | int        | VAR_LOCAL      | main         | 18       | 1        | nao     | nao     | 14    
+n                    | int        | VAR_LOCAL      | main         | 17       | 1        | nao     | nao     | 13    
+--------------------------------------------------------------------------------------------------------------------------
+Proxima posicao livre para variaveis: mem[19]
+--------------------------------------------------------------------------------------------------------------------------
+
+
+================================================================================
+                      ARVORE SINTATICA ABSTRATA (AST)
+================================================================================
+[int] Function
+  [fatorial] (function)
+    [int] Var
+      [n] (declaration)
+    Compound Statement
+      If
+        Op: <=
+          [n] (access)
+          Const: 1
+        Return
+          Const: 1
+        Compound Statement
+          Return
+            Op: *
+              [n] (access)
+              Call: fatorial()
+                Op: -
+                  [n] (access)
+                  Const: 1
+[int] Function
+  [main] (function)
+    Compound Statement
+      [int] Var
+        [n] (declaration)
+      [int] Var
+        [fat] (declaration)
+      Assign (=)
+        [n] (access)
+        Call: input()
+      If
+        Op: <=
+          [n] (access)
+          Const: 12
+        Compound Statement
+          Assign (=)
+            [fat] (access)
+            Call: fatorial()
+              [n] (access)
+          Call: output()
+            [fat] (access)
+        Call: output()
+          Op: +
+            Op: *
+              Const: 8192
+              Const: 8
+            Const: 1
+================================================================================
+
+Arquivo GraphViz gerado: ast.dot
+Para gerar a imagem, execute:
+   dot -Tpng ast.dot -o ast.png
+   dot -Tsvg ast.dot -o ast.svg (recomendado)
+
+Código Assembly gerado com sucesso: assembly_customizado.txt
+Binario gerado com sucesso: codigo_binario.txt

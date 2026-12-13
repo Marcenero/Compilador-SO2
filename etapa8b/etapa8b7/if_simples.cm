@@ -1,0 +1,1 @@
+void main(void) { int resultado; resultado = 0; if (2 < 3) resultado = 7; }

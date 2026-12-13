@@ -1,0 +1,435 @@
+[
+  {
+    "nome": "literal_excede",
+    "retorno": 1,
+    "passou": true
+  },
+  {
+    "nome": "literal_gigante",
+    "retorno": 1,
+    "passou": true
+  },
+  {
+    "nome": "caractere",
+    "retorno": 1,
+    "passou": true
+  },
+  {
+    "nome": "comentario",
+    "retorno": 1,
+    "passou": true
+  },
+  {
+    "nome": "sintaxe",
+    "retorno": 1,
+    "passou": true
+  },
+  {
+    "nome": "semantica",
+    "retorno": 1,
+    "passou": true
+  },
+  {
+    "nome": "sem_main",
+    "retorno": 1,
+    "passou": true
+  },
+  {
+    "nome": "ir_atribuicao",
+    "retorno": 1,
+    "passou": true
+  },
+  {
+    "nome": "opcode",
+    "retorno": 1,
+    "passou": true
+  },
+  {
+    "nome": "reg_vazio",
+    "retorno": 1,
+    "passou": true
+  },
+  {
+    "nome": "reg_excede",
+    "retorno": 1,
+    "passou": true
+  },
+  {
+    "nome": "imm14_excede",
+    "retorno": 1,
+    "passou": true
+  },
+  {
+    "nome": "imm14_negativo",
+    "retorno": 1,
+    "passou": true
+  },
+  {
+    "nome": "imm14_desloca",
+    "retorno": 1,
+    "passou": true
+  },
+  {
+    "nome": "imm20_excede",
+    "retorno": 1,
+    "passou": true
+  },
+  {
+    "nome": "endereco_privado",
+    "retorno": 1,
+    "passou": true
+  },
+  {
+    "nome": "imm26_excede",
+    "retorno": 1,
+    "passou": true
+  },
+  {
+    "nome": "branch_atras",
+    "retorno": 1,
+    "passou": true
+  },
+  {
+    "nome": "branch_negativo",
+    "retorno": 1,
+    "passou": true
+  },
+  {
+    "nome": "branch_fora",
+    "retorno": 1,
+    "passou": true
+  },
+  {
+    "nome": "branch_inexistente",
+    "retorno": 1,
+    "passou": true
+  },
+  {
+    "nome": "jump_fora",
+    "retorno": 1,
+    "passou": true
+  },
+  {
+    "nome": "jal_fora",
+    "retorno": 1,
+    "passou": true
+  },
+  {
+    "nome": "rotulo_fim",
+    "retorno": 1,
+    "passou": true
+  },
+  {
+    "nome": "codigo_excede",
+    "retorno": 1,
+    "passou": true
+  },
+  {
+    "nome": "codigo_1024",
+    "retorno": 0,
+    "passou": true
+  },
+  {
+    "nome": "codigo_intermediario.txt",
+    "retorno": 1,
+    "passou": true
+  },
+  {
+    "nome": "assembly_customizado.txt",
+    "retorno": 1,
+    "passou": true
+  },
+  {
+    "nome": "codigo_binario.txt",
+    "retorno": 1,
+    "passou": true
+  },
+  {
+    "nome": "literais",
+    "opcoes": [],
+    "esperado": [
+      0,
+      1,
+      16383,
+      16384,
+      32767,
+      65537,
+      99999999,
+      2147483647,
+      2147483648,
+      4294967295
+    ],
+    "passou": true,
+    "motivo": "ENCERROU",
+    "processos": [
+      {
+        "inputs": 0,
+        "profundidade": 0,
+        "chamadas": 0,
+        "piso_pilha": 256,
+        "overflow_alu": 4,
+        "underflow_alu": 0,
+        "rem_executados": 0,
+        "contagem": 10,
+        "overflow_buffer": 0,
+        "saidas": [
+          0,
+          1,
+          16383,
+          16384,
+          32767,
+          65537,
+          99999999,
+          2147483647,
+          2147483648,
+          4294967295
+        ],
+        "dados_diretos": [],
+        "vetor": [],
+        "pilha": []
+      }
+    ],
+    "eventos": [
+      "ALU_OVER PC 22 OP 12 A 99999744 B 8192 EXATO 819197902848 MOD32 3154116608",
+      "ENCERROU PID 0 PC 41 OP 35 SP 155 RET 0"
+    ],
+    "pc_fim": 32,
+    "instrucoes_executadas": 41,
+    "ciclos": 52,
+    "irqs": 0,
+    "cargas": 1,
+    "encerramentos": 1
+  },
+  {
+    "nome": "relacoes",
+    "opcoes": [],
+    "esperado": [
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      8,
+      10
+    ],
+    "passou": true,
+    "motivo": "ENCERROU",
+    "processos": [
+      {
+        "inputs": 0,
+        "profundidade": 1,
+        "chamadas": 1,
+        "piso_pilha": 154,
+        "overflow_alu": 3,
+        "underflow_alu": 0,
+        "rem_executados": 0,
+        "contagem": 9,
+        "overflow_buffer": 0,
+        "saidas": [
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          0,
+          8,
+          10
+        ],
+        "dados_diretos": [
+          0,
+          1,
+          16,
+          17,
+          18
+        ],
+        "vetor": [],
+        "pilha": [
+          154,
+          155
+        ]
+      }
+    ],
+    "eventos": [
+      "ALU_OVER PC 57 OP 12 A 2147483648 B 8192 EXATO 17592186044416 MOD32 0",
+      "JAL PID 0 PC 76 ALVO 2 A0 7 A1 7 A2 0",
+      "ENCERROU PID 0 PC 107 OP 35 SP 155 RET 1"
+    ],
+    "pc_fim": 32,
+    "instrucoes_executadas": 89,
+    "ciclos": 107,
+    "irqs": 0,
+    "cargas": 1,
+    "encerramentos": 1
+  },
+  {
+    "nome": "relacoes_contextos",
+    "opcoes": [],
+    "esperado": [
+      41,
+      41,
+      41,
+      41,
+      14,
+      14,
+      14,
+      14,
+      50,
+      50,
+      50,
+      50
+    ],
+    "passou": true,
+    "motivo": "ENCERROU",
+    "processos": [
+      {
+        "inputs": 0,
+        "profundidade": 2,
+        "chamadas": 39,
+        "piso_pilha": 149,
+        "overflow_alu": 2,
+        "underflow_alu": 0,
+        "rem_executados": 0,
+        "contagem": 12,
+        "overflow_buffer": 0,
+        "saidas": [
+          41,
+          41,
+          41,
+          41,
+          14,
+          14,
+          14,
+          14,
+          50,
+          50,
+          50,
+          50
+        ],
+        "dados_diretos": [
+          0,
+          1,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32
+        ],
+        "vetor": [],
+        "pilha": [
+          149,
+          150,
+          151,
+          152,
+          153,
+          154,
+          155
+        ]
+      }
+    ],
+    "eventos": [
+      "JAL PID 0 PC 772 ALVO 127 A0 7 A1 7 A2 0",
+      "JAL PID 0 PC 297 ALVO 2 A0 1 A1 7 A2 0",
+      "JAL PID 0 PC 333 ALVO 2 A0 0 A1 7 A2 0",
+      "JAL PID 0 PC 377 ALVO 2 A0 0 A1 7 A2 0",
+      "ALU_OVER PC 777 OP 12 A 2147483648 B 8192 EXATO 17592186044416 MOD32 0",
+      "ENCERROU PID 0 PC 787 OP 35 SP 155 RET 1"
+    ],
+    "pc_fim": 32,
+    "instrucoes_executadas": 2250,
+    "ciclos": 2926,
+    "irqs": 0,
+    "cargas": 1,
+    "encerramentos": 1
+  },
+  {
+    "nome": "literal_16384",
+    "opcoes": [],
+    "esperado": [
+      16384
+    ],
+    "passou": true,
+    "motivo": "ENCERROU",
+    "processos": [
+      {
+        "inputs": 0,
+        "profundidade": 0,
+        "chamadas": 0,
+        "piso_pilha": 256,
+        "overflow_alu": 0,
+        "underflow_alu": 0,
+        "rem_executados": 0,
+        "contagem": 1,
+        "overflow_buffer": 0,
+        "saidas": [
+          16384
+        ],
+        "dados_diretos": [],
+        "vetor": [],
+        "pilha": []
+      }
+    ],
+    "eventos": [
+      "ENCERROU PID 0 PC 5 OP 35 SP 155 RET 0"
+    ],
+    "pc_fim": 32,
+    "instrucoes_executadas": 5,
+    "ciclos": 7,
+    "irqs": 0,
+    "cargas": 1,
+    "encerramentos": 1
+  },
+  {
+    "nome": "relacional_valor",
+    "opcoes": [],
+    "esperado": [
+      1
+    ],
+    "passou": true,
+    "motivo": "ENCERROU",
+    "processos": [
+      {
+        "inputs": 0,
+        "profundidade": 0,
+        "chamadas": 0,
+        "piso_pilha": 256,
+        "overflow_alu": 0,
+        "underflow_alu": 0,
+        "rem_executados": 0,
+        "contagem": 1,
+        "overflow_buffer": 0,
+        "saidas": [
+          1
+        ],
+        "dados_diretos": [
+          16
+        ],
+        "vetor": [],
+        "pilha": []
+      }
+    ],
+    "eventos": [
+      "ENCERROU PID 0 PC 12 OP 35 SP 155 RET 0"
+    ],
+    "pc_fim": 32,
+    "instrucoes_executadas": 10,
+    "ciclos": 13,
+    "irqs": 0,
+    "cargas": 1,
+    "encerramentos": 1
+  }
+]

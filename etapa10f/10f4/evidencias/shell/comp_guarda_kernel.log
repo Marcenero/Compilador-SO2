@@ -1,0 +1,71 @@
+C:\Users\ohnom\AppData\Local\Temp\FPGA_10F4S_4xq_imv2\cminus.exe --profile kernel-so --kernel-link C:\Users\ohnom\OneDrive\Desktop\ProjetoCompiladoresAtualizado\etapa10f\10f4\fontes\vetores.asm C:\Users\ohnom\OneDrive\Desktop\ProjetoCompiladoresAtualizado\etapa10f\10f4\testes\guarda_kernel.cm
+Analise sintatica concluida com sucesso!
+Analise semantica: Nenhum erro encontrado.
+
+--------------------------------------------------------------------------------------------------------------------------
+|                                      TABELA DE SIMBOLOS DO COMPILADOR C-MINUS                                          |
+--------------------------------------------------------------------------------------------------------------------------
+NOME                 | TIPO       | CATEGORIA      | ESCOPO       | END      | TAM_MEM  | ARRAY   | PARAM   | LINHA 
+--------------------------------------------------------------------------------------------------------------------------
+main                 | void       | FUNC           | global       | -        | 0        | nao     | nao     | 13    
+retomar              | void       | FUNC           | global       | -        | 0        | nao     | nao     | 10    
+crescer              | void       | FUNC           | global       | -        | 0        | nao     | nao     | 3     
+assinatura           | int        | VAR_GLOBAL     | global       | 16       | 1        | nao     | nao     | 1     
+kler                 | int        | -              | -            | -        | 0        | nao     | nao     | 0     
+kiniciar             | void       | -              | -            | -        | 0        | nao     | nao     | 0     
+kfase                | void       | -              | -            | -        | 0        | nao     | nao     | 0     
+kpublicar            | void       | -              | -            | -        | 0        | nao     | nao     | 0     
+kpreparar            | void       | -              | -            | -        | 0        | nao     | nao     | 0     
+output               | void       | FUNC           | global       | -        | 0        | nao     | nao     | 0     
+input                | int        | FUNC           | global       | -        | 0        | nao     | nao     | 0     
+vetor                | int[]      | ARRAY_LOCAL    | crescer      | -        | 40       | sim     | nao     | 4     
+nivel                | int        | PARAM          | crescer      | 17       | 1        | nao     | sim     | 3     
+--------------------------------------------------------------------------------------------------------------------------
+Proxima posicao livre para variaveis: mem[18]
+--------------------------------------------------------------------------------------------------------------------------
+
+
+================================================================================
+                      ARVORE SINTATICA ABSTRATA (AST)
+================================================================================
+[int] Var
+  [assinatura] (declaration)
+[void] Function
+  [crescer] (function)
+    [int] Var
+      [nivel] (declaration)
+    Compound Statement
+      [int] Array
+        [vetor] (array)
+          Const: 40
+      Assign (=)
+        [vetor] (array)
+          Const: 0
+        [nivel] (access)
+      Call: crescer()
+        Op: +
+          [nivel] (access)
+          Const: 1
+      Call: output()
+        [vetor] (array)
+          Const: 0
+[void] Function
+  [retomar] (function)
+    Compound Statement
+[void] Function
+  [main] (function)
+    Compound Statement
+      Assign (=)
+        [assinatura] (access)
+        Const: 77
+      Call: crescer()
+        Const: 1
+================================================================================
+
+Arquivo GraphViz gerado: ast.dot
+Para gerar a imagem, execute:
+   dot -Tpng ast.dot -o ast.png
+   dot -Tsvg ast.dot -o ast.svg (recomendado)
+
+Código Assembly gerado com sucesso: assembly_customizado.txt
+Binario gerado com sucesso: codigo_binario.txt

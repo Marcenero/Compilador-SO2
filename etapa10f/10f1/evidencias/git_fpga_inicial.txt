@@ -1,0 +1,4 @@
+﻿Diretorio: C:\Users\ohnom\OneDrive\Desktop\Unifesp\Lab. CD\FPGA
+Presenca de .git: False
+fatal: not a git repository (or any of the parent directories): .git
+fatal: not a git repository (or any of the parent directories): .git

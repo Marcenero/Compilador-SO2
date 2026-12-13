@@ -1,0 +1,63 @@
+Reading C:/intelFPGA_lite/19.1/modelsim_ase/tcl/vsim/pref.tcl
+
+# 10.5b
+
+# vsim -c -lib work tb_8b8 "+len=21" "+epc=83" "+valor=12" "+tem=1" "+jumpr=1" "+jump=1" "+memaddr=-1" "+memval=0" -do "run -all; quit -f" 
+# Start time: 17:21:22 on Nov 16,2026
+# Loading sv_std.std
+# Loading work.tb_8b8
+# Loading work.ProcessadorVerilog
+# Loading work.divisorDeFrequencia
+# Loading work.TemporizadorQuantum
+# Loading work.moduloPC
+# Loading work.somador1
+# Loading work.memoriaInstrucoes
+# Loading work.ControladorBoot
+# Loading work.HDSimulado
+# Loading work.carregadorProgramas
+# Loading work.BiosROM
+# Loading work.SeletorInstrucoes
+# Loading work.moduloDebounce
+# Loading work.unidadeDeControle
+# Loading work.controleEncerramento
+# Loading work.moduloEntrada
+# Loading work.extensorDeSinal
+# Loading work.MUXReg
+# Loading work.bancoDeRegistradores
+# Loading work.moduloSaida
+# Loading work.DecodificadorBCD
+# Loading work.MUX
+# Loading work.MUX0
+# Loading work.ula
+# Loading work.somadorBranch
+# Loading work.MemoriaDados
+# Loading work.escalonadorRoundRobin
+# Loading work.gerenciadorContextos
+# Loading work.memoriaContextos
+# run -all
+# EXEC PC=64 op=47d0009b t61=155 t62=0 t63=0
+# EXEC PC=65 op=7c00004d t61=155 t62=0 t63=0
+# EXEC PC=77 op=44000006 t61=155 t62=0 t63=0
+# EXEC PC=78 op=4c000000 t61=155 t62=0 t63=0
+# EXEC PC=79 op=84000042 t61=155 t62=0 t63=80
+# EXEC PC=66 op=57ff4000 t61=155 t62=0 t63=80
+# EXEC PC=67 op=2fdf4001 t61=154 t62=0 t63=80
+# EXEC PC=68 op=48000000 t61=154 t62=0 t63=80
+# EXEC PC=69 op=4c000010 t61=154 t62=0 t63=80
+# EXEC PC=70 op=48000010 t61=154 t62=0 t63=80
+# EXEC PC=71 op=48100010 t61=154 t62=0 t63=80
+# EXEC PC=72 op=00300100 t61=154 t62=0 t63=80
+# EXEC PC=73 op=63e0c000 t61=154 t62=12 t63=80
+# EXEC PC=74 op=2bdf4001 t61=155 t62=12 t63=80
+# EXEC PC=75 op=53ff4000 t61=155 t62=12 t63=80
+# EXEC PC=76 op=83f00000 t61=155 t62=12 t63=80
+# JUMPR auxiliar destino=80
+# EXEC PC=80 op=604f8000 t61=155 t62=12 t63=80
+# EXEC PC=81 op=63e10000 t61=155 t62=12 t63=80
+# EXEC PC=82 op=7c000053 t61=155 t62=12 t63=80
+# TRAP SYSCALL 4 PC=83 t62=12 t63=80 jumpR=1 IRQ=7 ERET=8
+# PASSOU 8B8 P0 finalizado, modo kernel, instrucoes=19
+# ** Note: $finish    : C:/Users/ohnom/OneDrive/Desktop/ProjetoCompiladoresAtualizado/etapa8b/etapa8b8/tb_8b8.v(53)
+#    Time: 1926691 ns  Iteration: 0  Instance: /tb_8b8
+# End time: 17:21:23 on Nov 16,2026, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0

@@ -1,0 +1,116 @@
+C:\Users\ohnom\AppData\Local\Temp\FPGA_10F3B_55htd4lr\cminus.exe C:\Users\ohnom\OneDrive\Desktop\ProjetoCompiladoresAtualizado\etapa10f\10f3\testes\sondas\vetores_chamadas.cm
+Analise sintatica concluida com sucesso!
+Analise semantica: Nenhum erro encontrado.
+
+--------------------------------------------------------------------------------------------------------------------------
+|                                      TABELA DE SIMBOLOS DO COMPILADOR C-MINUS                                          |
+--------------------------------------------------------------------------------------------------------------------------
+NOME                 | TIPO       | CATEGORIA      | ESCOPO       | END      | TAM_MEM  | ARRAY   | PARAM   | LINHA 
+--------------------------------------------------------------------------------------------------------------------------
+main                 | void       | FUNC           | global       | -        | 0        | nao     | nao     | 18    
+rec                  | int        | FUNC           | global       | -        | 0        | nao     | nao     | 6     
+guardar              | int        | FUNC           | global       | -        | 0        | nao     | nao     | 1     
+output               | void       | FUNC           | global       | -        | 0        | nao     | nao     | 0     
+input                | int        | FUNC           | global       | -        | 0        | nao     | nao     | 0     
+v                    | int        | PARAM          | guardar      | 17       | 1        | nao     | sim     | 1     
+a                    | int[]      | PARAM_ARRAY    | guardar      | 16       | 1        | sim     | sim     | 1     
+soma                 | int        | VAR_LOCAL      | rec          | 20       | 1        | nao     | nao     | 8     
+local                | int[]      | ARRAY_LOCAL    | rec          | -        | 1        | sim     | nao     | 7     
+pai                  | int[]      | PARAM_ARRAY    | rec          | 19       | 1        | sim     | sim     | 6     
+n                    | int        | PARAM          | rec          | 18       | 1        | nao     | sim     | 6     
+v                    | int[]      | ARRAY_LOCAL    | main         | -        | 1        | sim     | nao     | 19    
+--------------------------------------------------------------------------------------------------------------------------
+Proxima posicao livre para variaveis: mem[21]
+--------------------------------------------------------------------------------------------------------------------------
+
+
+================================================================================
+                      ARVORE SINTATICA ABSTRATA (AST)
+================================================================================
+[int] Function
+  [guardar] (function)
+    [int] Array
+      [a] (array)
+    [int] Var
+      [v] (declaration)
+    Compound Statement
+      Assign (=)
+        [a] (array)
+          Const: 0
+        [v] (access)
+      Return
+        [a] (array)
+          Const: 0
+[int] Function
+  [rec] (function)
+    [int] Var
+      [n] (declaration)
+    [int] Array
+      [pai] (array)
+    Compound Statement
+      [int] Array
+        [local] (array)
+          Const: 1
+      [int] Var
+        [soma] (declaration)
+      Assign (=)
+        [local] (array)
+          Const: 0
+        [n] (access)
+      If
+        Op: ==
+          [n] (access)
+          Const: 0
+        Compound Statement
+          Assign (=)
+            [pai] (array)
+              Const: 0
+            Const: 41
+          Return
+            [local] (array)
+              Const: 0
+      Assign (=)
+        [soma] (access)
+        Call: rec()
+          Op: -
+            [n] (access)
+            Const: 1
+          [local] (array)
+      Return
+        Op: +
+          [local] (array)
+            Const: 0
+          [soma] (access)
+[void] Function
+  [main] (function)
+    Compound Statement
+      [int] Array
+        [v] (array)
+          Const: 1
+      Assign (=)
+        [v] (array)
+          Const: 0
+        Const: 3
+      Call: output()
+        Call: guardar()
+          [v] (array)
+          Const: 7
+      Call: output()
+        [v] (array)
+          Const: 0
+      Call: output()
+        Call: rec()
+          Const: 3
+          [v] (array)
+      Call: output()
+        [v] (array)
+          Const: 0
+================================================================================
+
+Arquivo GraphViz gerado: ast.dot
+Para gerar a imagem, execute:
+   dot -Tpng ast.dot -o ast.png
+   dot -Tsvg ast.dot -o ast.svg (recomendado)
+
+Código Assembly gerado com sucesso: assembly_customizado.txt
+Binario gerado com sucesso: codigo_binario.txt

@@ -1,0 +1,25 @@
+int somaAte(int n) {
+    int i;
+    int soma;
+
+    i = 1;
+    soma = 0;
+
+    while (i <= n) {
+        soma = soma + i;
+        i = i + 1;
+    }
+
+    return soma;
+}
+
+void main(void) {
+    int n;
+    int resultado;
+
+    n = input();
+
+    resultado = somaAte(n);
+
+    output(resultado);
+}

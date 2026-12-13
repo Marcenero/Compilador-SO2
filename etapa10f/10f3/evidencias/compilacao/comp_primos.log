@@ -1,0 +1,126 @@
+C:\Users\ohnom\AppData\Local\Temp\FPGA_10F3D_fpu2wx8v\cminus.exe --profile user-so C:\Users\ohnom\OneDrive\Desktop\ProjetoCompiladoresAtualizado\etapa10f\10f2\fontes\primos.cm
+Analise sintatica concluida com sucesso!
+Analise semantica: Nenhum erro encontrado.
+
+--------------------------------------------------------------------------------------------------------------------------
+|                                      TABELA DE SIMBOLOS DO COMPILADOR C-MINUS                                          |
+--------------------------------------------------------------------------------------------------------------------------
+NOME                 | TIPO       | CATEGORIA      | ESCOPO       | END      | TAM_MEM  | ARRAY   | PARAM   | LINHA 
+--------------------------------------------------------------------------------------------------------------------------
+main                 | void       | FUNC           | global       | -        | 0        | nao     | nao     | 21    
+ehPrimo              | int        | FUNC           | global       | -        | 0        | nao     | nao     | 1     
+output               | void       | FUNC           | global       | -        | 0        | nao     | nao     | 0     
+input                | int        | FUNC           | global       | -        | 0        | nao     | nao     | 0     
+d                    | int        | VAR_LOCAL      | ehPrimo      | 17       | 1        | nao     | nao     | 2     
+n                    | int        | PARAM          | ehPrimo      | 16       | 1        | nao     | sim     | 1     
+quantidade           | int        | VAR_LOCAL      | main         | 20       | 1        | nao     | nao     | 24    
+i                    | int        | VAR_LOCAL      | main         | 19       | 1        | nao     | nao     | 23    
+n                    | int        | VAR_LOCAL      | main         | 18       | 1        | nao     | nao     | 22    
+--------------------------------------------------------------------------------------------------------------------------
+Proxima posicao livre para variaveis: mem[21]
+--------------------------------------------------------------------------------------------------------------------------
+
+
+================================================================================
+                      ARVORE SINTATICA ABSTRATA (AST)
+================================================================================
+[int] Function
+  [ehPrimo] (function)
+    [int] Var
+      [n] (declaration)
+    Compound Statement
+      [int] Var
+        [d] (declaration)
+      If
+        Op: <
+          [n] (access)
+          Const: 2
+        Compound Statement
+          Return
+            Const: 0
+      Assign (=)
+        [d] (access)
+        Const: 2
+      While
+        Op: <
+          [d] (access)
+          [n] (access)
+        Compound Statement
+          If
+            Op: ==
+              Op: ?
+                [n] (access)
+                [d] (access)
+              Const: 0
+            Compound Statement
+              Return
+                Const: 0
+          Assign (=)
+            [d] (access)
+            Op: +
+              [d] (access)
+              Const: 1
+      Return
+        Const: 1
+[void] Function
+  [main] (function)
+    Compound Statement
+      [int] Var
+        [n] (declaration)
+      [int] Var
+        [i] (declaration)
+      [int] Var
+        [quantidade] (declaration)
+      Assign (=)
+        [n] (access)
+        Call: input()
+      If
+        Op: <=
+          [n] (access)
+          Const: 128
+        Compound Statement
+          Assign (=)
+            [i] (access)
+            Const: 2
+          Assign (=)
+            [quantidade] (access)
+            Const: 0
+          While
+            Op: <=
+              [i] (access)
+              [n] (access)
+            Compound Statement
+              If
+                Op: ==
+                  Call: ehPrimo()
+                    [i] (access)
+                  Const: 1
+                Compound Statement
+                  Assign (=)
+                    [quantidade] (access)
+                    Op: +
+                      [quantidade] (access)
+                      Const: 1
+              Assign (=)
+                [i] (access)
+                Op: +
+                  [i] (access)
+                  Const: 1
+          Call: output()
+            [quantidade] (access)
+        Compound Statement
+          Call: output()
+            Op: +
+              Op: *
+                Const: 8192
+                Const: 8
+              Const: 1
+================================================================================
+
+Arquivo GraphViz gerado: ast.dot
+Para gerar a imagem, execute:
+   dot -Tpng ast.dot -o ast.png
+   dot -Tsvg ast.dot -o ast.svg (recomendado)
+
+Código Assembly gerado com sucesso: assembly_customizado.txt
+Binario gerado com sucesso: codigo_binario.txt

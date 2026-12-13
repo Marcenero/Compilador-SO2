@@ -1,0 +1,27 @@
+int fib(int n) {
+    int primeiro;
+    int segundo;
+
+    if (n <= 1) {
+        return n;
+    }
+
+    primeiro = fib(n - 1);
+    segundo = fib(n - 2);
+
+    return primeiro + segundo;
+}
+
+void main(void) {
+    int n;
+    int resultado;
+
+    n = input();
+
+    if (n <= 16) {
+        resultado = fib(n);
+        output(resultado);
+    } else {
+        output(8192 * 8 + 1);
+    }
+}

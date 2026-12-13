@@ -1,0 +1,2 @@
+C:\Users\ohnom\AppData\Local\Temp\FPGA_10F4C_6gyq3uah\cminus.exe --profile kernel-so --kernel-link C:\Users\ohnom\OneDrive\Desktop\ProcessadorSO_POST\CompiladorSO_BIOS\etapa10f\10f4\fontes\vetores.asm --data-slot p0 C:\Users\ohnom\AppData\Local\Temp\FPGA_10F4C_6gyq3uah\kernel_slot\teste.cm
+Erro: --data-slot exige perfil user.

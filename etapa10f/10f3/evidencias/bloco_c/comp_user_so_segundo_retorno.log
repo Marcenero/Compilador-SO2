@@ -1,0 +1,58 @@
+C:\Users\ohnom\AppData\Local\Temp\FPGA_10F3C_d6bmcxwj\cminus.exe --profile user-so C:\Users\ohnom\OneDrive\Desktop\ProjetoCompiladoresAtualizado\etapa10f\10f3\testes\sondas\main_caminhos.cm
+Analise sintatica concluida com sucesso!
+Analise semantica: Nenhum erro encontrado.
+
+--------------------------------------------------------------------------------------------------------------------------
+|                                      TABELA DE SIMBOLOS DO COMPILADOR C-MINUS                                          |
+--------------------------------------------------------------------------------------------------------------------------
+NOME                 | TIPO       | CATEGORIA      | ESCOPO       | END      | TAM_MEM  | ARRAY   | PARAM   | LINHA 
+--------------------------------------------------------------------------------------------------------------------------
+main                 | int        | FUNC           | global       | -        | 0        | nao     | nao     | 1     
+output               | void       | FUNC           | global       | -        | 0        | nao     | nao     | 0     
+input                | int        | FUNC           | global       | -        | 0        | nao     | nao     | 0     
+n                    | int        | VAR_LOCAL      | main         | 16       | 1        | nao     | nao     | 2     
+--------------------------------------------------------------------------------------------------------------------------
+Proxima posicao livre para variaveis: mem[17]
+--------------------------------------------------------------------------------------------------------------------------
+
+
+================================================================================
+                      ARVORE SINTATICA ABSTRATA (AST)
+================================================================================
+[int] Function
+  [main] (function)
+    Compound Statement
+      [int] Var
+        [n] (declaration)
+      Assign (=)
+        [n] (access)
+        Call: input()
+      If
+        Op: ==
+          [n] (access)
+          Const: 0
+        Compound Statement
+          Call: output()
+            Const: 10
+          Return
+            Const: 20
+      If
+        Op: ==
+          [n] (access)
+          Const: 1
+        Compound Statement
+          Call: output()
+            Const: 11
+          Return
+            Const: 21
+      Call: output()
+        Const: 12
+================================================================================
+
+Arquivo GraphViz gerado: ast.dot
+Para gerar a imagem, execute:
+   dot -Tpng ast.dot -o ast.png
+   dot -Tsvg ast.dot -o ast.svg (recomendado)
+
+Código Assembly gerado com sucesso: assembly_customizado.txt
+Binario gerado com sucesso: codigo_binario.txt

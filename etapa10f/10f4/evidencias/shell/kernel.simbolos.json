@@ -1,0 +1,282 @@
+{
+  "compilado": 279,
+  "ligacao": 49,
+  "total": 328,
+  "maior_pc": 327,
+  "ultimo_estatico": 39,
+  "simbolos": {
+    "_vetor_boot": 0,
+    "_vetor_retomada": 32,
+    "_vetor_irq": 40,
+    "_vetor_eret": 41,
+    "_kernel_boot": 42,
+    "_kernel_retomada": 45,
+    "quantidade": 49,
+    "_L0": 55,
+    "_L1": 59,
+    "_L4": 74,
+    "_L3": 74,
+    "_L2": 78,
+    "selecionar": 85,
+    "_L5": 99,
+    "_L6": 103,
+    "_L8": 112,
+    "_L9": 116,
+    "_L11": 120,
+    "_L12": 124,
+    "_L13": 152,
+    "_L10": 152,
+    "_L7": 153,
+    "apresentar": 156,
+    "_L14": 192,
+    "_L15": 196,
+    "_L17": 202,
+    "_L18": 220,
+    "_L19": 224,
+    "_L20": 248,
+    "_L16": 248,
+    "retomar": 251,
+    "_L21": 261,
+    "_L22": 265,
+    "_L24": 290,
+    "_L23": 301,
+    "main": 307,
+    "_L25": 307,
+    "_L26": 311,
+    "_L27": 322,
+    "_kernel_fim": 322,
+    "_kernel_pilha_sem_espaco": 323
+  },
+  "transferencias": [
+    {
+      "pc": 0,
+      "instrucao": "jump",
+      "alvo": 42
+    },
+    {
+      "pc": 32,
+      "instrucao": "jump",
+      "alvo": 45
+    },
+    {
+      "pc": 44,
+      "instrucao": "jump",
+      "alvo": 307
+    },
+    {
+      "pc": 47,
+      "instrucao": "jal",
+      "alvo": 251
+    },
+    {
+      "pc": 48,
+      "instrucao": "jump",
+      "alvo": 307
+    },
+    {
+      "pc": 50,
+      "instrucao": "bgt",
+      "alvo": 323
+    },
+    {
+      "pc": 52,
+      "instrucao": "blt",
+      "alvo": 323
+    },
+    {
+      "pc": 57,
+      "instrucao": "bne",
+      "alvo": 59
+    },
+    {
+      "pc": 58,
+      "instrucao": "jump",
+      "alvo": 78
+    },
+    {
+      "pc": 66,
+      "instrucao": "blt",
+      "alvo": 74
+    },
+    {
+      "pc": 69,
+      "instrucao": "bgt",
+      "alvo": 74
+    },
+    {
+      "pc": 77,
+      "instrucao": "jump",
+      "alvo": 55
+    },
+    {
+      "pc": 86,
+      "instrucao": "bgt",
+      "alvo": 323
+    },
+    {
+      "pc": 88,
+      "instrucao": "blt",
+      "alvo": 323
+    },
+    {
+      "pc": 101,
+      "instrucao": "blt",
+      "alvo": 103
+    },
+    {
+      "pc": 102,
+      "instrucao": "jump",
+      "alvo": 153
+    },
+    {
+      "pc": 110,
+      "instrucao": "blt",
+      "alvo": 112
+    },
+    {
+      "pc": 111,
+      "instrucao": "jump",
+      "alvo": 116
+    },
+    {
+      "pc": 115,
+      "instrucao": "jump",
+      "alvo": 152
+    },
+    {
+      "pc": 118,
+      "instrucao": "bgt",
+      "alvo": 120
+    },
+    {
+      "pc": 119,
+      "instrucao": "jump",
+      "alvo": 124
+    },
+    {
+      "pc": 123,
+      "instrucao": "jump",
+      "alvo": 152
+    },
+    {
+      "pc": 152,
+      "instrucao": "jump",
+      "alvo": 99
+    },
+    {
+      "pc": 157,
+      "instrucao": "bgt",
+      "alvo": 323
+    },
+    {
+      "pc": 159,
+      "instrucao": "blt",
+      "alvo": 323
+    },
+    {
+      "pc": 190,
+      "instrucao": "beq",
+      "alvo": 192
+    },
+    {
+      "pc": 191,
+      "instrucao": "jump",
+      "alvo": 196
+    },
+    {
+      "pc": 195,
+      "instrucao": "jump",
+      "alvo": 248
+    },
+    {
+      "pc": 198,
+      "instrucao": "blt",
+      "alvo": 202
+    },
+    {
+      "pc": 222,
+      "instrucao": "blt",
+      "alvo": 224
+    },
+    {
+      "pc": 223,
+      "instrucao": "jump",
+      "alvo": 248
+    },
+    {
+      "pc": 247,
+      "instrucao": "jump",
+      "alvo": 220
+    },
+    {
+      "pc": 252,
+      "instrucao": "bgt",
+      "alvo": 323
+    },
+    {
+      "pc": 254,
+      "instrucao": "blt",
+      "alvo": 323
+    },
+    {
+      "pc": 263,
+      "instrucao": "bne",
+      "alvo": 265
+    },
+    {
+      "pc": 264,
+      "instrucao": "jump",
+      "alvo": 301
+    },
+    {
+      "pc": 270,
+      "instrucao": "bne",
+      "alvo": 290
+    },
+    {
+      "pc": 272,
+      "instrucao": "bgt",
+      "alvo": 323
+    },
+    {
+      "pc": 274,
+      "instrucao": "blt",
+      "alvo": 323
+    },
+    {
+      "pc": 283,
+      "instrucao": "jal",
+      "alvo": 156
+    },
+    {
+      "pc": 300,
+      "instrucao": "jump",
+      "alvo": 261
+    },
+    {
+      "pc": 309,
+      "instrucao": "bne",
+      "alvo": 311
+    },
+    {
+      "pc": 310,
+      "instrucao": "jump",
+      "alvo": 322
+    },
+    {
+      "pc": 311,
+      "instrucao": "jal",
+      "alvo": 49
+    },
+    {
+      "pc": 315,
+      "instrucao": "jal",
+      "alvo": 85
+    },
+    {
+      "pc": 321,
+      "instrucao": "jump",
+      "alvo": 307
+    }
+  ]
+}

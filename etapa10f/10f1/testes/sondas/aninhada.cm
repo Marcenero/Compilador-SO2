@@ -1,0 +1,11 @@
+int id(int n) {
+    return n + 1;
+}
+
+int par(int a, int b) {
+    return a * 10 + b;
+}
+
+void main(void) {
+    output(par(4, id(9)));
+}

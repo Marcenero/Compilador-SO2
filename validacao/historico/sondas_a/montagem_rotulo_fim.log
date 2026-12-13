@@ -1,0 +1,2 @@
+C:\Users\ohnom\AppData\Local\Temp\FPGA_10F3A_8w65a4k5\montar.exe C:\Users\ohnom\OneDrive\Desktop\ProcessadorSO_POST\CompiladorSO_BIOS\validacao\historico\sondas_a\montagem_rotulo_fim.asm C:\Users\ohnom\AppData\Local\Temp\FPGA_10F3A_8w65a4k5\rotulo_fim.bin
+ERRO MONTAGEM: C:\Users\ohnom\OneDrive\Desktop\ProcessadorSO_POST\CompiladorSO_BIOS\validacao\historico\sondas_a\montagem_rotulo_fim.asm:1: alvo de salto fora do codigo 'fim'.

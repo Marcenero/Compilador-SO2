@@ -1,0 +1,19 @@
+C:\Users\ohnom\AppData\Local\Temp\FPGA_10F3B_55htd4lr\cminus.exe C:\Users\ohnom\AppData\Local\Temp\FPGA_10F3B_55htd4lr\neg_tipo_arg\tipo_arg.cm
+Analise sintatica concluida com sucesso!
+
+--------------------------------------------------------------------------------------------------------------------------
+|                                      TABELA DE SIMBOLOS DO COMPILADOR C-MINUS                                          |
+--------------------------------------------------------------------------------------------------------------------------
+NOME                 | TIPO       | CATEGORIA      | ESCOPO       | END      | TAM_MEM  | ARRAY   | PARAM   | LINHA 
+--------------------------------------------------------------------------------------------------------------------------
+main                 | void       | FUNC           | global       | -        | 0        | nao     | nao     | 1     
+f                    | int        | FUNC           | global       | -        | 0        | nao     | nao     | 1     
+output               | void       | FUNC           | global       | -        | 0        | nao     | nao     | 0     
+input                | int        | FUNC           | global       | -        | 0        | nao     | nao     | 0     
+a                    | int[]      | PARAM_ARRAY    | f            | 16       | 1        | sim     | sim     | 1     
+--------------------------------------------------------------------------------------------------------------------------
+Proxima posicao livre para variaveis: mem[17]
+--------------------------------------------------------------------------------------------------------------------------
+
+ERRO SEMANTICO: argumento com tipo invalido em 'f' - LINHA: 1
+ERRO SEMANTICO: quantidade ou tipo de argumentos invalidos em 'f' - LINHA: 1

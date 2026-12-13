@@ -1,0 +1,71 @@
+{
+  "capacidade_hd": 8192,
+  "catalogo_reservado": [
+    0,
+    63
+  ],
+  "palavras_por_registro": 5,
+  "kernel": {
+    "id": 0,
+    "nome": "kernel",
+    "origem_hd": 128,
+    "fim_exclusivo": 456,
+    "tamanho": 328,
+    "entrada_logica": 0,
+    "sha256_binario": null,
+    "sha256_palavras": "3f5962bd3dfcfbbed001fc11b315a59d0666bd3343d3c5d59e3709ed4d125542"
+  },
+  "programas": [
+    {
+      "id": 1,
+      "nome": "fixture_1",
+      "origem_hd": 456,
+      "fim_exclusivo": 457,
+      "tamanho": 1,
+      "entrada_logica": 0,
+      "sha256_binario": null,
+      "sha256_palavras": "c463f3c72c6b4b0402f8b0f385d353edc448f95d3e790af455c924668f6f5d83"
+    },
+    {
+      "id": 2,
+      "nome": "fixture_2",
+      "origem_hd": 457,
+      "fim_exclusivo": 586,
+      "tamanho": 129,
+      "entrada_logica": 0,
+      "sha256_binario": null,
+      "sha256_palavras": "1d0fa42b8e67e3c3df459dd364306628d81170bc449ec9288f4ab634b5f38e0c"
+    },
+    {
+      "id": 3,
+      "nome": "fixture_3",
+      "origem_hd": 586,
+      "fim_exclusivo": 721,
+      "tamanho": 135,
+      "entrada_logica": 0,
+      "sha256_binario": null,
+      "sha256_palavras": "a34f50c787f4ef969e6ef2b79569c8cc3dc222fb7684688d1f22187400b7431d"
+    },
+    {
+      "id": 4,
+      "nome": "fixture_4",
+      "origem_hd": 721,
+      "fim_exclusivo": 730,
+      "tamanho": 9,
+      "entrada_logica": 0,
+      "sha256_binario": null,
+      "sha256_palavras": "b61a8f0e2fb3dc688a597762735f6ecabd1f13e8a3dcf551bfffb50315d4df21"
+    },
+    {
+      "id": 5,
+      "nome": "fixture_5",
+      "origem_hd": 730,
+      "fim_exclusivo": 733,
+      "tamanho": 3,
+      "entrada_logica": 0,
+      "sha256_binario": null,
+      "sha256_palavras": "721d359adc2f7c3aac1de33bfea99d3655621c728e9312140a40e7ed2166f343"
+    }
+  ],
+  "sha256_imagem": "768a0f5eddb6853903ff42e0e334b0e285182374717ce1c37dd24a968a3ff334"
+}

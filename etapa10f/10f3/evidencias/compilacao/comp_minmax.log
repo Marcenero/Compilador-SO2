@@ -1,0 +1,123 @@
+C:\Users\ohnom\AppData\Local\Temp\FPGA_10F3D_fpu2wx8v\cminus.exe --profile user-so C:\Users\ohnom\OneDrive\Desktop\ProjetoCompiladoresAtualizado\etapa10f\10f2\fontes\minmax.cm
+Analise sintatica concluida com sucesso!
+Analise semantica: Nenhum erro encontrado.
+
+--------------------------------------------------------------------------------------------------------------------------
+|                                      TABELA DE SIMBOLOS DO COMPILADOR C-MINUS                                          |
+--------------------------------------------------------------------------------------------------------------------------
+NOME                 | TIPO       | CATEGORIA      | ESCOPO       | END      | TAM_MEM  | ARRAY   | PARAM   | LINHA 
+--------------------------------------------------------------------------------------------------------------------------
+main                 | void       | FUNC           | global       | -        | 0        | nao     | nao     | 29    
+minmax               | void       | FUNC           | global       | -        | 0        | nao     | nao     | 3     
+vet                  | int[]      | ARRAY_GLOBAL   | global       | 16       | 10       | sim     | nao     | 1     
+output               | void       | FUNC           | global       | -        | 0        | nao     | nao     | 0     
+input                | int        | FUNC           | global       | -        | 0        | nao     | nao     | 0     
+maior                | int        | VAR_LOCAL      | minmax       | 30       | 1        | nao     | nao     | 6     
+menor                | int        | VAR_LOCAL      | minmax       | 29       | 1        | nao     | nao     | 5     
+i                    | int        | VAR_LOCAL      | minmax       | 28       | 1        | nao     | nao     | 4     
+tamanho              | int        | PARAM          | minmax       | 27       | 1        | nao     | sim     | 3     
+a                    | int[]      | PARAM_ARRAY    | minmax       | 26       | 1        | sim     | sim     | 3     
+i                    | int        | VAR_LOCAL      | main         | 31       | 1        | nao     | nao     | 30    
+--------------------------------------------------------------------------------------------------------------------------
+Proxima posicao livre para variaveis: mem[32]
+--------------------------------------------------------------------------------------------------------------------------
+
+
+================================================================================
+                      ARVORE SINTATICA ABSTRATA (AST)
+================================================================================
+[int] Array
+  [vet] (array)
+    Const: 10
+[void] Function
+  [minmax] (function)
+    [int] Array
+      [a] (array)
+    [int] Var
+      [tamanho] (declaration)
+    Compound Statement
+      [int] Var
+        [i] (declaration)
+      [int] Var
+        [menor] (declaration)
+      [int] Var
+        [maior] (declaration)
+      Assign (=)
+        [menor] (access)
+        [a] (array)
+          Const: 0
+      Assign (=)
+        [maior] (access)
+        [a] (array)
+          Const: 0
+      Assign (=)
+        [i] (access)
+        Const: 1
+      While
+        Op: <
+          [i] (access)
+          [tamanho] (access)
+        Compound Statement
+          If
+            Op: <
+              [a] (array)
+                [i] (access)
+              [menor] (access)
+            Compound Statement
+              Assign (=)
+                [menor] (access)
+                [a] (array)
+                  [i] (access)
+          If
+            Op: >
+              [a] (array)
+                [i] (access)
+              [maior] (access)
+            Compound Statement
+              Assign (=)
+                [maior] (access)
+                [a] (array)
+                  [i] (access)
+          Assign (=)
+            [i] (access)
+            Op: +
+              [i] (access)
+              Const: 1
+      Call: output()
+        [menor] (access)
+      Call: output()
+        [maior] (access)
+[void] Function
+  [main] (function)
+    Compound Statement
+      [int] Var
+        [i] (declaration)
+      Assign (=)
+        [i] (access)
+        Const: 0
+      While
+        Op: <
+          [i] (access)
+          Const: 10
+        Compound Statement
+          Assign (=)
+            [vet] (array)
+              [i] (access)
+            Call: input()
+          Assign (=)
+            [i] (access)
+            Op: +
+              [i] (access)
+              Const: 1
+      Call: minmax()
+        [vet] (array)
+        Const: 10
+================================================================================
+
+Arquivo GraphViz gerado: ast.dot
+Para gerar a imagem, execute:
+   dot -Tpng ast.dot -o ast.png
+   dot -Tsvg ast.dot -o ast.svg (recomendado)
+
+Código Assembly gerado com sucesso: assembly_customizado.txt
+Binario gerado com sucesso: codigo_binario.txt

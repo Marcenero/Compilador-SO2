@@ -1,0 +1,353 @@
+C:\Users\ohnom\AppData\Local\Temp\FPGA_10F3A_ten96qvu\cminus.exe C:\Users\ohnom\OneDrive\Desktop\ProjetoCompiladoresAtualizado\etapa10f\10f3\testes\sondas\relacoes_contextos.cm
+Analise sintatica concluida com sucesso!
+Analise semantica: Nenhum erro encontrado.
+
+--------------------------------------------------------------------------------------------------------------------------
+|                                      TABELA DE SIMBOLOS DO COMPILADOR C-MINUS                                          |
+--------------------------------------------------------------------------------------------------------------------------
+NOME                 | TIPO       | CATEGORIA      | ESCOPO       | END      | TAM_MEM  | ARRAY   | PARAM   | LINHA 
+--------------------------------------------------------------------------------------------------------------------------
+main                 | void       | FUNC           | global       | -        | 0        | nao     | nao     | 44    
+verificar            | void       | FUNC           | global       | -        | 0        | nao     | nao     | 12    
+ge                   | int        | FUNC           | global       | -        | 0        | nao     | nao     | 10    
+gt                   | int        | FUNC           | global       | -        | 0        | nao     | nao     | 9     
+le                   | int        | FUNC           | global       | -        | 0        | nao     | nao     | 8     
+lt                   | int        | FUNC           | global       | -        | 0        | nao     | nao     | 7     
+ne                   | int        | FUNC           | global       | -        | 0        | nao     | nao     | 6     
+eq                   | int        | FUNC           | global       | -        | 0        | nao     | nao     | 5     
+id                   | int        | FUNC           | global       | -        | 0        | nao     | nao     | 1     
+output               | void       | FUNC           | global       | -        | 0        | nao     | nao     | 0     
+input                | int        | FUNC           | global       | -        | 0        | nao     | nao     | 0     
+x                    | int        | PARAM          | id           | 16       | 1        | nao     | sim     | 1     
+b                    | int        | PARAM          | eq           | 18       | 1        | nao     | sim     | 5     
+a                    | int        | PARAM          | eq           | 17       | 1        | nao     | sim     | 5     
+b                    | int        | PARAM          | ne           | 20       | 1        | nao     | sim     | 6     
+a                    | int        | PARAM          | ne           | 19       | 1        | nao     | sim     | 6     
+b                    | int        | PARAM          | lt           | 22       | 1        | nao     | sim     | 7     
+a                    | int        | PARAM          | lt           | 21       | 1        | nao     | sim     | 7     
+b                    | int        | PARAM          | le           | 24       | 1        | nao     | sim     | 8     
+a                    | int        | PARAM          | le           | 23       | 1        | nao     | sim     | 8     
+b                    | int        | PARAM          | gt           | 26       | 1        | nao     | sim     | 9     
+a                    | int        | PARAM          | gt           | 25       | 1        | nao     | sim     | 9     
+b                    | int        | PARAM          | ge           | 28       | 1        | nao     | sim     | 10    
+a                    | int        | PARAM          | ge           | 27       | 1        | nao     | sim     | 10    
+mascara              | int        | VAR_LOCAL      | verificar    | 32       | 1        | nao     | nao     | 14    
+x                    | int        | VAR_LOCAL      | verificar    | 31       | 1        | nao     | nao     | 13    
+b                    | int        | PARAM          | verificar    | 30       | 1        | nao     | sim     | 12    
+a                    | int        | PARAM          | verificar    | 29       | 1        | nao     | sim     | 12    
+--------------------------------------------------------------------------------------------------------------------------
+Proxima posicao livre para variaveis: mem[33]
+--------------------------------------------------------------------------------------------------------------------------
+
+
+================================================================================
+                      ARVORE SINTATICA ABSTRATA (AST)
+================================================================================
+[int] Function
+  [id] (function)
+    [int] Var
+      [x] (declaration)
+    Compound Statement
+      Return
+        [x] (access)
+[int] Function
+  [eq] (function)
+    [int] Var
+      [a] (declaration)
+    [int] Var
+      [b] (declaration)
+    Compound Statement
+      Return
+        Op: ==
+          [a] (access)
+          [b] (access)
+[int] Function
+  [ne] (function)
+    [int] Var
+      [a] (declaration)
+    [int] Var
+      [b] (declaration)
+    Compound Statement
+      Return
+        Op: !=
+          [a] (access)
+          [b] (access)
+[int] Function
+  [lt] (function)
+    [int] Var
+      [a] (declaration)
+    [int] Var
+      [b] (declaration)
+    Compound Statement
+      Return
+        Op: <
+          [a] (access)
+          [b] (access)
+[int] Function
+  [le] (function)
+    [int] Var
+      [a] (declaration)
+    [int] Var
+      [b] (declaration)
+    Compound Statement
+      Return
+        Op: <=
+          [a] (access)
+          [b] (access)
+[int] Function
+  [gt] (function)
+    [int] Var
+      [a] (declaration)
+    [int] Var
+      [b] (declaration)
+    Compound Statement
+      Return
+        Op: >
+          [a] (access)
+          [b] (access)
+[int] Function
+  [ge] (function)
+    [int] Var
+      [a] (declaration)
+    [int] Var
+      [b] (declaration)
+    Compound Statement
+      Return
+        Op: >=
+          [a] (access)
+          [b] (access)
+[void] Function
+  [verificar] (function)
+    [int] Var
+      [a] (declaration)
+    [int] Var
+      [b] (declaration)
+    Compound Statement
+      [int] Var
+        [x] (declaration)
+      [int] Var
+        [mascara] (declaration)
+      Assign (=)
+        [mascara] (access)
+        Const: 0
+      If
+        Op: ==
+          [a] (access)
+          [b] (access)
+        Assign (=)
+          [mascara] (access)
+          Op: +
+            [mascara] (access)
+            Const: 1
+      If
+        Op: !=
+          [a] (access)
+          [b] (access)
+        Assign (=)
+          [mascara] (access)
+          Op: +
+            [mascara] (access)
+            Const: 2
+      If
+        Op: <
+          [a] (access)
+          [b] (access)
+        Assign (=)
+          [mascara] (access)
+          Op: +
+            [mascara] (access)
+            Const: 4
+      If
+        Op: <=
+          [a] (access)
+          [b] (access)
+        Assign (=)
+          [mascara] (access)
+          Op: +
+            [mascara] (access)
+            Const: 8
+      If
+        Op: >
+          [a] (access)
+          [b] (access)
+        Assign (=)
+          [mascara] (access)
+          Op: +
+            [mascara] (access)
+            Const: 16
+      If
+        Op: >=
+          [a] (access)
+          [b] (access)
+        Assign (=)
+          [mascara] (access)
+          Op: +
+            [mascara] (access)
+            Const: 32
+      Call: output()
+        [mascara] (access)
+      Assign (=)
+        [x] (access)
+        Op: ==
+          [a] (access)
+          [b] (access)
+      Assign (=)
+        [mascara] (access)
+        [x] (access)
+      Assign (=)
+        [x] (access)
+        Op: !=
+          [a] (access)
+          [b] (access)
+      Assign (=)
+        [mascara] (access)
+        Op: +
+          [mascara] (access)
+          Op: *
+            Const: 2
+            [x] (access)
+      Assign (=)
+        [x] (access)
+        Op: <
+          [a] (access)
+          [b] (access)
+      Assign (=)
+        [mascara] (access)
+        Op: +
+          [mascara] (access)
+          Op: *
+            Const: 4
+            [x] (access)
+      Assign (=)
+        [x] (access)
+        Op: <=
+          [a] (access)
+          [b] (access)
+      Assign (=)
+        [mascara] (access)
+        Op: +
+          [mascara] (access)
+          Op: *
+            Const: 8
+            [x] (access)
+      Assign (=)
+        [x] (access)
+        Op: >
+          [a] (access)
+          [b] (access)
+      Assign (=)
+        [mascara] (access)
+        Op: +
+          [mascara] (access)
+          Op: *
+            Const: 16
+            [x] (access)
+      Assign (=)
+        [x] (access)
+        Op: >=
+          [a] (access)
+          [b] (access)
+      Assign (=)
+        [mascara] (access)
+        Op: +
+          [mascara] (access)
+          Op: *
+            Const: 32
+            [x] (access)
+      Call: output()
+        [mascara] (access)
+      Call: output()
+        Op: +
+          Op: +
+            Op: +
+              Op: +
+                Op: +
+                  Call: id()
+                    Op: ==
+                      [a] (access)
+                      [b] (access)
+                  Op: *
+                    Const: 2
+                    Call: id()
+                      Op: !=
+                        [a] (access)
+                        [b] (access)
+                Op: *
+                  Const: 4
+                  Call: id()
+                    Op: <
+                      [a] (access)
+                      [b] (access)
+              Op: *
+                Const: 8
+                Call: id()
+                  Op: <=
+                    [a] (access)
+                    [b] (access)
+            Op: *
+              Const: 16
+              Call: id()
+                Op: >
+                  [a] (access)
+                  [b] (access)
+          Op: *
+            Const: 32
+            Call: id()
+              Op: >=
+                [a] (access)
+                [b] (access)
+      Call: output()
+        Op: +
+          Op: +
+            Op: +
+              Op: +
+                Op: +
+                  Call: eq()
+                    [a] (access)
+                    [b] (access)
+                  Op: *
+                    Const: 2
+                    Call: ne()
+                      [a] (access)
+                      [b] (access)
+                Op: *
+                  Const: 4
+                  Call: lt()
+                    [a] (access)
+                    [b] (access)
+              Op: *
+                Const: 8
+                Call: le()
+                  [a] (access)
+                  [b] (access)
+            Op: *
+              Const: 16
+              Call: gt()
+                [a] (access)
+                [b] (access)
+          Op: *
+            Const: 32
+            Call: ge()
+              [a] (access)
+              [b] (access)
+[void] Function
+  [main] (function)
+    Compound Statement
+      Call: verificar()
+        Const: 7
+        Const: 7
+      Call: verificar()
+        Const: 1
+        Const: 2147483648
+      Call: verificar()
+        Const: 2147483648
+        Const: 1
+================================================================================
+
+Arquivo GraphViz gerado: ast.dot
+Para gerar a imagem, execute:
+   dot -Tpng ast.dot -o ast.png
+   dot -Tsvg ast.dot -o ast.svg (recomendado)
+
+Código Assembly gerado com sucesso: assembly_customizado.txt
+Binario gerado com sucesso: codigo_binario.txt

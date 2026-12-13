@@ -1,0 +1,27 @@
+int potencia(int base, int expoente) {
+    int resultado;
+    int i;
+
+    resultado = 1;
+    i = 0;
+
+    while (i < expoente) {
+        resultado = resultado * base;
+        i = i + 1;
+    }
+
+    return resultado;
+}
+
+void main(void) {
+    int base;
+    int expoente;
+    int resultado;
+
+    base = input();
+    expoente = input();
+
+    resultado = potencia(base, expoente);
+
+    output(resultado);
+}

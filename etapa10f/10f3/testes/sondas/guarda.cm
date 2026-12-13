@@ -1,0 +1,14 @@
+int canario[228];
+
+int contagem(int n) {
+    if (n == 0) {
+        return canario[227];
+    }
+    return contagem(n - 1) + 1;
+}
+
+int main(void) {
+    canario[227] = 77;
+    output(contagem(input()));
+    return 9;
+}

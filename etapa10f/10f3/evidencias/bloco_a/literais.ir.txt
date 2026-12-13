@@ -1,0 +1,26 @@
+*** CODIGO INTERMEDIARIO QUADRUPLAS ***
+
+(FUNC, void, main, _)
+(ARG, 0, _, _)
+(CALL, _, output, 1)
+(ARG, 1, _, _)
+(CALL, _, output, 1)
+(ARG, 16383, _, _)
+(CALL, _, output, 1)
+(ARG, 16384, _, _)
+(CALL, _, output, 1)
+(ARG, 32767, _, _)
+(CALL, _, output, 1)
+(ARG, 65537, _, _)
+(CALL, _, output, 1)
+(ARG, 99999999, _, _)
+(CALL, _, output, 1)
+(ARG, 2147483647, _, _)
+(CALL, _, output, 1)
+(ARG, 2147483648, _, _)
+(CALL, _, output, 1)
+(ARG, 4294967295, _, _)
+(CALL, _, output, 1)
+(END_FUNC, _, _, _)
+
+******************************************

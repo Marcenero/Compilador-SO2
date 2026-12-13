@@ -1,0 +1,17 @@
+C:\Users\ohnom\AppData\Local\Temp\FPGA_10F3A_ten96qvu\cminus.exe C:\Users\ohnom\AppData\Local\Temp\FPGA_10F3A_ten96qvu\neg_literal_gigante\literal_gigante.cm
+Analise sintatica concluida com sucesso!
+Analise semantica: Nenhum erro encontrado.
+
+--------------------------------------------------------------------------------------------------------------------------
+|                                      TABELA DE SIMBOLOS DO COMPILADOR C-MINUS                                          |
+--------------------------------------------------------------------------------------------------------------------------
+NOME                 | TIPO       | CATEGORIA      | ESCOPO       | END      | TAM_MEM  | ARRAY   | PARAM   | LINHA 
+--------------------------------------------------------------------------------------------------------------------------
+main                 | void       | FUNC           | global       | -        | 0        | nao     | nao     | 1     
+output               | void       | FUNC           | global       | -        | 0        | nao     | nao     | 0     
+input                | int        | FUNC           | global       | -        | 0        | nao     | nao     | 0     
+--------------------------------------------------------------------------------------------------------------------------
+Proxima posicao livre para variaveis: mem[16]
+--------------------------------------------------------------------------------------------------------------------------
+
+ERRO LEXICO: literal fora de 32 bits: 99999999999999999999999999999 - LINHA: 1

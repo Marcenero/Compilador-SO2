@@ -1,0 +1,121 @@
+{
+  "capacidade_hd": 8192,
+  "catalogo_reservado": [
+    0,
+    63
+  ],
+  "palavras_por_registro": 5,
+  "kernel": {
+    "id": 0,
+    "nome": "kernel",
+    "origem_hd": 128,
+    "fim_exclusivo": 362,
+    "tamanho": 234,
+    "entrada_logica": 0,
+    "sha256_binario": null,
+    "sha256_palavras": "ee2c1047c12cf6ab7829718900c73331507eb03c6dcfe63e0ac7b84457cf6817"
+  },
+  "programas": [
+    {
+      "id": 1,
+      "nome": "literal_16384",
+      "origem_hd": 362,
+      "fim_exclusivo": 368,
+      "tamanho": 6,
+      "entrada_logica": 0,
+      "sha256_binario": "55aaea3475ea391233692b91d0fc783ab263ae38d400d31f46552ce03713189b",
+      "sha256_palavras": "c33c458d9c50cfe59bec279ffb0c3d6cbc06b233e69cab0a6234dfd821073b84"
+    },
+    {
+      "id": 2,
+      "nome": "referencia_2",
+      "origem_hd": 368,
+      "fim_exclusivo": 426,
+      "tamanho": 58,
+      "entrada_logica": 0,
+      "sha256_binario": null,
+      "sha256_palavras": "090286c28515e75284a98fd45deeef9ded3532ecaba0b6321d76428c4d0042b9"
+    },
+    {
+      "id": 3,
+      "nome": "referencia_3",
+      "origem_hd": 426,
+      "fim_exclusivo": 496,
+      "tamanho": 70,
+      "entrada_logica": 0,
+      "sha256_binario": null,
+      "sha256_palavras": "47f305a06e5e18adecbeb3ebe7becadf87e886d0d1ad4c9400494f3b10d89869"
+    },
+    {
+      "id": 4,
+      "nome": "referencia_4",
+      "origem_hd": 496,
+      "fim_exclusivo": 570,
+      "tamanho": 74,
+      "entrada_logica": 0,
+      "sha256_binario": null,
+      "sha256_palavras": "9a956273238081b0f527a11dcde0fcb06f9689c2691754b5e07dfe04b2b1548d"
+    },
+    {
+      "id": 5,
+      "nome": "referencia_5",
+      "origem_hd": 570,
+      "fim_exclusivo": 661,
+      "tamanho": 91,
+      "entrada_logica": 0,
+      "sha256_binario": null,
+      "sha256_palavras": "7416a03fb44b67c3f8008022abf8f878b80a4784f2eea2eb5f113244f7779e3f"
+    },
+    {
+      "id": 6,
+      "nome": "referencia_6",
+      "origem_hd": 661,
+      "fim_exclusivo": 764,
+      "tamanho": 103,
+      "entrada_logica": 0,
+      "sha256_binario": null,
+      "sha256_palavras": "1bb726f835849267fdb8608b09978ec9e4e0017dceb733310dc140609f3ba28b"
+    },
+    {
+      "id": 7,
+      "nome": "referencia_7",
+      "origem_hd": 764,
+      "fim_exclusivo": 830,
+      "tamanho": 66,
+      "entrada_logica": 0,
+      "sha256_binario": null,
+      "sha256_palavras": "a19e9b153f626a7edf960192136ecf567512d518aeeec99483b93f1b899c4556"
+    },
+    {
+      "id": 8,
+      "nome": "referencia_8",
+      "origem_hd": 830,
+      "fim_exclusivo": 963,
+      "tamanho": 133,
+      "entrada_logica": 0,
+      "sha256_binario": null,
+      "sha256_palavras": "d3697b89007d6d327ab3b5f5dfa1c5bd309b21cbd6033d69b531901e6c5518e1"
+    },
+    {
+      "id": 9,
+      "nome": "referencia_9",
+      "origem_hd": 963,
+      "fim_exclusivo": 1016,
+      "tamanho": 53,
+      "entrada_logica": 0,
+      "sha256_binario": null,
+      "sha256_palavras": "946240ec3fb947fe22477b278b7b3ecad86851afebbe046997b3e83e7767b1c4"
+    },
+    {
+      "id": 10,
+      "nome": "referencia_10",
+      "origem_hd": 1016,
+      "fim_exclusivo": 1210,
+      "tamanho": 194,
+      "entrada_logica": 0,
+      "sha256_binario": null,
+      "sha256_palavras": "f4aa5341f737b93bd12f75a4a64daebd7ffdfa24c0844b6c58bcbcc62812d7e0"
+    }
+  ],
+  "sha256_imagem": "01344cd958f1e455af90554370ce4cc27d1bf5f91e7d16d295d94b3a3d25bad5"
+}

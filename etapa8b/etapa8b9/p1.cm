@@ -1,0 +1,2 @@
+int dobro(int n) { return n + n; }
+void main(void) { int resultado; resultado = dobro(9); }

@@ -1,0 +1,2 @@
+C:\Users\ohnom\AppData\Local\Temp\FPGA_10F3A_998y40ky\montar.exe C:\Users\ohnom\OneDrive\Desktop\ProjetoCompiladoresAtualizado\etapa10f\10f3\evidencias\bloco_a\montagem_imm14_desloca.asm C:\Users\ohnom\AppData\Local\Temp\FPGA_10F3A_998y40ky\imm14_desloca.bin
+ERRO MONTAGEM: C:\Users\ohnom\OneDrive\Desktop\ProjetoCompiladoresAtualizado\etapa10f\10f3\evidencias\bloco_a\montagem_imm14_desloca.asm:1: imediato fora do campo ou rotulo inexistente '16384'.

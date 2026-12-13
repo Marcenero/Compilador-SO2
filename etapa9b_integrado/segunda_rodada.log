@@ -1,0 +1,165 @@
+COMMAND ['C:\\intelFPGA_lite\\19.1\\modelsim_ase\\win32aloem\\vsim.exe', '-c', '-lib', 'work', 'tb_9b', '+l0=27', '+l1=27', '+mask=3', '+rounds=2', '+first=0', '+invalid=0', '+user=0', '+irqhalt=0', '+unsafe=0', '+r0=12', '+r1=18', '-do', 'run -all; quit -f']
+Reading C:/intelFPGA_lite/19.1/modelsim_ase/tcl/vsim/pref.tcl
+
+# 10.5b
+
+# vsim -c -lib work tb_9b "+l0=27" "+l1=27" "+mask=3" "+rounds=2" "+first=0" "+invalid=0" "+user=0" "+irqhalt=0" "+unsafe=0" "+r0=12" "+r1=18" -do "run -all; quit -f" 
+# Start time: 17:57:09 on Nov 16,2026
+# Loading sv_std.std
+# Loading work.tb_9b
+# Loading work.ProcessadorVerilog
+# Loading work.divisorDeFrequencia
+# Loading work.TemporizadorQuantum
+# Loading work.moduloPC
+# Loading work.somador1
+# Loading work.memoriaInstrucoes
+# Loading work.ControladorBoot
+# Loading work.HDSimulado
+# Loading work.carregadorProgramas
+# Loading work.BiosROM
+# Loading work.SeletorInstrucoes
+# Loading work.moduloDebounce
+# Loading work.unidadeDeControle
+# Loading work.controleEncerramento
+# Loading work.moduloEntrada
+# Loading work.extensorDeSinal
+# Loading work.MUXReg
+# Loading work.bancoDeRegistradores
+# Loading work.moduloSaida
+# Loading work.DecodificadorBCD
+# Loading work.MUX
+# Loading work.MUX0
+# Loading work.ula
+# Loading work.somadorBranch
+# Loading work.MemoriaDados
+# Loading work.escalonadorRoundRobin
+# Loading work.gerenciadorContextos
+# Loading work.memoriaContextos
+# run -all
+# CONFIG ACEITA PC=0 mascara=3 rodada=1
+# INICIO rodada=1 p=0 registradores zerados e contextos invalidados
+# EXEC p=0 PC=64 op=47d0005f estado=1/0
+# EXEC p=0 PC=65 op=7c00004d estado=1/0
+# EXEC p=0 PC=77 op=44000006 estado=1/0
+# EXEC p=0 PC=78 op=4c000000 estado=1/0
+# IRQ pc=79 p=0
+# ERET p=1 pc=128
+# EXEC p=1 PC=128 op=47d000bf estado=0/1
+# EXEC p=1 PC=129 op=7c00008d estado=0/1
+# EXEC p=1 PC=141 op=44000009 estado=0/1
+# EXEC p=1 PC=142 op=4c000060 estado=0/1
+# IRQ pc=143 p=1
+# CONTEXTO p=0 64 registradores conferidos
+# ERET p=0 pc=79
+# EXEC p=0 PC=79 op=48000009 estado=1/0
+# EXEC p=0 PC=80 op=540f4000 estado=1/0
+# EXEC p=0 PC=81 op=2fdf4001 estado=1/0
+# EXEC p=0 PC=82 op=84000042 estado=1/0
+# IRQ pc=66 p=0
+# CONTEXTO p=1 64 registradores conferidos
+# ERET p=1 pc=143
+# EXEC p=1 PC=143 op=48000069 estado=0/1
+# EXEC p=1 PC=144 op=540f4000 estado=0/1
+# EXEC p=1 PC=145 op=2fdf4001 estado=0/1
+# EXEC p=1 PC=146 op=84000082 estado=0/1
+# IRQ pc=130 p=1
+# CONTEXTO p=0 64 registradores conferidos
+# ERET p=0 pc=66
+# EXEC p=0 PC=66 op=57ff4000 estado=1/0
+# EXEC p=0 PC=67 op=2fdf4001 estado=1/0
+# EXEC p=0 PC=68 op=48000000 estado=1/0
+# EXEC p=0 PC=69 op=4c000008 estado=1/0
+# IRQ pc=70 p=0
+# CONTEXTO p=1 64 registradores conferidos
+# ERET p=1 pc=130
+# EXEC p=1 PC=130 op=57ff4000 estado=0/1
+# EXEC p=1 PC=131 op=2fdf4001 estado=0/1
+# EXEC p=1 PC=132 op=48000060 estado=0/1
+# EXEC p=1 PC=133 op=4c000068 estado=0/1
+# IRQ pc=134 p=1
+# CONTEXTO p=0 64 registradores conferidos
+# ERET p=0 pc=70
+# EXEC p=0 PC=70 op=48000008 estado=1/0
+# EXEC p=0 PC=71 op=48100008 estado=1/0
+# EXEC p=0 PC=72 op=00300100 estado=1/0
+# EXEC p=0 PC=73 op=63e0c000 estado=1/0
+# IRQ pc=74 p=0
+# CONTEXTO p=1 64 registradores conferidos
+# ERET p=1 pc=134
+# EXEC p=1 PC=134 op=48000068 estado=0/1
+# EXEC p=1 PC=135 op=48100068 estado=0/1
+# EXEC p=1 PC=136 op=00300100 estado=0/1
+# EXEC p=1 PC=137 op=63e0c000 estado=0/1
+# IRQ pc=138 p=1
+# CONTEXTO p=0 64 registradores conferidos
+# ERET p=0 pc=74
+# EXEC p=0 PC=74 op=2bdf4001 estado=1/0
+# EXEC p=0 PC=75 op=53ff4000 estado=1/0
+# EXEC p=0 PC=76 op=83f00000 estado=1/0
+# EXEC p=0 PC=83 op=2bdf4001 estado=1/0
+# IRQ pc=84 p=0
+# CONTEXTO p=1 64 registradores conferidos
+# ERET p=1 pc=138
+# EXEC p=1 PC=138 op=2bdf4001 estado=0/1
+# EXEC p=1 PC=139 op=53ff4000 estado=0/1
+# EXEC p=1 PC=140 op=83f00000 estado=0/1
+# EXEC p=1 PC=147 op=2bdf4001 estado=0/1
+# IRQ pc=148 p=1
+# CONTEXTO p=0 64 registradores conferidos
+# ERET p=0 pc=84
+# EXEC p=0 PC=84 op=500f4000 estado=1/0
+# EXEC p=0 PC=85 op=4c000009 estado=1/0
+# EXEC p=0 PC=86 op=604f8000 estado=1/0
+# EXEC p=0 PC=87 op=60010000 estado=1/0
+# IRQ pc=88 p=0
+# CONTEXTO p=1 64 registradores conferidos
+# ERET p=1 pc=148
+# EXEC p=1 PC=148 op=500f4000 estado=0/1
+# EXEC p=1 PC=149 op=4c000069 estado=0/1
+# EXEC p=1 PC=150 op=604f8000 estado=0/1
+# EXEC p=1 PC=151 op=60010000 estado=0/1
+# IRQ pc=152 p=1
+# CONTEXTO p=0 64 registradores conferidos
+# ERET p=0 pc=88
+# EXEC p=0 PC=88 op=4c000009 estado=1/0
+# TERMINO p=0 PC=89 continuar=1
+# CONTEXTO p=1 64 registradores conferidos
+# ERET p=1 pc=152
+# EXEC p=1 PC=152 op=4c000069 estado=3/1
+# TERMINO p=1 PC=153 continuar=0
+# CONFIG ACEITA PC=32 mascara=1 rodada=2
+# INICIO rodada=2 p=0 registradores zerados e contextos invalidados
+# EXEC p=0 PC=64 op=47d0005f estado=1/0
+# EXEC p=0 PC=65 op=7c00004d estado=1/0
+# EXEC p=0 PC=77 op=44000006 estado=1/0
+# EXEC p=0 PC=78 op=4c000000 estado=1/0
+# EXEC p=0 PC=79 op=48000009 estado=1/0
+# EXEC p=0 PC=80 op=540f4000 estado=1/0
+# EXEC p=0 PC=81 op=2fdf4001 estado=1/0
+# EXEC p=0 PC=82 op=84000042 estado=1/0
+# EXEC p=0 PC=66 op=57ff4000 estado=1/0
+# EXEC p=0 PC=67 op=2fdf4001 estado=1/0
+# EXEC p=0 PC=68 op=48000000 estado=1/0
+# EXEC p=0 PC=69 op=4c000008 estado=1/0
+# EXEC p=0 PC=70 op=48000008 estado=1/0
+# EXEC p=0 PC=71 op=48100008 estado=1/0
+# EXEC p=0 PC=72 op=00300100 estado=1/0
+# EXEC p=0 PC=73 op=63e0c000 estado=1/0
+# EXEC p=0 PC=74 op=2bdf4001 estado=1/0
+# EXEC p=0 PC=75 op=53ff4000 estado=1/0
+# EXEC p=0 PC=76 op=83f00000 estado=1/0
+# EXEC p=0 PC=83 op=2bdf4001 estado=1/0
+# EXEC p=0 PC=84 op=500f4000 estado=1/0
+# EXEC p=0 PC=85 op=4c000009 estado=1/0
+# EXEC p=0 PC=86 op=604f8000 estado=1/0
+# EXEC p=0 PC=87 op=60010000 estado=1/0
+# EXEC p=0 PC=88 op=4c000009 estado=1/0
+# TERMINO p=0 PC=89 continuar=0
+# PASSOU 9B mask=3 rounds=2 irq=12 eret=13 end=2/1 invalid=0 user=0 irqhalt=0
+# ** Note: $finish    : C:/Users/ohnom/OneDrive/Desktop/ProjetoCompiladoresAtualizado/etapa9b_integrado/tb_9b.v(98)
+#    Time: 3134191 ns  Iteration: 0  Instance: /tb_9b
+# End time: 17:57:10 on Nov 16,2026, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+
+
+EXIT 0

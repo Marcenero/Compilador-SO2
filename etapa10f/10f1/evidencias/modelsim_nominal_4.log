@@ -1,0 +1,52 @@
+cwd: C:\Users\ohnom\AppData\Local\Temp\FPGA_10F1_CONTROLE_0c89c069\etapa10e\nominal_4
+command: C:\intelFPGA_lite\19.1\modelsim_ase\win32aloem\vsim.exe -c -voptargs=+acc -gQUANTUM=4 -gFIXTURE=0 -gRODADAS=2 tb_shell10e -do "run -all; quit -f"
+Reading C:/intelFPGA_lite/19.1/modelsim_ase/tcl/vsim/pref.tcl
+
+# 10.5b
+
+# vsim -c -voptargs="+acc" tb_shell10e -do "run -all; quit -f" -gRODADAS=2 -gFIXTURE=0 -gQUANTUM=4 
+# Start time: 16:44:35 on Nov 30,2026
+# Loading sv_std.std
+# Loading work.tb_shell10e
+# Loading work.ProcessadorVerilog_Etapa10E
+# Loading work.ProcessadorVerilog
+# Loading work.recarga_catalogo10e
+# Loading work.divisorDeFrequencia
+# Loading work.TemporizadorQuantum
+# Loading work.moduloPC_janela_recarga
+# Loading work.somador1
+# Loading work.memoriaInstrucoes
+# Loading work.ControladorBoot
+# Loading work.HDSimulado
+# Loading work.carregadorProgramas
+# Loading work.BiosROM
+# Loading work.SeletorInstrucoes
+# Loading work.moduloDebounce
+# Loading work.unidadeDeControle
+# Loading work.controleEncerramento
+# Loading work.moduloEntrada
+# Loading work.extensorDeSinal
+# Loading work.MUXReg
+# Loading work.bancoDeRegistradores
+# Loading work.DecodificadorBCD
+# Loading work.MUX
+# Loading work.MUX0
+# Loading work.ula
+# Loading work.somadorBranch
+# Loading work.MemoriaDados10D
+# Loading work.controladorLCD9D
+# Loading work.escalonadorRR10
+# Loading work.gerenciadorContextos10
+# Loading work.memoriaContextos
+# Loading work.contexto_sync
+# run -all
+# HALT q=4 n=1 pid=0
+# MEDIDA q=4 n=1 instrucoes=148 irq=0 trocas=0 recargas=1 ciclos=207 escalonador=0 espera=20
+# HALT q=4 n=2 pid=1
+# HALT q=4 n=2 pid=0
+# MEDIDA q=4 n=2 instrucoes=288 irq=63 trocas=64 recargas=65 ciclos=27658 escalonador=27197 espera=80
+# PASS shell quantum=          4 fixture=          0
+# ** Note: $finish    : C:/Users/ohnom/AppData/Local/Temp/FPGA_10F1_CONTROLE_0c89c069/etapa10e/tb_shell10e.v(250)
+#    Time: 34819752 ns  Iteration: 0  Instance: /tb_shell10e
+# End time: 16:44:37 on Nov 30,2026, Elapsed time: 0:00:02
+# Errors: 0, Warnings: 0

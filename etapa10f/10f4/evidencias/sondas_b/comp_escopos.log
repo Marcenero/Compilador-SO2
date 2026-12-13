@@ -1,0 +1,62 @@
+C:\Users\ohnom\AppData\Local\Temp\FPGA_10F3B_n2zyiein\cminus.exe C:\Users\ohnom\OneDrive\Desktop\ProjetoCompiladoresAtualizado\etapa10f\10f3\testes\sondas\escopos.cm
+Analise sintatica concluida com sucesso!
+Analise semantica: Nenhum erro encontrado.
+
+--------------------------------------------------------------------------------------------------------------------------
+|                                      TABELA DE SIMBOLOS DO COMPILADOR C-MINUS                                          |
+--------------------------------------------------------------------------------------------------------------------------
+NOME                 | TIPO       | CATEGORIA      | ESCOPO       | END      | TAM_MEM  | ARRAY   | PARAM   | LINHA 
+--------------------------------------------------------------------------------------------------------------------------
+main                 | void       | FUNC           | global       | -        | 0        | nao     | nao     | 8     
+constante            | int        | FUNC           | global       | -        | 0        | nao     | nao     | 3     
+t3                   | int        | VAR_GLOBAL     | global       | 16       | 1        | nao     | nao     | 1     
+output               | void       | FUNC           | global       | -        | 0        | nao     | nao     | 0     
+input                | int        | FUNC           | global       | -        | 0        | nao     | nao     | 0     
+t3                   | int        | VAR_LOCAL      | main         | 17       | 1        | nao     | nao     | 11    
+--------------------------------------------------------------------------------------------------------------------------
+Proxima posicao livre para variaveis: mem[18]
+--------------------------------------------------------------------------------------------------------------------------
+
+
+================================================================================
+                      ARVORE SINTATICA ABSTRATA (AST)
+================================================================================
+[int] Var
+  [t3] (declaration)
+[int] Function
+  [constante] (function)
+    Compound Statement
+      Assign (=)
+        [t3] (access)
+        Const: 9
+      Return
+        Const: 1
+[void] Function
+  [main] (function)
+    Compound Statement
+      Assign (=)
+        [t3] (access)
+        Const: 3
+      Compound Statement
+        [int] Var
+          [t3] (declaration)
+        Assign (=)
+          [t3] (access)
+          Const: 7
+        Call: output()
+          Op: +
+            [t3] (access)
+            Call: constante()
+        Call: output()
+          [t3] (access)
+      Call: output()
+        [t3] (access)
+================================================================================
+
+Arquivo GraphViz gerado: ast.dot
+Para gerar a imagem, execute:
+   dot -Tpng ast.dot -o ast.png
+   dot -Tsvg ast.dot -o ast.svg (recomendado)
+
+Código Assembly gerado com sucesso: assembly_customizado.txt
+Binario gerado com sucesso: codigo_binario.txt

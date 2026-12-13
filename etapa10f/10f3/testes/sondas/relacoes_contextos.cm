@@ -1,0 +1,48 @@
+int id(int x) {
+    return x;
+}
+
+int eq(int a, int b) { return a == b; }
+int ne(int a, int b) { return a != b; }
+int lt(int a, int b) { return a < b; }
+int le(int a, int b) { return a <= b; }
+int gt(int a, int b) { return a > b; }
+int ge(int a, int b) { return a >= b; }
+
+void verificar(int a, int b) {
+    int x;
+    int mascara;
+    mascara = 0;
+    if (a == b) mascara = mascara + 1;
+    if (a != b) mascara = mascara + 2;
+    if (a < b) mascara = mascara + 4;
+    if (a <= b) mascara = mascara + 8;
+    if (a > b) mascara = mascara + 16;
+    if (a >= b) mascara = mascara + 32;
+    output(mascara);
+
+    x = a == b;
+    mascara = x;
+    x = a != b;
+    mascara = mascara + 2 * x;
+    x = a < b;
+    mascara = mascara + 4 * x;
+    x = a <= b;
+    mascara = mascara + 8 * x;
+    x = a > b;
+    mascara = mascara + 16 * x;
+    x = a >= b;
+    mascara = mascara + 32 * x;
+    output(mascara);
+
+    output(id(a == b) + 2 * id(a != b) + 4 * id(a < b)
+        + 8 * id(a <= b) + 16 * id(a > b) + 32 * id(a >= b));
+    output(eq(a,b) + 2 * ne(a,b) + 4 * lt(a,b)
+        + 8 * le(a,b) + 16 * gt(a,b) + 32 * ge(a,b));
+}
+
+void main(void) {
+    verificar(7,7);
+    verificar(1,2147483648);
+    verificar(2147483648,1);
+}

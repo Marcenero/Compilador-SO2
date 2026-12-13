@@ -1,0 +1,25 @@
+int guardar(int a[], int v) {
+    a[0] = v;
+    return a[0];
+}
+
+int rec(int n, int pai[]) {
+    int local[1];
+    int soma;
+    local[0] = n;
+    if (n == 0) {
+        pai[0] = 41;
+        return local[0];
+    }
+    soma = rec(n - 1, local);
+    return local[0] + soma;
+}
+
+void main(void) {
+    int v[1];
+    v[0] = 3;
+    output(guardar(v, 7));
+    output(v[0]);
+    output(rec(3, v));
+    output(v[0]);
+}

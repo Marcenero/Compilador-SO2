@@ -1,0 +1,47 @@
+C:\intelFPGA_lite\19.1\modelsim_ase\win32aloem\vsim.exe -c -voptargs=+acc tb_privilegiado10f4 -gGUARDA=1 +ultimo_estatico=17 +pc_guarda=105 -do "run -all; quit -f"
+Reading C:/intelFPGA_lite/19.1/modelsim_ase/tcl/vsim/pref.tcl
+
+# 10.5b
+
+# vsim -c -voptargs="+acc" tb_privilegiado10f4 "+ultimo_estatico=17" "+pc_guarda=105" -do "run -all; quit -f" -gGUARDA=1 
+# Start time: 22:52:57 on Dec 01,2026
+# Loading sv_std.std
+# Loading work.tb_privilegiado10f4
+# Loading work.ProcessadorVerilog_Etapa10E
+# Loading work.ProcessadorVerilog
+# Loading work.recarga_catalogo10e
+# Loading work.divisorDeFrequencia
+# Loading work.TemporizadorQuantum
+# Loading work.moduloPC_janela_recarga
+# Loading work.somador1
+# Loading work.memoriaInstrucoes
+# Loading work.ControladorBoot
+# Loading work.HDSimulado
+# Loading work.carregadorProgramas
+# Loading work.BiosROM
+# Loading work.SeletorInstrucoes
+# Loading work.moduloDebounce
+# Loading work.unidadeDeControle
+# Loading work.controleEncerramento
+# Loading work.moduloEntrada
+# Loading work.extensorDeSinal
+# Loading work.MUXReg
+# Loading work.bancoDeRegistradores
+# Loading work.DecodificadorBCD
+# Loading work.MUX
+# Loading work.MUX0
+# Loading work.ula
+# Loading work.somadorBranch
+# Loading work.MemoriaDados10D
+# Loading work.controladorLCD9D
+# Loading work.escalonadorRR10
+# Loading work.gerenciadorContextos10
+# Loading work.memoriaContextos
+# Loading work.contexto_sync
+# run -all
+# GUARDA PC 108 SP 40 ASSINATURA 77
+# PASS guarda kernel
+# ** Note: $finish    : C:/Users/ohnom/AppData/Local/Temp/FPGA_10F4S_4xq_imv2/tb_privilegiado10f4.v(119)
+#    Time: 4694750 ns  Iteration: 2  Instance: /tb_privilegiado10f4
+# End time: 22:52:59 on Dec 01,2026, Elapsed time: 0:00:02
+# Errors: 0, Warnings: 0

@@ -1,0 +1,2 @@
+C:\Users\ohnom\AppData\Local\Temp\FPGA_10F4C__flpkl8z\montar_perfil.exe kernel-so C:\Users\ohnom\AppData\Local\Temp\FPGA_10F4C__flpkl8z\vetor_irq_incorreto.asm C:\Users\ohnom\AppData\Local\Temp\FPGA_10F4C__flpkl8z\vetor_irq_incorreto.bin
+ERRO MONTAGEM: C:\Users\ohnom\AppData\Local\Temp\FPGA_10F4C__flpkl8z\vetor_irq_incorreto.asm:0: vetores kernel-so invalidos nos PCs 0, 32, 40, 41 ''.

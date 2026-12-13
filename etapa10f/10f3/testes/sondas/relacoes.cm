@@ -1,0 +1,23 @@
+int menorIgual(int a, int b) {
+    return a <= b;
+}
+
+void main(void) {
+    int x;
+    x = 2 < 3;
+    output(x);
+    output(2 == 3);
+    output(2 != 3);
+    output(3 > 2);
+    output(2147483648 >= 2147483647);
+    output(menorIgual(7,7));
+    output(3 <= 2);
+    if (2147483648 > 1) {
+        output(8);
+    } else {
+        output(9);
+    }
+    if (3 == 3) {
+        output(10);
+    }
+}

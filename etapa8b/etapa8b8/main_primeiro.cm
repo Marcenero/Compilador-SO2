@@ -1,0 +1,2 @@
+void main(void) { int resultado; resultado = 5; }
+int depois(void) { return 9; }

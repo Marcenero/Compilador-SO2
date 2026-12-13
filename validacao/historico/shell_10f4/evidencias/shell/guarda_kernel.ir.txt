@@ -1,0 +1,23 @@
+*** CODIGO INTERMEDIARIO QUADRUPLAS ***
+
+(GLOBAL, int, %0, _)
+(FUNC, void, crescer, _)
+(PARAM, int, %1, _)
+(LOCAL_ARRAY, int, %2, 40)
+(STORE_ARRAY, %2, 0, %1)
+(ADD, @0, %1, 1)
+(ARG, @0, _, _)
+(CALL, _, crescer, 1)
+(LOAD_ARRAY, @1, %2, 0)
+(ARG, @1, _, _)
+(CALL, _, output, 1)
+(END_FUNC, _, _, _)
+(FUNC, void, retomar, _)
+(END_FUNC, _, _, _)
+(FUNC, void, main, _)
+(MOVE, %0, 77, _)
+(ARG, 1, _, _)
+(CALL, _, crescer, 1)
+(END_FUNC, _, _, _)
+
+******************************************

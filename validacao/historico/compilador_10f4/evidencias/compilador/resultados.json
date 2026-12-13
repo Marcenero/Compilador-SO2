@@ -1,0 +1,202 @@
+{
+  "cli": [
+    {
+      "nome": "user_so_kpreparar",
+      "passou": true
+    },
+    {
+      "nome": "user_so_kpublicar",
+      "passou": true
+    },
+    {
+      "nome": "user_so_kfase",
+      "passou": true
+    },
+    {
+      "nome": "user_so_kiniciar",
+      "passou": true
+    },
+    {
+      "nome": "user_so_kler",
+      "passou": true
+    },
+    {
+      "nome": "sem_ligacao",
+      "passou": true
+    },
+    {
+      "nome": "ligacao_user",
+      "passou": true
+    },
+    {
+      "nome": "kernel_so_exit",
+      "passou": true
+    },
+    {
+      "nome": "kernel_slot",
+      "passou": true
+    },
+    {
+      "nome": "sem_retomar",
+      "passou": true
+    },
+    {
+      "nome": "retomar_param",
+      "passou": true
+    },
+    {
+      "nome": "fase_variavel",
+      "passou": true
+    },
+    {
+      "nome": "fase_zero",
+      "passou": true
+    },
+    {
+      "nome": "fase_nove",
+      "passou": true
+    },
+    {
+      "nome": "fase_tipo",
+      "passou": true
+    },
+    {
+      "nome": "ler_aridade",
+      "passou": true
+    }
+  ],
+  "montagem": [
+    {
+      "nome": "vetor_32_incorreto",
+      "passou": true
+    },
+    {
+      "nome": "vetor_irq_incorreto",
+      "passou": true
+    },
+    {
+      "nome": "vetor_eret_incorreto",
+      "passou": true
+    },
+    {
+      "nome": "config_reg_invalido",
+      "passou": true
+    },
+    {
+      "nome": "config_fase_invalida",
+      "passou": true
+    },
+    {
+      "nome": "catalogo_imediato",
+      "passou": true
+    },
+    {
+      "nome": "syscall_kernel",
+      "passou": true
+    },
+    {
+      "nome": "eret_fora_vetor",
+      "passou": true
+    },
+    {
+      "nome": "direto_fisico_fora",
+      "passou": true
+    },
+    {
+      "nome": "direto_fisico_valido",
+      "passou": true
+    },
+    {
+      "nome": "kernel_1024",
+      "passou": true
+    },
+    {
+      "nome": "kernel_1025",
+      "passou": true
+    },
+    {
+      "nome": "user_montar_config",
+      "passou": true
+    },
+    {
+      "nome": "user_montar_partida",
+      "passou": true
+    },
+    {
+      "nome": "user_montar_eret",
+      "passou": true
+    }
+  ],
+  "hashes": [
+    {
+      "id": 1,
+      "nome": "busca",
+      "aprovado": "ab88c510455c4f50fd95f5e7329b6eb1ac4506411aa6c3fb40ea1e448f68917f",
+      "recompilado": "ab88c510455c4f50fd95f5e7329b6eb1ac4506411aa6c3fb40ea1e448f68917f",
+      "passou": true
+    },
+    {
+      "id": 2,
+      "nome": "fat",
+      "aprovado": "f201f1818a2d872e72c5107b43f430327d6f79100715a4106aeac3203c99e48a",
+      "recompilado": "f201f1818a2d872e72c5107b43f430327d6f79100715a4106aeac3203c99e48a",
+      "passou": true
+    },
+    {
+      "id": 3,
+      "nome": "fib",
+      "aprovado": "1b622dfed4ab991c47df6c4c165b61c19d7176730c6cfeffce33b96e3b1316a6",
+      "recompilado": "1b622dfed4ab991c47df6c4c165b61c19d7176730c6cfeffce33b96e3b1316a6",
+      "passou": true
+    },
+    {
+      "id": 4,
+      "nome": "gcd",
+      "aprovado": "734b71bb5052c12be852bd329f223be03733f8a062b8d3e096b0b3a94c3c2036",
+      "recompilado": "734b71bb5052c12be852bd329f223be03733f8a062b8d3e096b0b3a94c3c2036",
+      "passou": true
+    },
+    {
+      "id": 5,
+      "nome": "minmax",
+      "aprovado": "82b1b74ef618507222bdaa23877c39aac898411c3d58c75fd63fe35954cea2f3",
+      "recompilado": "82b1b74ef618507222bdaa23877c39aac898411c3d58c75fd63fe35954cea2f3",
+      "passou": true
+    },
+    {
+      "id": 6,
+      "nome": "pascal",
+      "aprovado": "791445efcb70d83b4c690639e2c1e3f366583f25c0d078abd53fb90a94e3a5fd",
+      "recompilado": "791445efcb70d83b4c690639e2c1e3f366583f25c0d078abd53fb90a94e3a5fd",
+      "passou": true
+    },
+    {
+      "id": 7,
+      "nome": "potencia",
+      "aprovado": "5d01d12947417d1d8f8c4a695b9f6e8298b3175c60214ce655611fbcbe1dcf03",
+      "recompilado": "5d01d12947417d1d8f8c4a695b9f6e8298b3175c60214ce655611fbcbe1dcf03",
+      "passou": true
+    },
+    {
+      "id": 8,
+      "nome": "primos",
+      "aprovado": "6f5a21146ef5d1f632e7eb9cf051b27c473127715b5bd1ea264209481e25dc03",
+      "recompilado": "6f5a21146ef5d1f632e7eb9cf051b27c473127715b5bd1ea264209481e25dc03",
+      "passou": true
+    },
+    {
+      "id": 9,
+      "nome": "somaAte",
+      "aprovado": "eb3b8a73889f75ebf504c0219f23368dba93dd20bf990eb76103c2ec21baec99",
+      "recompilado": "eb3b8a73889f75ebf504c0219f23368dba93dd20bf990eb76103c2ec21baec99",
+      "passou": true
+    },
+    {
+      "id": 10,
+      "nome": "sort",
+      "aprovado": "5c5b6bc3a148e114c4e9543729d6b871fbc47bb903a650d23fc1f27c1b42f7d6",
+      "recompilado": "5c5b6bc3a148e114c4e9543729d6b871fbc47bb903a650d23fc1f27c1b42f7d6",
+      "passou": true
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "capacidade_hd": 8192,
+  "catalogo_reservado": [
+    0,
+    63
+  ],
+  "palavras_por_registro": 5,
+  "kernel": {
+    "id": 0,
+    "nome": "kernel",
+    "origem_hd": 128,
+    "fim_exclusivo": 471,
+    "tamanho": 343,
+    "entrada_logica": 0,
+    "sha256_binario": null,
+    "sha256_palavras": "113cdee88f3b751bd6d8b3d45adccd32b2f5e6fce622fff44217d520b07be939"
+  },
+  "programas": [
+    {
+      "id": 2,
+      "nome": "vazio",
+      "origem_hd": 471,
+      "fim_exclusivo": 472,
+      "tamanho": 1,
+      "entrada_logica": 0,
+      "sha256_binario": null,
+      "sha256_palavras": "2800e011cc1a23d6e4ff70502be71fd495dec3b17829db819c8c74e020bfaca0"
+    },
+    {
+      "id": 3,
+      "nome": "banco_sujo",
+      "origem_hd": 472,
+      "fim_exclusivo": 479,
+      "tamanho": 7,
+      "entrada_logica": 0,
+      "sha256_binario": null,
+      "sha256_palavras": "0594f4799dfed570b236aec8adcb79ac464750ece73253d65747ff226653f7c2"
+    }
+  ],
+  "sha256_imagem": "2aeecfd3dd8016c8c532b2d156638d75b1cafa6932a190794db80d791450b04a"
+}

@@ -1,0 +1,9 @@
+*** CODIGO INTERMEDIARIO QUADRUPLAS ***
+
+(FUNC, int, main, _)
+(ARG, 21, _, _)
+(CALL, _, output, 1)
+(RETURN, 7, _, _)
+(END_FUNC, _, _, _)
+
+******************************************

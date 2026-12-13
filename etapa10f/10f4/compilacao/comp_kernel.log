@@ -1,0 +1,313 @@
+C:\Users\ohnom\AppData\Local\Temp\FPGA_10F4_ncd3sebf\cminus.exe --profile kernel-so --kernel-link C:\Users\ohnom\OneDrive\Desktop\ProjetoCompiladoresAtualizado\etapa10f\10f4\fontes\vetores.asm C:\Users\ohnom\OneDrive\Desktop\ProjetoCompiladoresAtualizado\etapa10f\10f4\fontes\kernel.cm
+Analise sintatica concluida com sucesso!
+Analise semantica: Nenhum erro encontrado.
+
+--------------------------------------------------------------------------------------------------------------------------
+|                                      TABELA DE SIMBOLOS DO COMPILADOR C-MINUS                                          |
+--------------------------------------------------------------------------------------------------------------------------
+NOME                 | TIPO       | CATEGORIA      | ESCOPO       | END      | TAM_MEM  | ARRAY   | PARAM   | LINHA 
+--------------------------------------------------------------------------------------------------------------------------
+main                 | void       | FUNC           | global       | -        | 0        | nao     | nao     | 93    
+retomar              | void       | FUNC           | global       | -        | 0        | nao     | nao     | 77    
+apresentar           | void       | FUNC           | global       | -        | 0        | nao     | nao     | 47    
+selecionar           | void       | FUNC           | global       | -        | 0        | nao     | nao     | 18    
+quantidade           | int        | FUNC           | global       | -        | 0        | nao     | nao     | 4     
+ids                  | int[]      | ARRAY_GLOBAL   | global       | 17       | 10       | sim     | nao     | 2     
+mascara              | int        | VAR_GLOBAL     | global       | 16       | 1        | nao     | nao     | 1     
+kler                 | int        | -              | -            | -        | 0        | nao     | nao     | 0     
+kiniciar             | void       | -              | -            | -        | 0        | nao     | nao     | 0     
+kfase                | void       | -              | -            | -        | 0        | nao     | nao     | 0     
+kpublicar            | void       | -              | -            | -        | 0        | nao     | nao     | 0     
+kpreparar            | void       | -              | -            | -        | 0        | nao     | nao     | 0     
+output               | void       | FUNC           | global       | -        | 0        | nao     | nao     | 0     
+input                | int        | FUNC           | global       | -        | 0        | nao     | nao     | 0     
+valor                | int        | VAR_LOCAL      | quantidade   | 27       | 1        | nao     | nao     | 5     
+bit                  | int        | VAR_LOCAL      | selecionar   | 31       | 1        | nao     | nao     | 21    
+id                   | int        | VAR_LOCAL      | selecionar   | 30       | 1        | nao     | nao     | 20    
+pid                  | int        | VAR_LOCAL      | selecionar   | 29       | 1        | nao     | nao     | 19    
+total                | int        | PARAM          | selecionar   | 28       | 1        | nao     | sim     | 18    
+endereco             | int        | VAR_LOCAL      | apresentar   | 37       | 1        | nao     | nao     | 52    
+indice               | int        | VAR_LOCAL      | apresentar   | 36       | 1        | nao     | nao     | 51    
+dados                | int        | VAR_LOCAL      | apresentar   | 35       | 1        | nao     | nao     | 50    
+contagem             | int        | VAR_LOCAL      | apresentar   | 34       | 1        | nao     | nao     | 49    
+meta                 | int        | VAR_LOCAL      | apresentar   | 33       | 1        | nao     | nao     | 48    
+pid                  | int        | PARAM          | apresentar   | 32       | 1        | nao     | sim     | 47    
+pid                  | int        | VAR_LOCAL      | retomar      | 39       | 1        | nao     | nao     | 79    
+restantes            | int        | VAR_LOCAL      | retomar      | 38       | 1        | nao     | nao     | 78    
+--------------------------------------------------------------------------------------------------------------------------
+Proxima posicao livre para variaveis: mem[40]
+--------------------------------------------------------------------------------------------------------------------------
+
+
+================================================================================
+                      ARVORE SINTATICA ABSTRATA (AST)
+================================================================================
+[int] Var
+  [mascara] (declaration)
+[int] Array
+  [ids] (array)
+    Const: 10
+[int] Function
+  [quantidade] (function)
+    Compound Statement
+      [int] Var
+        [valor] (declaration)
+      While
+        Const: 1
+        Compound Statement
+          Call: kfase()
+            Const: 1
+            Const: 0
+          Assign (=)
+            [valor] (access)
+            Call: input()
+          If
+            Op: >=
+              [valor] (access)
+              Const: 1
+            If
+              Op: <=
+                [valor] (access)
+                Const: 10
+              Return
+                [valor] (access)
+          Call: kfase()
+            Const: 3
+            Const: 0
+          Call: input()
+      Return
+        Const: 0
+[void] Function
+  [selecionar] (function)
+    [int] Var
+      [total] (declaration)
+    Compound Statement
+      [int] Var
+        [pid] (declaration)
+      [int] Var
+        [id] (declaration)
+      [int] Var
+        [bit] (declaration)
+      Assign (=)
+        [mascara] (access)
+        Const: 0
+      Assign (=)
+        [pid] (access)
+        Const: 0
+      Assign (=)
+        [bit] (access)
+        Const: 1
+      While
+        Op: <
+          [pid] (access)
+          [total] (access)
+        Compound Statement
+          Call: kfase()
+            Const: 2
+            [pid] (access)
+          Assign (=)
+            [id] (access)
+            Call: input()
+          If
+            Op: <
+              [id] (access)
+              Const: 1
+            Compound Statement
+              Call: kfase()
+                Const: 3
+                Const: 0
+              Call: input()
+            Compound Statement
+              If
+                Op: >
+                  [id] (access)
+                  Const: 10
+                Compound Statement
+                  Call: kfase()
+                    Const: 3
+                    Const: 0
+                  Call: input()
+                Compound Statement
+                  Assign (=)
+                    [ids] (array)
+                      [pid] (access)
+                    [id] (access)
+                  Call: kpreparar()
+                    Op: +
+                      Op: *
+                        Const: 16
+                        [pid] (access)
+                      [id] (access)
+                  Assign (=)
+                    [mascara] (access)
+                    Op: +
+                      [mascara] (access)
+                      [bit] (access)
+                  Assign (=)
+                    [bit] (access)
+                    Op: *
+                      [bit] (access)
+                      Const: 2
+                  Assign (=)
+                    [pid] (access)
+                    Op: +
+                      [pid] (access)
+                      Const: 1
+[void] Function
+  [apresentar] (function)
+    [int] Var
+      [pid] (declaration)
+    Compound Statement
+      [int] Var
+        [meta] (declaration)
+      [int] Var
+        [contagem] (declaration)
+      [int] Var
+        [dados] (declaration)
+      [int] Var
+        [indice] (declaration)
+      [int] Var
+        [endereco] (declaration)
+      Assign (=)
+        [meta] (access)
+        Call: kler()
+          Op: +
+            Const: 896
+            [pid] (access)
+      Assign (=)
+        [contagem] (access)
+        Op: ?
+          [meta] (access)
+          Const: 128
+      Assign (=)
+        [dados] (access)
+        Op: +
+          Op: *
+            Const: 16
+            [ids] (array)
+              [pid] (access)
+          [pid] (access)
+      If
+        Op: ==
+          [contagem] (access)
+          Const: 0
+        Compound Statement
+          Call: kfase()
+            Const: 6
+            [dados] (access)
+          Call: input()
+        Compound Statement
+          If
+            Op: >=
+              [meta] (access)
+              Const: 128
+            Compound Statement
+              Call: kfase()
+                Const: 7
+                [dados] (access)
+              Call: input()
+          Assign (=)
+            [dados] (access)
+            Op: +
+              [dados] (access)
+              Op: *
+                Const: 256
+                [contagem] (access)
+          Assign (=)
+            [indice] (access)
+            Const: 0
+          Assign (=)
+            [endereco] (access)
+            Op: +
+              Const: 256
+              Op: *
+                Const: 64
+                [pid] (access)
+          While
+            Op: <
+              [indice] (access)
+              [contagem] (access)
+            Compound Statement
+              Call: kfase()
+                Const: 5
+                Op: +
+                  [dados] (access)
+                  Op: *
+                    Const: 32768
+                    [indice] (access)
+              Call: output()
+                Call: kler()
+                  [endereco] (access)
+              Assign (=)
+                [indice] (access)
+                Op: +
+                  [indice] (access)
+                  Const: 1
+              Assign (=)
+                [endereco] (access)
+                Op: +
+                  [endereco] (access)
+                  Const: 1
+[void] Function
+  [retomar] (function)
+    Compound Statement
+      [int] Var
+        [restantes] (declaration)
+      [int] Var
+        [pid] (declaration)
+      Assign (=)
+        [restantes] (access)
+        [mascara] (access)
+      Assign (=)
+        [pid] (access)
+        Const: 0
+      While
+        Op: !=
+          [restantes] (access)
+          Const: 0
+        Compound Statement
+          If
+            Op: ==
+              Op: ?
+                [restantes] (access)
+                Const: 2
+              Const: 1
+            Call: apresentar()
+              [pid] (access)
+          Assign (=)
+            [restantes] (access)
+            Op: /
+              [restantes] (access)
+              Const: 2
+          Assign (=)
+            [pid] (access)
+            Op: +
+              [pid] (access)
+              Const: 1
+      Call: kfase()
+        Const: 8
+        Const: 0
+      Call: input()
+[void] Function
+  [main] (function)
+    Compound Statement
+      While
+        Const: 1
+        Compound Statement
+          Call: selecionar()
+            Call: quantidade()
+          Call: kfase()
+            Const: 4
+            Const: 0
+          Call: kpublicar()
+            [mascara] (access)
+          Call: kiniciar()
+================================================================================
+
+Arquivo GraphViz gerado: ast.dot
+Para gerar a imagem, execute:
+   dot -Tpng ast.dot -o ast.png
+   dot -Tsvg ast.dot -o ast.svg (recomendado)
+
+Código Assembly gerado com sucesso: assembly_customizado.txt
+Binario gerado com sucesso: codigo_binario.txt

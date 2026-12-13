@@ -1,0 +1,28 @@
+*** CODIGO INTERMEDIARIO QUADRUPLAS ***
+
+(FUNC, int, fatorial, _)
+(PARAM, int, n, _)
+(BEQ, n, 1, L0)
+(GOTO, L1, _, _)
+(LABEL, L0, _, _)
+(RETURN, 1, _, _)
+(LABEL, L1, _, _)
+(SUB, t0, n, 1)
+(ARG, t0, _, _)
+(CALL, t1, fatorial, 1)
+(MULT, t2, n, t1)
+(RETURN, t2, _, _)
+(END_FUNC, _, _, _)
+(FUNC, int, main, _)
+(LOCAL, int, n, _)
+(LOCAL, int, fat, _)
+(CALL, t3, input, 0)
+(MOVE, n, t3, _)
+(ARG, n, _, _)
+(CALL, t4, fatorial, 1)
+(MOVE, fat, t4, _)
+(ARG, fat, _, _)
+(CALL, _, output, 1)
+(END_FUNC, _, _, _)
+
+******************************************

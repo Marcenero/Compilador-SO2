@@ -1,0 +1,112 @@
+C:\Users\ohnom\AppData\Local\Temp\comp_10f2_f0jnx5xp\cminus.exe C:\Users\ohnom\OneDrive\Desktop\ProjetoCompiladoresAtualizado\etapa10f\10f2\fontes\busca.cm
+Analise sintatica concluida com sucesso!
+Analise semantica: Nenhum erro encontrado.
+
+--------------------------------------------------------------------------------------------------------------------------
+|                                      TABELA DE SIMBOLOS DO COMPILADOR C-MINUS                                          |
+--------------------------------------------------------------------------------------------------------------------------
+NOME                 | TIPO       | CATEGORIA      | ESCOPO       | END      | TAM_MEM  | ARRAY   | PARAM   | LINHA 
+--------------------------------------------------------------------------------------------------------------------------
+main                 | void       | FUNC           | global       | -        | 0        | nao     | nao     | 19    
+busca                | int        | FUNC           | global       | -        | 0        | nao     | nao     | 3     
+vet                  | int[]      | ARRAY_GLOBAL   | global       | 16       | 10       | sim     | nao     | 1     
+output               | void       | FUNC           | global       | -        | 0        | nao     | nao     | 0     
+input                | int        | FUNC           | global       | -        | 0        | nao     | nao     | 0     
+i                    | int        | VAR_LOCAL      | busca        | 29       | 1        | nao     | nao     | 4     
+valor                | int        | PARAM          | busca        | 28       | 1        | nao     | sim     | 3     
+tamanho              | int        | PARAM          | busca        | 27       | 1        | nao     | sim     | 3     
+a                    | int[]      | PARAM_ARRAY    | busca        | 26       | 1        | sim     | sim     | 3     
+posicao              | int        | VAR_LOCAL      | main         | 32       | 1        | nao     | nao     | 22    
+valor                | int        | VAR_LOCAL      | main         | 31       | 1        | nao     | nao     | 21    
+i                    | int        | VAR_LOCAL      | main         | 30       | 1        | nao     | nao     | 20    
+--------------------------------------------------------------------------------------------------------------------------
+Proxima posicao livre para variaveis: mem[33]
+--------------------------------------------------------------------------------------------------------------------------
+
+
+================================================================================
+                      ARVORE SINTATICA ABSTRATA (AST)
+================================================================================
+[int] Array
+  [vet] (array)
+    Const: 10
+[int] Function
+  [busca] (function)
+    [int] Array
+      [a] (array)
+    [int] Var
+      [tamanho] (declaration)
+    [int] Var
+      [valor] (declaration)
+    Compound Statement
+      [int] Var
+        [i] (declaration)
+      Assign (=)
+        [i] (access)
+        Const: 0
+      While
+        Op: <
+          [i] (access)
+          [tamanho] (access)
+        Compound Statement
+          If
+            Op: ==
+              [a] (array)
+                [i] (access)
+              [valor] (access)
+            Compound Statement
+              Return
+                [i] (access)
+          Assign (=)
+            [i] (access)
+            Op: +
+              [i] (access)
+              Const: 1
+      Return
+        Const: 11
+[void] Function
+  [main] (function)
+    Compound Statement
+      [int] Var
+        [i] (declaration)
+      [int] Var
+        [valor] (declaration)
+      [int] Var
+        [posicao] (declaration)
+      Assign (=)
+        [i] (access)
+        Const: 0
+      While
+        Op: <
+          [i] (access)
+          Const: 10
+        Compound Statement
+          Assign (=)
+            [vet] (array)
+              [i] (access)
+            Call: input()
+          Assign (=)
+            [i] (access)
+            Op: +
+              [i] (access)
+              Const: 1
+      Assign (=)
+        [valor] (access)
+        Call: input()
+      Assign (=)
+        [posicao] (access)
+        Call: busca()
+          [vet] (array)
+          Const: 10
+          [valor] (access)
+      Call: output()
+        [posicao] (access)
+================================================================================
+
+Arquivo GraphViz gerado: ast.dot
+Para gerar a imagem, execute:
+   dot -Tpng ast.dot -o ast.png
+   dot -Tsvg ast.dot -o ast.svg (recomendado)
+
+Código Assembly gerado com sucesso: assembly_customizado.txt
+Binário gerado com sucesso: codigo_binario.txt

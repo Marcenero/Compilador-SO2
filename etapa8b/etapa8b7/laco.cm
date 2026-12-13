@@ -1,0 +1,1 @@
+void main(void) { int i; int resultado; i = 0; resultado = 0; while (i < 3) { resultado = resultado + 2; i = i + 1; } }

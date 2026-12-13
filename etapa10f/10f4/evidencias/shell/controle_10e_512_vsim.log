@@ -1,0 +1,76 @@
+cwd: C:\Users\ohnom\AppData\Local\Temp\FPGA_10F4S_4xq_imv2\fontes_shell\fontes\etapa10e\controle_10e_512
+command: C:\intelFPGA_lite\19.1\modelsim_ase\win32aloem\vsim.exe -c -voptargs=+acc -gQUANTUM=512 -gFIXTURE=0 -gRODADAS=5 tb_shell10e -do "run -all; quit -f"
+Reading C:/intelFPGA_lite/19.1/modelsim_ase/tcl/vsim/pref.tcl
+
+# 10.5b
+
+# vsim -c -voptargs="+acc" tb_shell10e -do "run -all; quit -f" -gRODADAS=5 -gFIXTURE=0 -gQUANTUM=512 
+# Start time: 22:53:41 on Dec 01,2026
+# Loading sv_std.std
+# Loading work.tb_shell10e
+# Loading work.ProcessadorVerilog_Etapa10E
+# Loading work.ProcessadorVerilog
+# Loading work.recarga_catalogo10e
+# Loading work.divisorDeFrequencia
+# Loading work.TemporizadorQuantum
+# Loading work.moduloPC_janela_recarga
+# Loading work.somador1
+# Loading work.memoriaInstrucoes
+# Loading work.ControladorBoot
+# Loading work.HDSimulado
+# Loading work.carregadorProgramas
+# Loading work.BiosROM
+# Loading work.SeletorInstrucoes
+# Loading work.moduloDebounce
+# Loading work.unidadeDeControle
+# Loading work.controleEncerramento
+# Loading work.moduloEntrada
+# Loading work.extensorDeSinal
+# Loading work.MUXReg
+# Loading work.bancoDeRegistradores
+# Loading work.DecodificadorBCD
+# Loading work.MUX
+# Loading work.MUX0
+# Loading work.ula
+# Loading work.somadorBranch
+# Loading work.MemoriaDados10D
+# Loading work.controladorLCD9D
+# Loading work.escalonadorRR10
+# Loading work.gerenciadorContextos10
+# Loading work.memoriaContextos
+# Loading work.contexto_sync
+# run -all
+# HALT q=512 n=1 pid=0
+# MEDIDA q=512 n=1 instrucoes=193 irq=0 trocas=0 recargas=1 ciclos=253 escalonador=0 espera=20
+# PERFIL n=1 saidas=1 quantidade_id=8 id_publicar=13 publicar_usuario=546 trap_tela=30 fim_menu=5 selecao_instrucoes=30 apresentacao_instrucoes=36 dados=2 pilha=0
+# HALT q=512 n=2 pid=0
+# HALT q=512 n=2 pid=1
+# MEDIDA q=512 n=2 instrucoes=381 irq=0 trocas=1 recargas=2 ciclos=1093 escalonador=478 espera=124
+# PERFIL n=2 saidas=2 quantidade_id=8 id_publicar=13 publicar_usuario=811 trap_tela=30 fim_menu=5 selecao_instrucoes=34 apresentacao_instrucoes=64 dados=3 pilha=0
+# HALT q=512 n=5 pid=0
+# HALT q=512 n=5 pid=3
+# HALT q=512 n=5 pid=1
+# HALT q=512 n=5 pid=2
+# HALT q=512 n=5 pid=4
+# MEDIDA q=512 n=5 instrucoes=7773 irq=12 trocas=16 recargas=13 ciclos=19827 escalonador=8933 espera=586
+# PERFIL n=5 saidas=123 quantidade_id=8 id_publicar=13 publicar_usuario=1609 trap_tela=30 fim_menu=5 selecao_instrucoes=73 apresentacao_instrucoes=1092 dados=6 pilha=0
+# HALT q=512 n=10 pid=0
+# HALT q=512 n=10 pid=3
+# HALT q=512 n=10 pid=5
+# HALT q=512 n=10 pid=6
+# HALT q=512 n=10 pid=7
+# HALT q=512 n=10 pid=8
+# HALT q=512 n=10 pid=9
+# HALT q=512 n=10 pid=1
+# HALT q=512 n=10 pid=2
+# HALT q=512 n=10 pid=4
+# MEDIDA q=512 n=10 instrucoes=8961 irq=12 trocas=21 recargas=18 ciclos=23690 escalonador=10820 espera=1013
+# PERFIL n=10 saidas=129 quantidade_id=8 id_publicar=13 publicar_usuario=2889 trap_tela=30 fim_menu=5 selecao_instrucoes=138 apresentacao_instrucoes=1240 dados=11 pilha=0
+# HALT q=512 n=1 pid=0
+# MEDIDA q=512 n=1 instrucoes=190 irq=0 trocas=0 recargas=1 ciclos=273 escalonador=0 espera=20
+# PERFIL n=1 saidas=1 quantidade_id=8 id_publicar=13 publicar_usuario=480 trap_tela=30 fim_menu=5 selecao_instrucoes=21 apresentacao_instrucoes=36 dados=11 pilha=0
+# PASS shell quantum=        512 fixture=          0
+# ** Note: $finish    : C:/Users/ohnom/AppData/Local/Temp/FPGA_10F4S_4xq_imv2/fontes_shell/fontes/etapa10e/tb_shell10e.v(251)
+#    Time: 70942752 ns  Iteration: 0  Instance: /tb_shell10e
+# End time: 22:53:50 on Dec 01,2026, Elapsed time: 0:00:09
+# Errors: 0, Warnings: 0

@@ -1,0 +1,13 @@
+int main(void) {
+    int n;
+    n = input();
+    if (n == 0) {
+        output(10);
+        return 20;
+    }
+    if (n == 1) {
+        output(11);
+        return 21;
+    }
+    output(12);
+}

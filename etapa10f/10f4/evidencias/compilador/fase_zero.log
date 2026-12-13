@@ -1,0 +1,22 @@
+C:\Users\ohnom\AppData\Local\Temp\FPGA_10F4C__flpkl8z\cminus.exe --profile kernel-so --kernel-link C:\Users\ohnom\OneDrive\Desktop\ProjetoCompiladoresAtualizado\etapa10f\10f4\fontes\vetores.asm C:\Users\ohnom\AppData\Local\Temp\FPGA_10F4C__flpkl8z\fase_zero\teste.cm
+Analise sintatica concluida com sucesso!
+
+--------------------------------------------------------------------------------------------------------------------------
+|                                      TABELA DE SIMBOLOS DO COMPILADOR C-MINUS                                          |
+--------------------------------------------------------------------------------------------------------------------------
+NOME                 | TIPO       | CATEGORIA      | ESCOPO       | END      | TAM_MEM  | ARRAY   | PARAM   | LINHA 
+--------------------------------------------------------------------------------------------------------------------------
+main                 | void       | FUNC           | global       | -        | 0        | nao     | nao     | 1     
+retomar              | void       | FUNC           | global       | -        | 0        | nao     | nao     | 1     
+kler                 | int        | -              | -            | -        | 0        | nao     | nao     | 0     
+kiniciar             | void       | -              | -            | -        | 0        | nao     | nao     | 0     
+kfase                | void       | -              | -            | -        | 0        | nao     | nao     | 0     
+kpublicar            | void       | -              | -            | -        | 0        | nao     | nao     | 0     
+kpreparar            | void       | -              | -            | -        | 0        | nao     | nao     | 0     
+output               | void       | FUNC           | global       | -        | 0        | nao     | nao     | 0     
+input                | int        | FUNC           | global       | -        | 0        | nao     | nao     | 0     
+--------------------------------------------------------------------------------------------------------------------------
+Proxima posicao livre para variaveis: mem[16]
+--------------------------------------------------------------------------------------------------------------------------
+
+ERRO SEMANTICO: kfase exige literal de 1 a 8.
